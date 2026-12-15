@@ -118,6 +118,10 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
       repetido con precios corridos.
 - [ ] Hoja13 dice efectivo 30% off, 3 pagos 10% off y 6 pagos a precio de lista: confirmar con Axel si
       es la nueva condición (hoy el sitio aplica 20% en efectivo).
+- [ ] **Evitar que Supabase pause la base** (pasa tras 7 días sin uso y deja la API caída, como entre el 21/11 y
+      el 15/12/2026): crear un monitor de UptimeRobot a `https://uniformes-m-api.onrender.com/api/salud`.
+      El workflow `.github/workflows/mantener-activo.yml` ya está, pero GitHub no lo corre por un problema de
+      facturación de la cuenta.
 - [ ] Confirmar condición de **6 pagos** y el link del **canal** (hoy apunta a Instagram).
 - [ ] Revisar el talle repetido de "Pantalón grueso" (IJH) en la planilla original.
 - [x] **Bot de WhatsApp funcionando** (20/11/2026) con el número de prueba de Meta (+1 555-155-5704) y el celular
