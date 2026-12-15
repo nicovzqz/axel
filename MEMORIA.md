@@ -127,6 +127,11 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 - [x] **Bot de WhatsApp funcionando** (20/11/2026) con el número de prueba de Meta (+1 555-155-5704) y el celular
       de Nico como destinatario. App de Meta "Uniformes M Bot" (publicada), portfolio "Uniformes M" (sin verificar),
       usuario del sistema "Uniformes M Bot" con token sin vencimiento. Paso a paso en DESPLIEGUE.md, sección 5.
+- [x] **15/12/2026:** talles por nivel desde la tabla automatizada de Axel (CJH e IJH), base de Supabase
+      restaurada tras pausarse por inactividad, un segundo celular autorizado para probar el bot (quedan 3 de 5)
+      y nuevo estilo con emojis en el bot de WhatsApp y en el chat del sitio.
+- [ ] En el chat del sitio, escribir "no sé" en la pregunta del talle deriva a atención personalizada
+      (en WhatsApp funciona); habría que aceptarlo como el botón "No sé el talle".
 - [ ] **Cambiar el token de WhatsApp y el App Secret** (se compartieron en el chat): revocar/generar token en
       Usuarios del sistema y restablecer la clave en Configuración → Básica; actualizar Render.
 - [ ] Pasar el bot a los números reales del local: agregar el número en WhatsApp Manager, verificar la empresa,
