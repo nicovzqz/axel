@@ -145,12 +145,24 @@
   }
   /* Opciones largas (colegios) van en lista; muchas cortas (talles) en grilla.
      "offer" es la oferta de prendas: botones grandes y destacados. */
-  const PRINCIPAL = ['Ver mi presupuesto', 'Armar mi presupuesto', 'Necesito presupuesto'];
+  const PRINCIPAL = ['🧾 Ver mi presupuesto', '🛒 Armar mi presupuesto', '📝 Necesito presupuesto'];
+  /* Emoji de cada tipo de prenda (mismo criterio que el bot de WhatsApp). */
+  const EMOJI_PRENDA = [
+    [/^pantal|^equipo|^jogger/, '👖'], [/^buzo|^campera|^pullover|^chaleco|^canguro/, '🧥'], [/^remera|^chomba|^musculosa|^camisa/, '👕'],
+    [/^short|^bermuda|^calza/, '🩳'], [/^pollera|^vestido|^jumper/, '👗'], [/^media/, '🧦'], [/^mochila|^morral|^bolso/, '🎒'],
+    [/^delantal|^guardapolvo/, '🥼'], [/^accesorio|^numero|^vinilo/, '🏷️']
+  ];
+  const emojiDe = tipo => {
+    const t = String(tipo).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    return (EMOJI_PRENDA.find(([re]) => re.test(t)) || [null, '🔹'])[1];
+  };
+  const EMOJI_LINEA = {Premium: '⭐', 'Clásica': '✔️'};
+  const sinEmoji = label => label.replace(/^\p{Extended_Pictographic}\uFE0F?\s/u, '');
   function setChips(list, mode) {
     chipActions = list;
     chipsBox.innerHTML = list.map(([label], i) =>
       `<button type="button" data-i="${i}"${PRINCIPAL.includes(label) ? ' class="primary"' : ''}>${esc(label)}</button>`).join('');
-    const largas = list.length > 4 && list.some(([label]) => label.length > 24);
+    const largas = list.length > 4 && list.some(([label]) => sinEmoji(label).length > 24);
     chipsBox.className = 'bot-chips ' + (mode || (largas ? 'list' : list.length > 8 ? 'grid' : ''));
   }
   chipsBox.addEventListener('click', e => {
@@ -360,7 +372,7 @@
     const cell = arr => arr.length ? `<td>${precioMin(arr)}</td>` : '<td class="none">—</td>';
     return [...tipos].map(([tipo, t]) => {
       const celdas = t.Premium.length || t['Clásica'].length ? cell(t.Premium) + cell(t['Clásica']) : `<td colspan="2">${precioMin(t[''])}</td>`;
-      return `<tr><th scope="row">${esc(tipo)}</th>${celdas}</tr>`;
+      return `<tr><th scope="row">${emojiDe(tipo)} ${esc(tipo)}</th>${celdas}</tr>`;
     });
   }
   /* Prendas de una línea, agrupadas por tipo, con el precio en cada forma de pago. */
@@ -375,40 +387,40 @@
       else actual.n++;
     });
     const desde = n => n > 1 || !ctx.talle ? '<small>desde</small> ' : '';
-    return [...tipos].map(([tipo, r]) => `<tr><th scope="row">${esc(tipo)}</th><td>${desde(r.n)}${pesos(r.lista)}</td><td>${pesos(r.efectivo)}</td><td>${pesos(r.tresPagos)}</td></tr>`);
+    return [...tipos].map(([tipo, r]) => `<tr><th scope="row">${emojiDe(tipo)} ${esc(tipo)}</th><td>${desde(r.n)}${pesos(r.lista)}</td><td>${pesos(r.efectivo)}</td><td>${pesos(r.tresPagos)}</td></tr>`);
   }
   /* Condiciones de cada promo que aplica a la línea (Premium tiene dos grupos de promo). */
   function promosDeLinea(linea) {
     const grupos = [...new Set(prendasDelPedido().filter(p => lineaDe(p) === linea).map(p => p.promo))];
-    return grupos.map(g => {
+    return [...new Set(grupos.map(g => {
       const p = activePromo(g);
       const d = discounts(g);
       const nombre = p ? p.nombre : linea === 'Clásica' ? 'Línea Clásica' : 'Línea Premium';
-      return `<li><b>${esc(nombre)}</b>${p ? ` <small>(hasta el ${shortDate(p.vence)})</small>` : ''}<br>
-        Efectivo o transferencia: <b>${d.efectivo ? d.efectivo + '% off' : 'precio de lista'}</b> ·
-        3 pagos: <b>${d.tresPagos ? d.tresPagos + '% off' : 'precio de lista'}</b> ·
-        6 pagos: <b>${SEIS_PAGOS.descuento ? SEIS_PAGOS.descuento + '% off' : 'precio de lista'}</b></li>`;
-    }).join('');
+      return `<li>🏷️ <b>${esc(nombre)}</b>${p ? ` <small>(⏳ hasta el ${shortDate(p.vence)})</small>` : ''}<br>
+        💵 Efectivo o transferencia: <b>${d.efectivo ? d.efectivo + '% off' : 'precio de lista'}</b> ·
+        💳 3 pagos: <b>${d.tresPagos ? d.tresPagos + '% off' : 'precio de lista'}</b> ·
+        💳 6 pagos: <b>${SEIS_PAGOS.descuento ? SEIS_PAGOS.descuento + '% off' : 'precio de lista'}</b></li>`;
+    }))].join('');
   }
 
   /* ---------- Pasos ---------- */
   const STEPS = {
     menu() {
-      say('¡Hola! Soy el asistente automático de Uniformes M. Te ayudo con precios, talles, promociones, horarios y cómo llegar. ¿Qué necesitás?', [
-        ['Necesito presupuesto', () => go('presupuesto')],
-        ['Con qué colegios trabajamos', () => go('colegios')],
-        ['Horario', () => go('horario')],
-        ['Cómo llegar', () => go('llegar')],
-        ['Promociones', () => go('promos')],
-        ['Seguinos en nuestro canal para promociones exclusivas', () => go('canal')]
+      say('👋 ¡Hola! Soy el asistente automático de <b>Uniformes M</b> 🎒<br>Te ayudo con 💲 precios, 📏 talles, 🏷️ promociones, 🕒 horarios y 📍 cómo llegar.<br><br>¿Qué necesitás? 👇', [
+        ['📝 Necesito presupuesto', () => go('presupuesto')],
+        ['🏫 Con qué colegios trabajamos', () => go('colegios')],
+        ['🕒 Horario', () => go('horario')],
+        ['📍 Cómo llegar', () => go('llegar')],
+        ['🏷️ Promociones', () => go('promos')],
+        ['📣 Seguinos en nuestro canal para promociones exclusivas', () => go('canal')]
       ]);
     },
     colegios() {
-      say('Trabajamos con estas instituciones. Tocá la tuya:', SCHOOL_ORDER.map(id => [SCHOOLS[id], () => go('colegioElegido', id)]));
+      say('🏫 Trabajamos con estas instituciones. Tocá la tuya 👇', SCHOOL_ORDER.map(id => [SCHOOLS[id], () => go('colegioElegido', id)]));
     },
     colegioElegido(id) {
-      say(`Hacemos los uniformes de <b>${esc(SCHOOLS[id])}</b>. ¿Necesitás presupuesto?`, [
-        ['Necesito presupuesto', () => go('presupuesto', {colegio: id})]
+      say(`✅ Hacemos los uniformes de <b>${esc(SCHOOLS[id])}</b>.<br>¿Armamos tu presupuesto? 📝`, [
+        ['📝 Necesito presupuesto', () => go('presupuesto', {colegio: id})]
       ]);
     },
     /* Solo decide a dónde ir: se reemplaza a sí mismo para que "Volver" no rebote acá. */
@@ -420,7 +432,7 @@
       avanzar();
     },
     colegio() {
-      say('¿De qué colegio?', SCHOOL_ORDER.map(id => [SCHOOLS[id], () => {
+      say('🏫 ¿De qué colegio es el uniforme?', SCHOOL_ORDER.map(id => [SCHOOLS[id], () => {
         ctx = nuevoPedido(id);
         avanzar();
       }]));
@@ -428,24 +440,24 @@
     nombre() {
       expect = 'nombre';
       input.placeholder = 'Tu nombre';
-      say('Contame, ¿cuál es tu nombre?');
+      say('😊 ¡Genial! Para armarte el presupuesto, ¿cómo te llamás?');
       setTimeout(() => input.focus(), 450);
     },
     telefono() {
       expect = 'telefono';
       input.placeholder = 'Ej.: 11 2345-6789';
       input.inputMode = 'tel';
-      say(`Gracias, ${esc(ctx.nombre.split(' ')[0])}. ¿Cuál es tu número de teléfono?<br><small>Lo usamos solo para contactarte por tu presupuesto.</small>`);
+      say(`🙌 Gracias, ${esc(ctx.nombre.split(' ')[0])}. ¿Cuál es tu número de teléfono? 📱<br><small>🔒 Lo usamos solo para contactarte por tu presupuesto.</small>`);
       setTimeout(() => input.focus(), 450);
     },
     talle() {
-      say('¿Qué talle usa?', [...talles().map(t => [t, () => { ctx.talle = t; avanzar(); }]), ['No sé el talle', () => { ctx.talle = ''; avanzar(); }]]);
+      say('📏 ¿Qué talle usa?', [...talles().map(t => [t, () => { ctx.talle = t; avanzar(); }]), ['🤷 No sé el talle', () => { ctx.talle = ''; avanzar(); }]]);
     },
     anio() {
       const q = preguntas(ctx.colegio);
       const opciones = q.fijo === 'Jardín' ? SALAS : q.fijo === 'Profesorado' ? GRADOS.slice(0, 4)
         : (q.niveles || []).includes('Jardín') ? [...SALAS, ...GRADOS] : GRADOS;
-      say(q.fijo === 'Jardín' ? '¿Qué sala?' : '¿Qué año de curso?', opciones.map(a => [a, () => {
+      say(q.fijo === 'Jardín' ? '🧸 ¿Qué sala?' : '🎓 ¿Qué año cursa?', opciones.map(a => [a, () => {
         ctx.anio = a;
         /* Una sala ya dice el nivel; si el colegio tiene nivel fijo, también. */
         if (q.fijo) ctx.nivel = q.fijo;
@@ -458,7 +470,7 @@
       if (q.fijo || !q.niveles) { ctx.nivel = q.fijo || ''; history.pop(); return avanzar(); }
       const niveles = SALAS.includes(ctx.anio) ? ['Jardín'] : q.niveles.filter(n => n !== 'Jardín');
       if (niveles.length === 1) { ctx.nivel = niveles[0]; history.pop(); return avanzar(); }
-      say('¿Qué nivel?', niveles.map(n => [n, () => { ctx.nivel = n; avanzar(); }]));
+      say('🏫 ¿Qué nivel?', niveles.map(n => [n, () => { ctx.nivel = n; avanzar(); }]));
     },
 
     /* ----- Presupuesto en precio de lista ----- */
@@ -467,51 +479,51 @@
       const quien = (ctx.nombre || '').split(' ')[0];
       const titulo = [SCHOOLS[ctx.colegio], [ctx.nivel, ctx.anio].filter(Boolean).join(' '), ctx.talle ? 'talle ' + ctx.talle : 'todos los talles'].join(' · ');
       const tabla = lineas.length
-        ? `<table class="bot-table"><thead><tr><th></th><th scope="col">Premium</th><th scope="col">Clásica</th></tr></thead><tbody>${lineas.join('')}</tbody></table>`
+        ? `<table class="bot-table"><thead><tr><th></th><th scope="col">⭐ Premium</th><th scope="col">✔️ Clásica</th></tr></thead><tbody>${lineas.join('')}</tbody></table>`
         : '<small>No tenemos ese talle cargado; igual podés armar el presupuesto y te mostramos los talles de cada prenda.</small>';
       const hay = l => prendasDelPedido().some(p => lineaDe(p) === l);
-      say(`<div class="bot-card"><strong>${esc(quien)}, tu presupuesto en precio de lista</strong><small>${esc(titulo)}</small>${tabla}
-        <small>Mirá cada línea con sus promociones o armá tu presupuesto prenda por prenda.</small></div>
-        <div class="bot-cta"><span>Tu presupuesto en 1 minuto</span><strong>Armemos tu presupuesto</strong>
-        <small>Elegí las prendas y te sumo todo con la promoción aplicada.</small></div>`, [
-        ['Armar mi presupuesto', () => go('prendas')],
-        ...(hay('Clásica') ? [['Línea Clásica', () => go('linea', 'Clásica')]] : []),
-        ...(hay('Premium') ? [['Línea Premium', () => go('linea', 'Premium')]] : []),
-        ['Reserva', () => go('reserva')],
-        ['Quiero otro presupuesto', otroPresupuesto]
+      say(`<div class="bot-card"><strong>🧾 ${esc(quien)}, estos son los precios de lista</strong><small>🏫 ${esc(titulo)}</small>${tabla}
+        <small>👀 Mirá cada línea con sus promociones o armá tu presupuesto prenda por prenda.</small></div>
+        <div class="bot-cta"><span>⚡ Tu presupuesto en 1 minuto</span><strong>🛒 Armemos tu presupuesto</strong>
+        <small>Elegí las prendas y te sumo todo con la promoción aplicada 💸</small></div>`, [
+        ['🛒 Armar mi presupuesto', () => go('prendas')],
+        ...(hay('Clásica') ? [['✔️ Línea Clásica', () => go('linea', 'Clásica')]] : []),
+        ...(hay('Premium') ? [['⭐ Línea Premium', () => go('linea', 'Premium')]] : []),
+        ['📦 Reserva', () => go('reserva')],
+        ['🔄 Quiero otro presupuesto', otroPresupuesto]
       ]);
     },
     linea(linea) {
       const filas = tablaLinea(linea);
       const otra = linea === 'Premium' ? 'Clásica' : 'Premium';
-      say(`<div class="bot-card"><strong>Línea ${linea}</strong><small>${esc(SCHOOLS[ctx.colegio])}${ctx.talle ? ' · talle ' + esc(ctx.talle) : ''}</small>
-        <table class="bot-table por-linea"><thead><tr><th></th><th scope="col">Lista</th><th scope="col">Efectivo</th><th scope="col">3 pagos</th></tr></thead>
+      say(`<div class="bot-card"><strong>${EMOJI_LINEA[linea] || ''} Línea ${linea}</strong><small>🏫 ${esc(SCHOOLS[ctx.colegio])}${ctx.talle ? ' · 📏 talle ' + esc(ctx.talle) : ''}</small>
+        <table class="bot-table por-linea"><thead><tr><th></th><th scope="col">Lista</th><th scope="col">💵 Efectivo</th><th scope="col">💳 3 pagos</th></tr></thead>
         <tbody>${filas.join('')}</tbody></table>
         <ul class="bot-promos">${promosDeLinea(linea)}</ul>
         <small>Efectivo incluye transferencia. Con otros medios de pago, precio de lista.</small></div>`, [
-        ['Armar mi presupuesto', () => go('prendas')],
-        ...(prendasDelPedido().some(p => lineaDe(p) === otra) ? [[`Ver línea ${otra}`, () => go('linea', otra)]] : []),
-        ['Reserva', () => go('reserva')],
-        ['Quiero otro presupuesto', otroPresupuesto]
+        ['🛒 Armar mi presupuesto', () => go('prendas')],
+        ...(prendasDelPedido().some(p => lineaDe(p) === otra) ? [[`${EMOJI_LINEA[otra]} Ver línea ${otra}`, () => go('linea', otra)]] : []),
+        ['📦 Reserva', () => go('reserva')],
+        ['🔄 Quiero otro presupuesto', otroPresupuesto]
       ]);
     },
 
     /* ----- Armado del presupuesto, como en el mostrador ----- */
     prendas(arg = {}) {
       const tipos = [...new Set(productosDelColegio().map(tipoDe))];
-      const chips = tipos.map(t => [t, () => go('variante', t)]);
+      const chips = tipos.map(t => [`${emojiDe(t)} ${t}`, () => go('variante', t)]);
       /* Con prendas ya cargadas, "Ver mi presupuesto" va primero para que siempre se vea. */
-      if (ctx.cart.length) chips.unshift(['Ver mi presupuesto', () => go('resumen')]);
-      const titulo = arg.otra ? '¿Qué otra prenda sumamos?' : '¿Qué prendas necesitás?';
-      say(`<div class="bot-cta small"><strong>${titulo}</strong><small>Elegila abajo.</small></div>`, chips, 'offer');
+      if (ctx.cart.length) chips.unshift(['🧾 Ver mi presupuesto', () => go('resumen')]);
+      const titulo = arg.otra ? '➕ ¿Qué otra prenda sumamos?' : '👕 ¿Qué prendas necesitás?';
+      say(`<div class="bot-cta small"><strong>${titulo}</strong><small>Elegila abajo 👇</small></div>`, chips, 'offer');
     },
     variante(tipo) {
       const opciones = productosDelColegio().filter(p => tipoDe(p) === tipo);
       if (opciones.length === 1) return replace('talleItem', opciones[0].id);
-      say(`¿Qué ${tipo === 'Accesorios' ? 'accesorio' : esc(tipo.toLowerCase())}?`, opciones.map(p => {
+      say(`${emojiDe(tipo)} ¿Qué ${tipo === 'Accesorios' ? 'accesorio' : esc(tipo.toLowerCase())}?`, opciones.map(p => {
         const precio = precioEnTalle(p);
         const linea = lineaDe(p);
-        return [`${linea ? linea + ' · ' : ''}${p.nombre}${precio != null && ctx.talle ? ' · ' + pesos(precio) : ''}`, () => go('talleItem', p.id)];
+        return [`${linea ? EMOJI_LINEA[linea] + ' ' + linea + ' · ' : ''}${p.nombre}${precio != null && ctx.talle ? ' · ' + pesos(precio) : ''}`, () => go('talleItem', p.id)];
       }));
     },
     /* Si la prenda no tiene el talle elegido (o no se eligió), se pregunta para esa prenda. */
@@ -519,21 +531,21 @@
       const p = PRODUCTS[id];
       const i = talleIndex(p);
       if (i >= 0) return replace('cantidad', {id, ti: i});
-      say(ctx.talle ? `Esa prenda no viene en talle ${esc(ctx.talle)}. ¿Qué talle querés?` : '¿En qué talle?',
+      say(ctx.talle ? `😕 Esa prenda no viene en talle ${esc(ctx.talle)}.<br>📏 ¿Qué talle querés?` : '📏 ¿En qué talle?',
         tallesDe(p).map(t => [`${t.t} · ${pesos(t.p)}`, () => go('cantidad', {id, ti: t.ti})]));
     },
     cantidad({id, ti}) {
       const p = PRODUCTS[id];
       const t = p.talles[ti];
-      say(`${esc(p.nombre)}, ${esc(talleTxt(t.t))}: <b>${pesos(t.p)}</b> de lista. ¿Cuántas?`,
+      say(`${emojiDe(p.nombre.split(' ')[0])} <b>${esc(p.nombre)}</b><br>📏 ${esc(talleTxt(t.t))} · 💲 <b>${pesos(t.p)}</b> de lista<br><br>🔢 ¿Cuántas querés?`,
         [1, 2, 3, 4, 5].map(n => [String(n), () => agregar(id, ti, n)]));
     },
     agregado({id, ti, qty}) {
       const p = PRODUCTS[id];
       const n = ctx.cart.reduce((a, it) => a + it.qty, 0);
-      say(`Listo, agregué <b>${qty} × ${esc(p.nombre)}</b> (${esc(talleTxt(p.talles[ti].t))}). Llevás ${n} ${n === 1 ? 'prenda' : 'prendas'}.`, [
-        ['Ver mi presupuesto', () => go('resumen')],
-        ['Agregar otra prenda', () => go('prendas', {otra: true})]
+      say(`✅ ¡Listo! Agregué <b>${qty} × ${esc(p.nombre)}</b> (${esc(talleTxt(p.talles[ti].t))}).<br>🛒 Llevás ${n} ${n === 1 ? 'prenda' : 'prendas'}.`, [
+        ['🧾 Ver mi presupuesto', () => go('resumen')],
+        ['➕ Agregar otra prenda', () => go('prendas', {otra: true})]
       ]);
     },
     resumen() {
@@ -545,27 +557,27 @@
         const p = PRODUCTS[it.id];
         const tl = p.talles[it.ti];
         const linea = lineaDe(p);
-        return `<tr><th scope="row">${it.qty} × ${esc(p.nombre)}<small>${esc(talleTxt(tl.t))}${linea ? ' · ' + linea : ''}</small></th><td>${pesos(tl.p * it.qty)}</td></tr>`;
+        return `<tr><th scope="row">${emojiDe(p.nombre.split(' ')[0])} ${it.qty} × ${esc(p.nombre)}<small>${esc(talleTxt(tl.t))}${linea ? ' · ' + linea : ''}</small></th><td>${pesos(tl.p * it.qty)}</td></tr>`;
       }).join('');
       const vence = ctx.cart.map(it => activePromo(PRODUCTS[it.id].promo)).filter(Boolean).map(p => p.vence).sort().map(shortDate);
-      say(`<div class="bot-card"><strong>Tu presupuesto</strong><small>${esc(SCHOOLS[ctx.colegio])}${ctx.nivel ? ' · ' + esc([ctx.nivel, ctx.anio].filter(Boolean).join(' ')) : ''}</small>
+      say(`<div class="bot-card"><strong>🧾 Tu presupuesto</strong><small>🏫 ${esc(SCHOOLS[ctx.colegio])}${ctx.nivel ? ' · ' + esc([ctx.nivel, ctx.anio].filter(Boolean).join(' ')) : ''}</small>
         <table class="bot-table ticket"><tbody>${filas}</tbody><tfoot>
           <tr><th scope="row">Precio de lista</th><td>${pesos(t.lista)}</td></tr>
-          <tr class="total"><th scope="row">Efectivo o transferencia${t.lista > t.efectivo ? `<small>Ahorrás ${pesos(t.lista - t.efectivo)}</small>` : ''}</th><td>${pesos(t.efectivo)}</td></tr>
-          <tr><th scope="row">En 3 pagos<small>3 pagos de ${pesos(t.tresPagos / 3)}</small></th><td>${pesos(t.tresPagos)}</td></tr>
-          <tr><th scope="row">En 6 pagos<small>6 pagos de ${pesos(seis / 6)}</small></th><td>${pesos(seis)}</td></tr>
+          <tr class="total"><th scope="row">💵 Efectivo o transferencia${t.lista > t.efectivo ? `<small>🎉 Ahorrás ${pesos(t.lista - t.efectivo)}</small>` : ''}</th><td>${pesos(t.efectivo)}</td></tr>
+          <tr><th scope="row">💳 En 3 pagos<small>3 pagos de ${pesos(t.tresPagos / 3)}</small></th><td>${pesos(t.tresPagos)}</td></tr>
+          <tr><th scope="row">💳 En 6 pagos<small>6 pagos de ${pesos(seis / 6)}</small></th><td>${pesos(seis)}</td></tr>
         </tfoot></table>
-        <small>${vence.length ? `Promoción válida hasta el ${vence[0]}. ` : ''}Confirmamos stock al reservar.</small></div>` +
+        <small>${vence.length ? `⏳ Promoción válida hasta el ${vence[0]}. ` : ''}📦 Confirmamos stock al reservar.</small></div>` +
         waButtons(detalleParaWhatsApp(t), 'Enviar presupuesto por WhatsApp'), [
-        ['Reserva', () => go('reserva')],
-        ['Descargar presupuesto en PDF', descargarPDF],
-        ['Agregar otra prenda', () => go('prendas', {otra: true})],
-        ['Quitar una prenda', () => go('quitar')],
-        ['Quiero otro presupuesto', otroPresupuesto]
+        ['📦 Reserva', () => go('reserva')],
+        ['📄 Descargar presupuesto en PDF', descargarPDF],
+        ['➕ Agregar otra prenda', () => go('prendas', {otra: true})],
+        ['➖ Quitar una prenda', () => go('quitar')],
+        ['🔄 Quiero otro presupuesto', otroPresupuesto]
       ]);
     },
     quitar() {
-      say('¿Cuál quitamos?', ctx.cart.map((it, i) => {
+      say('➖ ¿Cuál quitamos?', ctx.cart.map((it, i) => {
         const p = PRODUCTS[it.id];
         return [`${it.qty} × ${p.nombre} (${talleTxt(p.talles[it.ti].t)})`, () => { ctx.cart.splice(i, 1); go('resumen'); }];
       }));
@@ -573,9 +585,9 @@
 
     /* ----- Reserva ----- */
     reserva() {
-      say('¿Cómo preferís recibirlo?', [
-        ['Reservo y retiro en el local', () => go('reservaFin', 'retiro')],
-        ['Reservo y me lo mandan (solo efectivo o transferencia)', () => go('reservaFin', 'envio')]
+      say('📦 ¿Cómo preferís recibirlo?', [
+        ['🏬 Reservo y retiro en el local', () => go('reservaFin', 'retiro')],
+        ['🚚 Reservo y me lo mandan (solo efectivo o transferencia)', () => go('reservaFin', 'envio')]
       ]);
     },
     reservaFin(modo) {
@@ -583,43 +595,43 @@
       registrar('reserva', {reserva: modo === 'retiro' ? 'Retira en el local' : 'Envío (efectivo o transferencia)',
         ...(ctx.cart && ctx.cart.length ? datosPresupuesto() : {})});
       const texto = modo === 'retiro'
-        ? `<div class="bot-card"><strong>Reservá y retirá</strong><small>Te esperamos en ${INFO.direccion}. ${INFO.horarios}</small></div>`
-        : '<div class="bot-card"><strong>Reservá y te lo mandamos</strong><small>Con envío, el pago es solo en efectivo o por transferencia. Coordinamos el envío por WhatsApp.</small></div>';
+        ? `<div class="bot-card"><strong>🏬 Reservá y retirá</strong><small>📍 Te esperamos en ${INFO.direccion}.<br>🕒 ${INFO.horarios}</small></div>`
+        : '<div class="bot-card"><strong>🚚 Reservá y te lo mandamos</strong><small>💵 Con envío, el pago es solo en efectivo o por transferencia. Coordinamos el envío por WhatsApp.</small></div>';
       const pedido = modo === 'retiro' ? 'Quiero reservar y retirar en el local.' : 'Quiero reservar y que me lo envíen (pago en efectivo o transferencia).';
       say(texto + waButtons(pedido + detalle, 'Reservar por WhatsApp'), [
-        ['Horario', () => go('horario')],
-        ['Cómo llegar', () => go('llegar')]
+        ['🕒 Horario', () => go('horario')],
+        ['📍 Cómo llegar', () => go('llegar')]
       ]);
     },
 
     /* ----- Información ----- */
     horario() {
-      say(`<div class="bot-card"><strong>Horario</strong><small>${INFO.horarios}</small></div>`, [['Cómo llegar', () => go('llegar')]]);
+      say(`<div class="bot-card"><strong>🕒 Horario de atención</strong><small>${INFO.horarios.split(/\.\s*/).filter(Boolean).map(l => '📅 ' + l).join('<br>')}</small></div>`, [['📍 Cómo llegar', () => go('llegar')]]);
     },
     llegar() {
-      say(`<div class="bot-card"><strong>Cómo llegar</strong><small>${INFO.direccion}</small><a href="${INFO.mapa}" target="_blank" rel="noopener">Ver en Google Maps ↗</a></div>`, [['Horario', () => go('horario')]]);
+      say(`<div class="bot-card"><strong>📍 Cómo llegar</strong><small>🏬 ${INFO.direccion}</small><a href="${INFO.mapa}" target="_blank" rel="noopener">🗺️ Ver en Google Maps ↗</a></div>`, [['🕒 Horario', () => go('horario')]]);
     },
     promos() {
       const live = PROMO_ORDER.filter(g => activePromo(g)).map(g => PROMOS[g]);
       const promoTxt = live.length
-        ? '<div class="bot-card"><strong>Promociones vigentes</strong><table class="bot-table promo"><thead><tr><th></th><th scope="col">Efectivo</th><th scope="col">3 pagos</th></tr></thead><tbody>' +
-          live.map(p => `<tr><th scope="row">${esc(p.nombre)}<small>Hasta el ${shortDate(p.vence)}</small></th><td>${p.efectivo}%</td><td${p.tresPagos ? '' : ' class="none"'}>${p.tresPagos ? p.tresPagos + '%' : '—'}</td></tr>`).join('') +
+        ? '<div class="bot-card"><strong>🏷️ Promociones vigentes</strong><table class="bot-table promo"><thead><tr><th></th><th scope="col">💵 Efectivo</th><th scope="col">💳 3 pagos</th></tr></thead><tbody>' +
+          live.map(p => `<tr><th scope="row">🎉 ${esc(p.nombre)}<small>⏳ Hasta el ${shortDate(p.vence)}</small></th><td>${p.efectivo}%</td><td${p.tresPagos ? '' : ' class="none"'}>${p.tresPagos ? p.tresPagos + '%' : '—'}</td></tr>`).join('') +
           '</tbody></table><small>Efectivo incluye transferencia.</small></div>'
-        : `<div class="bot-card"><strong>Descuento por pago</strong><small>${SIN_PROMO.efectivo}% off pagando en efectivo o transferencia.</small></div>`;
-      say(promoTxt, [['Necesito presupuesto', () => go('presupuesto')]]);
+        : `<div class="bot-card"><strong>💵 Descuento por pago</strong><small>🎉 <b>${SIN_PROMO.efectivo}% off</b> pagando en efectivo o transferencia.</small></div>`;
+      say(promoTxt, [['📝 Necesito presupuesto', () => go('presupuesto')]]);
     },
     canal() {
-      say(`<div class="bot-card"><strong>Promociones exclusivas</strong><small>Seguinos en ${CANAL.nombre} y enterate antes que nadie.</small><a href="${CANAL.url}" target="_blank" rel="noopener">Ir a ${CANAL.nombre} ↗</a></div>`, []);
+      say(`<div class="bot-card"><strong>📣 Promociones exclusivas</strong><small>Seguinos en ${CANAL.nombre} y enterate antes que nadie 👇</small><a href="${CANAL.url}" target="_blank" rel="noopener">Ir a ${CANAL.nombre} ↗</a></div>`, []);
     },
     persona() {
-      say('Te atiende una persona del local.' + waButtons('Quiero atención personalizada.', 'Escribir por WhatsApp'), []);
+      say('🙋 Te atiende una persona del local. Escribile con tu consulta ya armada 👇' + waButtons('Quiero atención personalizada.', 'Escribir por WhatsApp'), []);
     },
     limite() {
-      say('Ya armaste 4 presupuestos. Para seguir, te ayudamos a elegir en persona.' +
+      say('🙌 Ya armaste 4 presupuestos. Para seguir, te ayudamos a elegir en persona 👇' +
         waButtons('Necesito ayuda para elegir las prendas.', 'Seguir por WhatsApp'), []);
     },
     respuesta(html) {
-      say(html, [['Necesito presupuesto', () => go('presupuesto')]]);
+      say(html, [['📝 Necesito presupuesto', () => go('presupuesto')]]);
     }
   };
 
@@ -650,13 +662,13 @@
       const {doc, filename} = await buildBudgetPDF();
       doc.save(filename);
       registrar('pdf', {descargo_pdf: true, ...datosPresupuesto()});
-      say('Listo, se descargó tu presupuesto en PDF. ¿Lo reservamos?', [
-        ['Reserva', () => go('reserva')],
-        ['Ver mi presupuesto', () => go('resumen')]
+      say('📄 ¡Listo! Se descargó tu presupuesto en PDF. ¿Lo reservamos? 📦', [
+        ['📦 Reserva', () => go('reserva')],
+        ['🧾 Ver mi presupuesto', () => go('resumen')]
       ]);
     } catch (e) {
-      say('No pudimos generar el PDF. Revisá tu conexión, o te lo mandamos por WhatsApp.' + waButtons(detalleParaWhatsApp(cartTotals())), [
-        ['Ver mi presupuesto', () => go('resumen')]
+      say('😕 No pudimos generar el PDF. Revisá tu conexión, o te lo mandamos por WhatsApp.' + waButtons(detalleParaWhatsApp(cartTotals())), [
+        ['🧾 Ver mi presupuesto', () => go('resumen')]
       ]);
     }
   }
@@ -672,7 +684,7 @@
   function setTelefono(text) {
     const digitos = text.replace(/\D/g, '');
     if (digitos.length < 8 || digitos.length > 13) {
-      say('Ese número no parece completo. Escribilo con código de área, por ejemplo 11 2345-6789.');
+      say('🤔 Ese número no parece completo. Escribilo con código de área, por ejemplo 11 2345-6789.');
       setTimeout(() => { expect = 'telefono'; }, 0);
       return;
     }
@@ -682,7 +694,7 @@
     avanzar();
   }
   function setNombre(text) {
-    if (text.length < 2) { say('¿Me decís tu nombre?'); setTimeout(() => { expect = 'nombre'; }, 0); return; }
+    if (text.length < 2) { say('😊 ¿Me decís tu nombre?'); setTimeout(() => { expect = 'nombre'; }, 0); return; }
     /* "juan pérez" → "Juan Pérez" */
     ctx.nombre = text.replace(/\s+/g, ' ').slice(0, 60).toLowerCase().replace(/(^|\s)\p{L}/gu, c => c.toUpperCase());
     avanzar();
