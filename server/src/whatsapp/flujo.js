@@ -21,7 +21,18 @@ const GRADOS = ['1º', '2º', '3º', '4º', '5º', '6º'];
 const ORDEN_LETRAS = ['XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL', 'XXXXL'];
 const LIMITE = 4;
 const VENTANA_MS = 72 * 60 * 60 * 1000;
-const PIE = 'Escribí volver, menú o persona cuando quieras';
+const PIE = '💬 Escribí volver, menú o persona cuando quieras';
+/* Emoji de cada tipo de prenda, para que las listas se lean de un vistazo. */
+const EMOJI_PRENDA = [
+  [/^pantal|^equipo|^jogger/, '👖'], [/^buzo|^campera|^pullover|^chaleco|^canguro/, '🧥'], [/^remera|^chomba|^musculosa|^camisa/, '👕'],
+  [/^short|^bermuda|^calza/, '🩳'], [/^pollera|^vestido|^jumper/, '👗'], [/^media/, '🧦'], [/^mochila|^morral|^bolso/, '🎒'],
+  [/^delantal|^guardapolvo/, '🥼'], [/^accesorio|^numero|^vinilo/, '🏷️']
+];
+const emojiDe = tipo => {
+  const t = String(tipo).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  return (EMOJI_PRENDA.find(([re]) => re.test(t)) || [null, '🔹'])[1];
+};
+const EMOJI_LINEA = {Premium: '⭐', 'Clásica': '✔️'};
 
 const normal = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const corta = (s, n) => (s.length <= n ? s : s.slice(0, n - 1) + '…');
@@ -48,6 +59,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
   const lineaDe = p => (p.linea === 'Clásica' ? 'Clásica' : p.linea === 'Premium' && p.promo !== 'C' ? 'Premium' : '');
   const tipoDe = p => (p.categoria === 'Accesorios' ? 'Accesorios' : p.nombre.split(' ')[0]);
   const talleTxt = t => (t === 'Único' ? 'talle único' : 'talle ' + t);
+  const cap = s => s[0].toUpperCase() + s.slice(1);
   function tallekey(label) {
     const [num, letras] = String(label).toUpperCase().split('/').map(s => s.trim());
     return letras && /^\d$/.test(num) ? letras : num;
@@ -135,45 +147,45 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
   /* ---------- Pasos: qué se muestra en cada uno ---------- */
   const R = {
     menu(e) {
-      return [lista('¡Hola! Soy el asistente automático de *Uniformes M*. Te ayudo con precios, talles, promociones, horarios y cómo llegar. ¿Qué necesitás?', [
-        {id: 'm:presupuesto', titulo: 'Necesito presupuesto'},
-        {id: 'm:colegios', titulo: 'Colegios', descripcion: 'Con qué colegios trabajamos'},
-        {id: 'm:horario', titulo: 'Horario'},
-        {id: 'm:llegar', titulo: 'Cómo llegar'},
-        {id: 'm:promos', titulo: 'Promociones'},
-        {id: 'm:canal', titulo: 'Promos exclusivas', descripcion: 'Seguinos en nuestro canal'},
-        {id: 'm:persona', titulo: 'Atención personalizada'}
+      return [lista('👋 ¡Hola! Soy el asistente automático de *Uniformes M* 🎒\n\nTe ayudo con:\n💲 Precios y presupuestos\n📏 Talles\n🏷️ Promociones\n🕒 Horarios y 📍 cómo llegar\n\n¿Qué necesitás? 👇', [
+        {id: 'm:presupuesto', titulo: '📝 Necesito presupuesto', descripcion: 'Precios para tu colegio y talle'},
+        {id: 'm:colegios', titulo: '🏫 Colegios', descripcion: 'Con qué colegios trabajamos'},
+        {id: 'm:horario', titulo: '🕒 Horario'},
+        {id: 'm:llegar', titulo: '📍 Cómo llegar'},
+        {id: 'm:promos', titulo: '🏷️ Promociones'},
+        {id: 'm:canal', titulo: '📣 Promos exclusivas', descripcion: 'Seguinos en nuestro canal'},
+        {id: 'm:persona', titulo: '🙋 Hablar con alguien', descripcion: 'Atención personalizada del local'}
       ], e, 'Ver menú')];
     },
     colegios(e) {
-      return [lista('Trabajamos con estas instituciones. Elegí la tuya:', SCHOOL_ORDER.map(id => filaColegio('cv:', id)), e, 'Ver colegios')];
+      return [lista('🏫 Trabajamos con estas instituciones.\nElegí la tuya 👇', SCHOOL_ORDER.map(id => filaColegio('cv:', id)), e, 'Ver colegios')];
     },
     colegioElegido(e, id) {
-      return [botones(`Hacemos los uniformes de *${SCHOOLS[id]}*. ¿Necesitás presupuesto?`, [
-        {id: 'p:si', titulo: 'Necesito presupuesto'}, {id: 'nav:volver', titulo: 'Volver'}, {id: 'nav:menu', titulo: 'Menú'}
+      return [botones(`✅ Hacemos los uniformes de *${SCHOOLS[id]}*.\n\n¿Armamos tu presupuesto? 📝`, [
+        {id: 'p:si', titulo: '📝 Presupuesto'}, {id: 'nav:volver', titulo: '↩️ Volver'}, {id: 'nav:menu', titulo: '🏠 Menú'}
       ])];
     },
     colegio(e) {
-      return [lista('¿De qué colegio?', SCHOOL_ORDER.map(id => filaColegio('col:', id)), e, 'Ver colegios')];
+      return [lista('🏫 ¿De qué colegio es el uniforme?', SCHOOL_ORDER.map(id => filaColegio('col:', id)), e, 'Ver colegios')];
     },
     nombre() {
-      return [texto('Contame, ¿cuál es tu nombre?')];
+      return [texto('😊 ¡Genial! Para armarte el presupuesto, ¿cómo te llamás?')];
     },
     talle(e) {
       const tl = tallesDisponibles(e.ctx);
       const ejemplos = ['8', '12', '16', '44', 'XL'].filter(t => tl.includes(t)).slice(0, 3);
-      return [texto(`¿Qué talle usa? Escribilo, por ejemplo *${(ejemplos.length ? ejemplos : tl.slice(0, 3)).join('*, *')}*.\nSi no lo sabés, escribí *no sé*.`)];
+      return [texto(`📏 ¿Qué talle usa?\nEscribilo, por ejemplo *${(ejemplos.length ? ejemplos : tl.slice(0, 3)).join('*, *')}*.\n\n🤷 Si no lo sabés, escribí *no sé*.`)];
     },
     anio(e) {
       const q = preguntas(e.ctx.colegio);
       const opciones = q.fijo === 'Jardín' ? SALAS : q.fijo === 'Profesorado' ? GRADOS.slice(0, 4)
         : (q.niveles || []).includes('Jardín') ? [...SALAS, ...GRADOS] : GRADOS;
-      return [lista(q.fijo === 'Jardín' ? '¿Qué sala?' : '¿Qué año de curso?', opciones.map(a => ({id: 'anio:' + a, titulo: a})), e, 'Elegir')];
+      return [lista(q.fijo === 'Jardín' ? '🧸 ¿Qué sala?' : '🎓 ¿Qué año cursa?', opciones.map(a => ({id: 'anio:' + a, titulo: a})), e, 'Elegir')];
     },
     nivel(e) {
       const q = preguntas(e.ctx.colegio);
       const niveles = q.niveles.filter(n => n !== 'Jardín');
-      return [botones('¿Qué nivel?', niveles.map(n => ({id: 'niv:' + n, titulo: n})))];
+      return [botones('🏫 ¿Qué nivel?', niveles.map(n => ({id: 'niv:' + n, titulo: n})))];
     },
     lista(e) {
       const ctx = e.ctx;
@@ -189,22 +201,22 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
       const fmt = arr => `${arr.length > 1 || !ctx.talle ? 'desde ' : ''}${pesos(Math.min(...arr))}`;
       const filas = [...tipos].map(([tipo, t]) => {
         const partes = [];
-        if (t.Premium.length) partes.push('Premium ' + fmt(t.Premium));
-        if (t['Clásica'].length) partes.push('Clásica ' + fmt(t['Clásica']));
+        if (t.Premium.length) partes.push('⭐ Premium ' + fmt(t.Premium));
+        if (t['Clásica'].length) partes.push('✔️ Clásica ' + fmt(t['Clásica']));
         if (!partes.length) partes.push(fmt(t['']));
-        return `• *${tipo}*: ${partes.join(' · ')}`;
+        return `${emojiDe(tipo)} *${tipo}*\n      ${partes.join('\n      ')}`;
       });
       const titulo = [SCHOOLS[ctx.colegio], [ctx.nivel, ctx.anio].filter(Boolean).join(' '), ctx.talle ? 'talle ' + ctx.talle : 'todos los talles'].join(' · ');
       const hay = l => prendasDelPedido(ctx).some(p => lineaDe(p) === l);
       return [
-        texto(`*${(ctx.nombre || '').split(' ')[0]}, tu presupuesto en precio de lista*\n_${titulo}_\n\n${filas.join('\n') || 'No tenemos ese talle cargado; igual podés armar el presupuesto y te mostramos los talles de cada prenda.'}`),
-        lista('*Armemos tu presupuesto*: elegí las prendas y te sumo todo con la promoción aplicada. También podés ver cada línea con sus promociones.', [
-          {id: 'a:armar', titulo: 'Armar mi presupuesto'},
-          ...(hay('Clásica') ? [{id: 'linea:Clásica', titulo: 'Línea Clásica'}] : []),
-          ...(hay('Premium') ? [{id: 'linea:Premium', titulo: 'Línea Premium'}] : []),
-          {id: 'a:reserva', titulo: 'Reserva'},
-          {id: 'p:otro', titulo: 'Quiero otro presupuesto'},
-          {id: 'm:persona', titulo: 'Atención personalizada'}
+        texto(`🧾 *${(ctx.nombre || '').split(' ')[0]}, estos son los precios de lista*\n_🏫 ${titulo}_\n\n${filas.join('\n\n') || 'No tenemos ese talle cargado; igual podés armar el presupuesto y te mostramos los talles de cada prenda.'}`),
+        lista('🛒 *Armemos tu presupuesto*\nElegí las prendas y te sumo todo con la promoción aplicada 💸\n\nTambién podés ver cada línea con sus promociones.', [
+          {id: 'a:armar', titulo: '🛒 Armar mi presupuesto'},
+          ...(hay('Clásica') ? [{id: 'linea:Clásica', titulo: '✔️ Línea Clásica'}] : []),
+          ...(hay('Premium') ? [{id: 'linea:Premium', titulo: '⭐ Línea Premium'}] : []),
+          {id: 'a:reserva', titulo: '📦 Reserva'},
+          {id: 'p:otro', titulo: '🔄 Otro presupuesto'},
+          {id: 'm:persona', titulo: '🙋 Hablar con alguien', descripcion: 'Atención personalizada del local'}
         ], e)
       ];
     },
@@ -219,55 +231,55 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
         if (!actual || precio < actual.lista) tipos.set(tipo, {...precios(precio, p.promo), n: (actual ? actual.n : 0) + 1});
         else actual.n++;
       });
-      const filas = [...tipos].map(([tipo, r]) => `• *${tipo}*: ${r.n > 1 || !ctx.talle ? 'desde ' : ''}${pesos(r.lista)} de lista · ${pesos(r.efectivo)} efectivo · ${pesos(r.tresPagos)} en 3 pagos`);
+      const filas = [...tipos].map(([tipo, r]) => `${emojiDe(tipo)} *${tipo}* ${r.n > 1 || !ctx.talle ? 'desde ' : ''}${pesos(r.lista)}\n      💵 ${pesos(r.efectivo)} efectivo · 💳 ${pesos(r.tresPagos)} en 3 pagos`);
       const grupos = [...new Set(prendasDelPedido(ctx).filter(p => lineaDe(p) === linea).map(p => p.promo))];
-      const promos = grupos.map(g => {
+      const promos = [...new Set(grupos.map(g => {
         const p = activePromo(g);
         const d = descuentos(g);
         const pct = v => (v ? v + '% off' : 'precio de lista');
-        return `_${p ? p.nombre + ' (hasta el ' + fecha(p.vence) + ')' : 'Línea ' + linea}_: efectivo o transferencia ${pct(d.efectivo)} · 3 pagos ${pct(d.tresPagos)} · 6 pagos ${pct(SEIS_PAGOS.descuento)}`;
-      });
+        return `🏷️ *${p ? p.nombre + ' (hasta el ' + fecha(p.vence) + ')' : 'Formas de pago'}*\n💵 Efectivo o transferencia: ${pct(d.efectivo)}\n💳 3 pagos: ${pct(d.tresPagos)}\n💳 6 pagos: ${pct(SEIS_PAGOS.descuento)}`;
+      }))];
       const otra = linea === 'Premium' ? 'Clásica' : 'Premium';
       return [
-        texto(`*Línea ${linea}*${ctx.talle ? ' · talle ' + ctx.talle : ''}\n\n${filas.join('\n')}\n\n${promos.join('\n')}\n\nCon otros medios de pago, precio de lista.`),
-        lista('¿Seguimos?', [
-          {id: 'a:armar', titulo: 'Armar mi presupuesto'},
-          ...(prendasDelPedido(ctx).some(p => lineaDe(p) === otra) ? [{id: 'linea:' + otra, titulo: 'Ver línea ' + otra}] : []),
-          {id: 'a:reserva', titulo: 'Reserva'},
-          {id: 'p:otro', titulo: 'Quiero otro presupuesto'},
-          {id: 'm:persona', titulo: 'Atención personalizada'}
+        texto(`${EMOJI_LINEA[linea] || ''} *Línea ${linea}*${ctx.talle ? ' · talle ' + ctx.talle : ''}\n\n${filas.join('\n\n')}\n\n${promos.join('\n\n')}\n\n_Con otros medios de pago, precio de lista._`),
+        lista('👉 ¿Seguimos?', [
+          {id: 'a:armar', titulo: '🛒 Armar mi presupuesto'},
+          ...(prendasDelPedido(ctx).some(p => lineaDe(p) === otra) ? [{id: 'linea:' + otra, titulo: `${EMOJI_LINEA[otra]} Ver línea ${otra}`}] : []),
+          {id: 'a:reserva', titulo: '📦 Reserva'},
+          {id: 'p:otro', titulo: '🔄 Otro presupuesto'},
+          {id: 'm:persona', titulo: '🙋 Hablar con alguien', descripcion: 'Atención personalizada del local'}
         ], e)
       ];
     },
     prendas(e, arg = {}) {
       const tipos = [...new Set(productosDelColegio(e.ctx).map(tipoDe))];
-      const filas = tipos.map(t => ({id: 'tipo:' + t, titulo: t}));
-      if (e.ctx.cart.length) filas.unshift({id: 'r:ver', titulo: 'Ver mi presupuesto'});
-      return [lista(arg.otra ? '¿Qué otra prenda sumamos?' : '¿Qué prendas necesitás? Elegí una y después te pregunto el modelo y la cantidad.', filas, e, 'Ver prendas')];
+      const filas = tipos.map(t => ({id: 'tipo:' + t, titulo: `${emojiDe(t)} ${t}`}));
+      if (e.ctx.cart.length) filas.unshift({id: 'r:ver', titulo: '🧾 Ver mi presupuesto'});
+      return [lista(arg.otra ? '➕ ¿Qué otra prenda sumamos?' : '👕 ¿Qué prendas necesitás?\nElegí una y después te pregunto el modelo y la cantidad.', filas, e, 'Ver prendas')];
     },
     variante(e, tipo) {
       const opciones = productosDelColegio(e.ctx).filter(p => tipoDe(p) === tipo);
-      return [lista(`¿Qué ${tipo === 'Accesorios' ? 'accesorio' : tipo.toLowerCase()}?`, opciones.map(p => {
+      return [lista(`${emojiDe(tipo)} ¿Qué ${tipo === 'Accesorios' ? 'accesorio' : tipo.toLowerCase()}?`, opciones.map(p => {
         const precio = precioEnTalle(p, e.ctx);
         const linea = lineaDe(p);
-        return {id: 'var:' + p.id, titulo: p.nombre, descripcion: [linea, precio != null && e.ctx.talle ? pesos(precio) + ' de lista' : '', p.nombre.length > 24 ? p.nombre : ''].filter(Boolean).join(' · ')};
+        return {id: 'var:' + p.id, titulo: p.nombre, descripcion: [linea ? `${EMOJI_LINEA[linea]} ${linea}` : '', precio != null && e.ctx.talle ? pesos(precio) + ' de lista' : '', p.nombre.length > 24 ? p.nombre : ''].filter(Boolean).join(' · ')};
       }), e, 'Ver modelos')];
     },
     talleItem(e, id) {
       const p = PRODUCTS[id];
-      return [lista(e.ctx.talle ? `Esa prenda no viene en talle ${e.ctx.talle}. ¿Qué talle querés?` : '¿En qué talle?',
+      return [lista(e.ctx.talle ? `😕 Esa prenda no viene en talle ${e.ctx.talle}.\n📏 ¿Qué talle querés?` : '📏 ¿En qué talle?',
         tallesDe(p, e.ctx).map(t => ({id: `ti:${id}:${t.ti}`, titulo: t.t, descripcion: pesos(t.p) + ' de lista'})), e, 'Ver talles')];
     },
     cantidad(e, {id, ti}) {
       const p = PRODUCTS[id];
-      return [botones(`*${p.nombre}*, ${talleTxt(p.talles[ti].t)}: ${pesos(p.talles[ti].p)} de lista.\n¿Cuántas? También podés escribir el número.`,
+      return [botones(`${emojiDe(p.nombre.split(' ')[0])} *${p.nombre}*\n📏 ${cap(talleTxt(p.talles[ti].t))} · 💲 ${pesos(p.talles[ti].p)} de lista\n\n🔢 ¿Cuántas querés? También podés escribir el número.`,
         [1, 2, 3].map(n => ({id: 'cant:' + n, titulo: String(n)})))];
     },
     agregado(e, {id, ti, qty}) {
       const p = PRODUCTS[id];
       const n = e.ctx.cart.reduce((a, it) => a + it.qty, 0);
-      return [botones(`Listo, agregué *${qty} × ${p.nombre}* (${talleTxt(p.talles[ti].t)}). Llevás ${n} ${n === 1 ? 'prenda' : 'prendas'}.`, [
-        {id: 'r:ver', titulo: 'Ver presupuesto'}, {id: 'r:otra', titulo: 'Agregar otra prenda'}
+      return [botones(`✅ ¡Listo! Agregué *${qty} × ${p.nombre}* (${talleTxt(p.talles[ti].t)}).\n🛒 Llevás ${n} ${n === 1 ? 'prenda' : 'prendas'}.`, [
+        {id: 'r:ver', titulo: '🧾 Ver presupuesto'}, {id: 'r:otra', titulo: '➕ Agregar otra'}
       ])];
     },
     resumen(e) {
@@ -278,35 +290,35 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
       const filas = ctx.cart.map(it => {
         const p = PRODUCTS[it.id];
         const tl = p.talles[it.ti];
-        return `• ${it.qty} × ${p.nombre} (${talleTxt(tl.t)}${lineaDe(p) ? ' · ' + lineaDe(p) : ''}): ${pesos(tl.p * it.qty)}`;
+        return `${emojiDe(p.nombre.split(' ')[0])} *${it.qty} × ${p.nombre}*\n      ${cap(talleTxt(tl.t))}${lineaDe(p) ? ' · ' + lineaDe(p) : ''} · ${pesos(tl.p * it.qty)}`;
       });
       return [
         texto([
-          `*Tu presupuesto*\n_${SCHOOLS[ctx.colegio]}${ctx.nivel ? ' · ' + [ctx.nivel, ctx.anio].filter(Boolean).join(' ') : ''}_`,
-          filas.join('\n'),
-          `Precio de lista: ${pesos(t.lista)}\n*Efectivo o transferencia: ${pesos(t.efectivo)}*${t.lista > t.efectivo ? ` (ahorrás ${pesos(t.lista - t.efectivo)})` : ''}\nEn 3 pagos: ${pesos(t.tresPagos)} (3 de ${pesos(t.tresPagos / 3)})\nEn 6 pagos: ${pesos(t.seisPagos)} (6 de ${pesos(t.seisPagos / 6)})`,
-          `${vence.length ? `Promoción válida hasta el ${fecha(vence[0])}. ` : ''}Confirmamos stock al reservar.`
+          `🧾 *Tu presupuesto*\n_🏫 ${SCHOOLS[ctx.colegio]}${ctx.nivel ? ' · ' + [ctx.nivel, ctx.anio].filter(Boolean).join(' ') : ''}_`,
+          filas.join('\n\n'),
+          `━━━━━━━━━━━━━━━\nPrecio de lista: ${pesos(t.lista)}\n\n💵 *Efectivo o transferencia: ${pesos(t.efectivo)}*${t.lista > t.efectivo ? `\n      🎉 Ahorrás ${pesos(t.lista - t.efectivo)}` : ''}\n💳 3 pagos: ${pesos(t.tresPagos)} (3 de ${pesos(t.tresPagos / 3)})\n💳 6 pagos: ${pesos(t.seisPagos)} (6 de ${pesos(t.seisPagos / 6)})`,
+          `${vence.length ? `⏳ Promoción válida hasta el ${fecha(vence[0])}.\n` : ''}📦 Confirmamos stock al reservar.`
         ].join('\n\n')),
-        lista('¿Cómo seguimos?', [
-          {id: 'rv:retiro', titulo: 'Reservo y retiro', descripcion: 'Retirás en el local de Villa Ballester'},
-          {id: 'rv:envio', titulo: 'Reservo con envío', descripcion: 'Solo efectivo o transferencia'},
-          {id: 'r:otra', titulo: 'Agregar otra prenda'},
-          {id: 'r:quitar', titulo: 'Quitar una prenda'},
-          {id: 'p:otro', titulo: 'Quiero otro presupuesto'},
-          {id: 'm:persona', titulo: 'Atención personalizada'}
+        lista('👉 ¿Cómo seguimos?', [
+          {id: 'rv:retiro', titulo: '🏬 Reservo y retiro', descripcion: 'Retirás en el local de Villa Ballester'},
+          {id: 'rv:envio', titulo: '🚚 Reservo con envío', descripcion: 'Solo efectivo o transferencia'},
+          {id: 'r:otra', titulo: '➕ Agregar otra prenda'},
+          {id: 'r:quitar', titulo: '➖ Quitar una prenda'},
+          {id: 'p:otro', titulo: '🔄 Otro presupuesto'},
+          {id: 'm:persona', titulo: '🙋 Hablar con alguien', descripcion: 'Atención personalizada del local'}
         ], e)
       ];
     },
     quitar(e) {
-      return [lista('¿Cuál quitamos?', e.ctx.cart.map((it, i) => {
+      return [lista('➖ ¿Cuál quitamos?', e.ctx.cart.map((it, i) => {
         const p = PRODUCTS[it.id];
         return {id: 'q:' + i, titulo: `${it.qty} × ${p.nombre}`, descripcion: talleTxt(p.talles[it.ti].t)};
       }), e, 'Ver prendas')];
     },
     reserva(e) {
-      return [lista('¿Cómo preferís recibirlo?', [
-        {id: 'rv:retiro', titulo: 'Reservo y retiro', descripcion: 'Retirás en el local de Villa Ballester'},
-        {id: 'rv:envio', titulo: 'Reservo con envío', descripcion: 'Solo efectivo o transferencia'}
+      return [lista('📦 ¿Cómo preferís recibirlo?', [
+        {id: 'rv:retiro', titulo: '🏬 Reservo y retiro', descripcion: 'Retirás en el local de Villa Ballester'},
+        {id: 'rv:envio', titulo: '🚚 Reservo con envío', descripcion: 'Solo efectivo o transferencia'}
       ], e)];
     },
     reservaFin(e, modo) {
@@ -316,34 +328,34 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
       const pedido = (modo === 'retiro' ? 'Quiero reservar y retirar en el local.' : 'Quiero reservar y que me lo envíen (pago en efectivo o transferencia).') +
         (conCart ? '\n' + detalle(ctx) : '');
       const intro = modo === 'retiro'
-        ? `*Reservá y retirá*\nTe esperamos en ${LOCAL.direccion}.\n${LOCAL.horarios}`
-        : '*Reservá y te lo mandamos*\nCon envío, el pago es solo en efectivo o por transferencia.';
+        ? `🏬 *Reservá y retirá*\n📍 Te esperamos en ${LOCAL.direccion}.\n🕒 ${LOCAL.horarios}`
+        : '🚚 *Reservá y te lo mandamos*\n💵 Con envío, el pago es solo en efectivo o por transferencia.';
       return [
-        texto(`${intro}\n\nPara confirmar la reserva, escribile a una persona del local con tu pedido ya armado:\n${linkLocal(e, pedido, 0)}\n\nU otro número: ${linkLocal(e, pedido, 1)}`),
-        botones('¿Algo más?', [{id: 'nav:menu', titulo: 'Menú'}, {id: 'p:otro', titulo: 'Otro presupuesto'}])
+        texto(`${intro}\n\n👉 Para confirmar la reserva, escribile a una persona del local con tu pedido ya armado:\n${linkLocal(e, pedido, 0)}\n\n📱 U otro número:\n${linkLocal(e, pedido, 1)}`),
+        botones('✨ ¿Algo más?', [{id: 'nav:menu', titulo: '🏠 Menú'}, {id: 'p:otro', titulo: '🔄 Otro presupuesto'}])
       ];
     },
     horario() {
-      return [botones(`*Horario*\n${LOCAL.horarios}`, [{id: 'm:llegar', titulo: 'Cómo llegar'}, {id: 'm:presupuesto', titulo: 'Necesito presupuesto'}, {id: 'nav:menu', titulo: 'Menú'}])];
+      return [botones(`🕒 *Horario de atención*\n\n${LOCAL.horarios.split(/\.\s*/).filter(Boolean).map(l => '📅 ' + l).join('\n')}`, [{id: 'm:llegar', titulo: '📍 Cómo llegar'}, {id: 'm:presupuesto', titulo: '📝 Presupuesto'}, {id: 'nav:menu', titulo: '🏠 Menú'}])];
     },
     llegar() {
-      return [botones(`*Cómo llegar*\n${LOCAL.direccion}\n${LOCAL.mapa}`, [{id: 'm:horario', titulo: 'Horario'}, {id: 'm:presupuesto', titulo: 'Necesito presupuesto'}, {id: 'nav:menu', titulo: 'Menú'}])];
+      return [botones(`📍 *Cómo llegar*\n\n🏬 ${LOCAL.direccion}\n\n🗺️ ${LOCAL.mapa}`, [{id: 'm:horario', titulo: '🕒 Horario'}, {id: 'm:presupuesto', titulo: '📝 Presupuesto'}, {id: 'nav:menu', titulo: '🏠 Menú'}])];
     },
     promos() {
       const live = PROMO_ORDER.filter(g => activePromo(g)).map(g => PROMOS[g]);
       const cuerpo = live.length
-        ? '*Promociones vigentes*\n' + live.map(p => `• ${p.nombre}: *${p.efectivo}% off* en efectivo o transferencia${p.tresPagos ? `, ${p.tresPagos}% off en 3 pagos` : ''}. Hasta el ${fecha(p.vence)}.`).join('\n')
-        : `*Descuento por pago*\n${SIN_PROMO.efectivo}% off pagando en efectivo o transferencia.`;
-      return [botones(cuerpo, [{id: 'm:presupuesto', titulo: 'Necesito presupuesto'}, {id: 'nav:menu', titulo: 'Menú'}])];
+        ? '🏷️ *Promociones vigentes*\n\n' + live.map(p => `🎉 *${p.nombre}*\n      💵 *${p.efectivo}% off* en efectivo o transferencia${p.tresPagos ? `\n      💳 ${p.tresPagos}% off en 3 pagos` : ''}\n      ⏳ Hasta el ${fecha(p.vence)}`).join('\n\n')
+        : `💵 *Descuento por pago*\n\n🎉 *${SIN_PROMO.efectivo}% off* pagando en efectivo o transferencia.`;
+      return [botones(cuerpo, [{id: 'm:presupuesto', titulo: '📝 Presupuesto'}, {id: 'nav:menu', titulo: '🏠 Menú'}])];
     },
     canal() {
-      return [botones('*Promociones exclusivas*\nSeguinos en Instagram y enterate antes que nadie:\nhttps://www.instagram.com/uniformescolegialesm/', [{id: 'nav:menu', titulo: 'Menú'}])];
+      return [botones('📣 *Promociones exclusivas*\n\nSeguinos en Instagram y enterate antes que nadie 👇\nhttps://www.instagram.com/uniformescolegialesm/', [{id: 'nav:menu', titulo: '🏠 Menú'}])];
     },
     persona(e) {
-      return [texto(`Te atiende una persona del local. Escribile acá, con tu consulta ya armada:\n${linkLocal(e, 'Quiero atención personalizada.', 0)}\n\nU otro número: ${linkLocal(e, 'Quiero atención personalizada.', 1)}\n\nPara volver al menú, escribí *menú*.`)];
+      return [texto(`🙋 *Te atiende una persona del local*\n\nEscribile acá, con tu consulta ya armada 👇\n${linkLocal(e, 'Quiero atención personalizada.', 0)}\n\n📱 U otro número:\n${linkLocal(e, 'Quiero atención personalizada.', 1)}\n\n🏠 Para volver al menú, escribí *menú*.`)];
     },
     limite(e) {
-      return [texto(`Ya armaste 4 presupuestos. Para seguir, te ayudamos a elegir en persona:\n${linkLocal(e, 'Necesito ayuda para elegir las prendas.', 0)}`)];
+      return [texto(`🙌 Ya armaste 4 presupuestos.\nPara seguir, te ayudamos a elegir en persona 👇\n${linkLocal(e, 'Necesito ayuda para elegir las prendas.', 0)}`)];
     }
   };
 
@@ -489,7 +501,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
         if (valor === 'volver') return volver(e, out);
         return ir(e, out, 'persona');
       default:
-        out.push(texto('No reconocí esa opción.'));
+        out.push(texto('🤔 No reconocí esa opción.'));
         return actual ? mostrar(e, out) : inicio(e, out);
     }
   }
@@ -503,7 +515,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
 
     if (actual.paso === 'nombre' && !textoLibreParece(q)) {
       const nombre = original.replace(/\s+/g, ' ').trim().slice(0, 60);
-      if (nombre.length < 2) { out.push(texto('¿Me decís tu nombre?')); return; }
+      if (nombre.length < 2) { out.push(texto('😊 ¿Me decís tu nombre?')); return; }
       e.ctx.nombre = nombre.toLowerCase().replace(/(^|\s)\p{L}/gu, c => c.toUpperCase());
       return avanzar(e, out);
     }
@@ -512,14 +524,14 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
       const pedido = q.replace(/talle/g, '').replace(/\s+/g, '').toUpperCase();
       const tl = tallesDisponibles(e.ctx);
       if (tl.includes(pedido)) { e.ctx.talle = pedido; return avanzar(e, out); }
-      if (!textoLibre(e, out, q)) out.push(texto(`No tenemos el talle "${original.trim()}" para este colegio. Los talles son: ${tl.join(', ')}. Escribí uno o *no sé*.`));
+      if (!textoLibre(e, out, q)) out.push(texto(`🤔 No tenemos el talle "${original.trim()}" para este colegio.\n📏 Los talles son: ${tl.join(', ')}.\n\nEscribí uno o *no sé*.`));
       return;
     }
     if (actual.paso === 'cantidad' && /^\d{1,2}$/.test(q) && Number(q) >= 1 && Number(q) <= 50) {
       return agregar(e, out, actual.arg.id, actual.arg.ti, Number(q));
     }
     if (textoLibre(e, out, q)) return;
-    out.push(texto('No entendí. Elegí una de las opciones o escribí *menú* para empezar de nuevo.'));
+    out.push(texto('🤔 No entendí. Elegí una de las opciones o escribí *menú* para empezar de nuevo.'));
     mostrar(e, out);
   }
   const textoLibreParece = q => q.includes('?') || q.split(' ').length > 4 ||
