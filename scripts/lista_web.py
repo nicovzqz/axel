@@ -7,6 +7,9 @@ Formato (una fila por prenda y por colegio):
 - Colegio: nombre exacto de la lista COLEGIOS (una sola por fila).
 - Nivel: Jardín, Primaria, Secundaria o Profesorado. Varios, separados por coma.
   Vacío = la prenda se ofrece en todos los niveles del colegio.
+  Si una prenda trae talles distintos según el nivel, va en una fila por nivel (mismo Colegio,
+  Prenda, Modelo y Línea), cada una con sus talles: se juntan en una sola prenda y el asistente
+  muestra a cada nivel solo sus talles.
 - Prenda: Pantalón, Buzo, Campera, Remera, Chomba, Pollera, Short, Bermuda, Calza, Equipo,
   Pullover, Chaleco, Delantal, Medias, Mochila, Morral...
 - Modelo: lo que distingue esta prenda de otras del mismo tipo ("fino achupinado").
@@ -23,6 +26,7 @@ Uso:
 genera precios.js, que es lo que lee el sitio.
 """
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -155,7 +159,7 @@ def read_rows(path):
 def build(path):
     colegio_id = {norm(v): k for k, v in COLEGIOS.items()}
     talle_cols = {norm(t): t for t in TALLES}
-    productos, avisos = [], []
+    grupos, avisos = {}, []
     for n, r in enumerate(read_rows(path), start=2):
         r = {str(k).strip(): v for k, v in r.items() if k is not None}
         if not any(str(v).strip() for v in r.values()):
@@ -176,22 +180,55 @@ def build(path):
                 niveles.append(NIVELES[norm(part)])
             elif norm(part):
                 avisos.append(f'fila {n}: nivel desconocido "{part.strip()}"')
-        talles = []
+        talles = {}
         for k, v in r.items():
             t = talle_cols.get(norm(k))
             p = precio(v) if t else None
             if t and p:
-                talles.append({'t': t, 'p': p})
-        talles.sort(key=lambda x: TALLES.index(x['t']))
+                talles[t] = p
         if not talles:
             avisos.append(f'fila {n}: {prenda} {modelo} no tiene precios')
             continue
-        nombre = (prenda + ' ' + modelo).strip()
-        productos.append({
-            'id': f'w{n}', 'nombre': nombre[:1].upper() + nombre[1:], 'detalle': str(r.get('Detalle', '')).strip(),
-            'linea': linea, 'categoria': categoria(prenda), 'promo': promo(prenda, modelo, linea),
-            'colegios': [col], 'niveles': niveles, 'talles': talles,
-        })
+        clave = (col, norm(prenda), norm(modelo), linea)
+        g = grupos.get(clave)
+        if g is None:
+            nombre = (prenda + ' ' + modelo).strip()
+            g = grupos[clave] = {
+                'id': 'w' + hashlib.sha1('|'.join(clave).encode()).hexdigest()[:8],
+                'nombre': nombre[:1].upper() + nombre[1:], 'detalle': str(r.get('Detalle', '')).strip(),
+                'linea': linea, 'categoria': categoria(prenda), 'promo': promo(prenda, modelo, linea),
+                'colegios': [col], 'talles': {},
+            }
+        elif not g['detalle']:
+            g['detalle'] = str(r.get('Detalle', '')).strip()
+        # Cada talle guarda sus niveles; None = todos los niveles.
+        for t, p in talles.items():
+            prev = g['talles'].get(t)
+            if prev and prev['p'] != p:
+                avisos.append(f'fila {n}: {g["nombre"]} talle {t} tiene otro precio en otra fila ({prev["p"]} y {p}); queda {prev["p"]}')
+            if prev is None:
+                g['talles'][t] = {'p': p, 'n': set(niveles) if niveles else None}
+            elif prev['n'] is not None:
+                prev['n'] = prev['n'] | set(niveles) if niveles else None
+    productos = []
+    orden_niv = list(NIVELES.values())
+    for g in grupos.values():
+        talles = []
+        for t in sorted(g['talles'], key=TALLES.index):
+            x = g['talles'][t]
+            item = {'t': t, 'p': x['p']}
+            if x['n'] is not None:
+                item['n'] = sorted(x['n'], key=orden_niv.index)
+            talles.append(item)
+        # La prenda vale para todos los niveles si algún talle no dice nivel.
+        if all('n' in t for t in talles):
+            niveles = sorted({n for t in talles for n in t['n']}, key=orden_niv.index)
+            if all(t['n'] == niveles for t in talles):
+                for t in talles:
+                    del t['n']
+        else:
+            niveles = []
+        productos.append({**g, 'niveles': niveles, 'talles': talles})
     return productos, avisos
 
 
@@ -210,7 +247,7 @@ def main():
                    '. No editar a mano. */\nwindow.LISTA = ' + json.dumps(data, ensure_ascii=False, indent=1) + ';\n',
                    encoding='utf-8')
     con_nivel = sum(1 for p in productos if p['niveles'])
-    print(f'{len(productos)} filas -> {out.name} ({con_nivel} con nivel, {len(productos) - con_nivel} para todos los niveles)')
+    print(f'{len(productos)} prendas -> {out.name} ({con_nivel} con nivel, {len(productos) - con_nivel} para todos los niveles)')
 
 
 if __name__ == '__main__':

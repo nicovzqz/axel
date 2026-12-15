@@ -311,18 +311,25 @@
   /* Prendas del colegio y nivel elegidos (sin nivel elegido todavía: todas las del colegio). */
   function productosDelColegio() {
     return LISTA.productos.filter(p => p.colegios.includes(ctx.colegio) &&
-      (!ctx.nivel || !p.niveles || !p.niveles.length || p.niveles.includes(ctx.nivel)));
+      (!ctx.nivel || !p.niveles || !p.niveles.length || p.niveles.includes(ctx.nivel)) && tallesDe(p).length);
   }
   function prendasDelPedido() {
     return productosDelColegio().filter(p => p.categoria !== 'Accesorios');
   }
   const tipoDe = p => p.categoria === 'Accesorios' ? 'Accesorios' : p.nombre.split(' ')[0];
+  /* Talles de la prenda para el nivel elegido (cada talle puede decir sus niveles en "n").
+     Conservan "ti", su posición en p.talles, que es lo que guarda el pedido. */
+  function tallesDe(p) {
+    return p.talles.map((t, ti) => ({...t, ti})).filter(t => !ctx.nivel || !t.n || t.n.includes(ctx.nivel));
+  }
   function talleIndex(p, talle = ctx.talle) {
-    if (p.talles.length === 1) return 0;
-    return talle ? p.talles.findIndex(t => tallekey(t.t) === talle) : -1;
+    const ts = tallesDe(p);
+    if (ts.length === 1) return ts[0].ti;
+    const t = talle ? ts.find(t => tallekey(t.t) === talle) : null;
+    return t ? t.ti : -1;
   }
   function precioEnTalle(p) {
-    if (!ctx.talle) return Math.min(...p.talles.map(t => t.p));
+    if (!ctx.talle) return Math.min(...tallesDe(p).map(t => t.p));
     const i = talleIndex(p);
     return i >= 0 ? p.talles[i].p : null;
   }
@@ -333,7 +340,7 @@
     return totals(ctx.cart.map(({id, ti, qty}) => ({id, ti, qty})));
   }
   function talles() {
-    const set = new Set(prendasDelPedido().flatMap(p => p.talles.map(t => tallekey(t.t))));
+    const set = new Set(prendasDelPedido().flatMap(p => tallesDe(p).map(t => tallekey(t.t))));
     const nums = [...set].filter(t => /^\d+$/.test(t)).sort((a, b) => a - b);
     const letras = [...set].filter(t => !/^\d+$/.test(t) && t !== 'ÚNICO').sort((a, b) => ORDEN_LETRAS.indexOf(a) - ORDEN_LETRAS.indexOf(b));
     return [...nums, ...letras];
@@ -513,7 +520,7 @@
       const i = talleIndex(p);
       if (i >= 0) return replace('cantidad', {id, ti: i});
       say(ctx.talle ? `Esa prenda no viene en talle ${esc(ctx.talle)}. ¿Qué talle querés?` : '¿En qué talle?',
-        p.talles.map((t, ti) => [`${t.t} · ${pesos(t.p)}`, () => go('cantidad', {id, ti})]));
+        tallesDe(p).map(t => [`${t.t} · ${pesos(t.p)}`, () => go('cantidad', {id, ti: t.ti})]));
     },
     cantidad({id, ti}) {
       const p = PRODUCTS[id];

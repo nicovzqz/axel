@@ -92,6 +92,10 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
 `Colegio | Nivel | Prenda | Modelo | Línea | Detalle | 1 | 2 | … | 50 | S | M | L | XL | XXL | XXXL | XXXXL | Único`
 
 - Nivel: Jardín, Primaria, Secundaria o Profesorado (varios con coma). Vacío = todos los niveles.
+  Si los talles cambian según el nivel, una fila por nivel con sus talles (mismo Colegio, Prenda, Modelo
+  y Línea): se juntan en una prenda y el asistente muestra a cada nivel solo sus talles.
+- Tabla "automatizada" de Axel (hoja `Hoja13`): `python scripts/niveles_automatizada.py EXCEL --forzar`
+  pasa los niveles por talle a `lista_web.csv` (solo donde los precios coinciden; avisa lo que saltea).
 - Línea: Premium, Clásica o vacío. Columnas de talle = precio de lista (vacío = no viene en ese talle).
 - Después: `python scripts/lista_web.py lista_web.csv`, subir los cambios y Render se actualiza solo.
 
@@ -108,7 +112,12 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 
 - [ ] **Cambiar la contraseña de la base de Supabase** (se compartió en el chat) y actualizar
       `DATABASE_URL` en Render → `uniformes-m-api` → Environment.
-- [ ] Axel completa la columna **Nivel** en `lista_web.csv` (hoy 53 de 278 filas la tienen).
+- [ ] Axel completa la tabla automatizada (`Hoja13`) para los demás colegios. Al 15/12/2026 trae solo
+      Colegio e Instituto José Hernández (ya cargados con niveles por talle). Desde la fila 411 hay copias
+      desordenadas. No coinciden con la web: Pantalón grueso IJH (XXXL), dos shorts IJH y el buzo IJH
+      repetido con precios corridos.
+- [ ] Hoja13 dice efectivo 30% off, 3 pagos 10% off y 6 pagos a precio de lista: confirmar con Axel si
+      es la nueva condición (hoy el sitio aplica 20% en efectivo).
 - [ ] Confirmar condición de **6 pagos** y el link del **canal** (hoy apunta a Instagram).
 - [ ] Revisar el talle repetido de "Pantalón grueso" (IJH) en la planilla original.
 - [x] **Bot de WhatsApp funcionando** (20/11/2026) con el número de prueba de Meta (+1 555-155-5704) y el celular

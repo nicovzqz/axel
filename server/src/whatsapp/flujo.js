@@ -71,20 +71,27 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
   /* ---------- Datos del pedido ---------- */
   function productosDelColegio(ctx) {
     return LISTA.productos.filter(p => p.colegios.includes(ctx.colegio) &&
-      (!ctx.nivel || !p.niveles || !p.niveles.length || p.niveles.includes(ctx.nivel)));
+      (!ctx.nivel || !p.niveles || !p.niveles.length || p.niveles.includes(ctx.nivel)) && tallesDe(p, ctx).length);
   }
   const prendasDelPedido = ctx => productosDelColegio(ctx).filter(p => p.categoria !== 'Accesorios');
-  function talleIndex(p, talle) {
-    if (p.talles.length === 1) return 0;
-    return talle ? p.talles.findIndex(t => tallekey(t.t) === talle) : -1;
+  /* Talles de la prenda para el nivel elegido (cada talle puede decir sus niveles en "n").
+     Conservan "ti", su posición en p.talles, que es lo que guarda el pedido. */
+  function tallesDe(p, ctx) {
+    return p.talles.map((t, ti) => ({...t, ti})).filter(t => !ctx.nivel || !t.n || t.n.includes(ctx.nivel));
+  }
+  function talleIndex(p, ctx) {
+    const ts = tallesDe(p, ctx);
+    if (ts.length === 1) return ts[0].ti;
+    const t = ctx.talle ? ts.find(t => tallekey(t.t) === ctx.talle) : null;
+    return t ? t.ti : -1;
   }
   function precioEnTalle(p, ctx) {
-    if (!ctx.talle) return Math.min(...p.talles.map(t => t.p));
-    const i = talleIndex(p, ctx.talle);
+    if (!ctx.talle) return Math.min(...tallesDe(p, ctx).map(t => t.p));
+    const i = talleIndex(p, ctx);
     return i >= 0 ? p.talles[i].p : null;
   }
   function tallesDisponibles(ctx) {
-    const set = new Set(prendasDelPedido(ctx).flatMap(p => p.talles.map(t => tallekey(t.t))));
+    const set = new Set(prendasDelPedido(ctx).flatMap(p => tallesDe(p, ctx).map(t => tallekey(t.t))));
     const nums = [...set].filter(t => /^\d+$/.test(t)).sort((a, b) => a - b);
     const letras = [...set].filter(t => !/^\d+$/.test(t) && t !== 'ÚNICO').sort((a, b) => ORDEN_LETRAS.indexOf(a) - ORDEN_LETRAS.indexOf(b));
     return [...nums, ...letras];
@@ -249,7 +256,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     talleItem(e, id) {
       const p = PRODUCTS[id];
       return [lista(e.ctx.talle ? `Esa prenda no viene en talle ${e.ctx.talle}. ¿Qué talle querés?` : '¿En qué talle?',
-        p.talles.map((t, ti) => ({id: `ti:${id}:${ti}`, titulo: t.t, descripcion: pesos(t.p) + ' de lista'})), e, 'Ver talles')];
+        tallesDe(p, e.ctx).map(t => ({id: `ti:${id}:${t.ti}`, titulo: t.t, descripcion: pesos(t.p) + ' de lista'})), e, 'Ver talles')];
     },
     cantidad(e, {id, ti}) {
       const p = PRODUCTS[id];
@@ -407,7 +414,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
   function elegirVariante(e, out, id) {
     const p = PRODUCTS[id];
     if (!p) return mostrar(e, out);
-    const i = talleIndex(p, e.ctx.talle);
+    const i = talleIndex(p, e.ctx);
     if (i >= 0) return ir(e, out, 'cantidad', {id, ti: i});
     ir(e, out, 'talleItem', id);
   }

@@ -2,7 +2,7 @@
 window.LISTA = {
  "fuente": {
   "archivo": "lista_web.csv",
-  "fecha": "2026-11-20"
+  "fecha": "2026-12-15"
  },
  "colegios": {
   "cjh": "Colegio José Hernández",
@@ -21,7 +21,7 @@ window.LISTA = {
  },
  "productos": [
   {
-   "id": "w2",
+   "id": "w6e014787",
    "nombre": "Buzo",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -30,52 +30,97 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 70936
+     "p": 70936,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 70936
+     "p": 70936,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 75086
+     "p": 75086,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 77576
+     "p": 77576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 82140
+     "p": 82140,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 86455
+     "p": 86455,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 90854
+     "p": 90854,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 95833
+     "p": 95833,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 100813
+     "p": 100813,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 105792
+     "p": 105792,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w3",
+   "id": "w6c962405",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -84,7 +129,6 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -106,10 +150,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w4",
+   "id": "wb6c71be4",
    "nombre": "Campera abrigo",
    "detalle": "microfibra semi resinada, forrería térmica y antipilling, doble polar, polar en el cuello",
    "linea": "Premium",
@@ -118,56 +163,105 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 71000
+     "p": 71000,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 71000
+     "p": 71000,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 71000
+     "p": 71000,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 73000
+     "p": 73000,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 73000
+     "p": 73000,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 73000
+     "p": 73000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 73000
+     "p": 73000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 75000
+     "p": 75000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 75000
+     "p": 75000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 75000
+     "p": 75000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 75000
+     "p": 75000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w5",
+   "id": "wc7b6f30c",
    "nombre": "Campera de gimnasia (doble frisa)",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -176,56 +270,105 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 82281
+     "p": 82281,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 82281
+     "p": 82281,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 84807
+     "p": 84807,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 89858
+     "p": 89858,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 94489
+     "p": 94489,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 99708
+     "p": 99708,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 103329
+     "p": 103329,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 105854
+     "p": 105854,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 110906
+     "p": 110906,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 115957
+     "p": 115957,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 118062
+     "p": 118062,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w6",
+   "id": "w1a1e0e59",
    "nombre": "Campera de gimnasia (menos denso)",
    "detalle": "menos denso, algodón peinado con poliéster, calidad clásica",
    "linea": "Clásica",
@@ -234,56 +377,105 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 85000
+     "p": 85000,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 56939
+     "p": 56939,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 58642
+     "p": 58642,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 59665
+     "p": 59665,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61539
+     "p": 61539,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 63311
+     "p": 63311,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 65116
+     "p": 65116,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 67161
+     "p": 67161,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 69205
+     "p": 69205,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 71250
+     "p": 71250,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 73124
+     "p": 73124,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w7",
+   "id": "wae7d8b6b",
    "nombre": "Chomba",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -292,64 +484,119 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 29967
+     "p": 29967,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 29967
+     "p": 29967,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 29967
+     "p": 29967,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 30257
+     "p": 30257,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 30606
+     "p": 30606,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 30970
+     "p": 30970,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 31333
+     "p": 31333,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 31697
+     "p": 31697,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 32351
+     "p": 32351,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 33296
+     "p": 33296,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 34241
+     "p": 34241,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 35186
+     "p": 35186,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 35841
+     "p": 35841,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w8",
+   "id": "we38a0243",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -358,64 +605,119 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 54817
+     "p": 54817,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54817
+     "p": 54817,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54817
+     "p": 54817,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 55488
+     "p": 55488,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 56295
+     "p": 56295,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 57134
+     "p": 57134,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57974
+     "p": 57974,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 59486
+     "p": 59486,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 61669
+     "p": 61669,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 63853
+     "p": 63853,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 66036
+     "p": 66036,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 67548
+     "p": 67548,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 69059
+     "p": 69059,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w9",
+   "id": "wc9dafb31",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -424,16 +726,16 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w10",
+   "id": "w87a7a641",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -442,16 +744,16 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w11",
+   "id": "w171b41df",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -460,16 +762,16 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w12",
+   "id": "wba37a3da",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -478,16 +780,16 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w13",
+   "id": "wb8dd808e",
    "nombre": "Número de vinilo, 1 cifra",
    "detalle": "Para remeras y musculosas deportivas",
    "linea": "",
@@ -496,16 +798,16 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 8500
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w14",
+   "id": "w958e0439",
    "nombre": "Número de vinilo, 2 cifras",
    "detalle": "Para remeras y musculosas deportivas",
    "linea": "",
@@ -514,16 +816,16 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 10000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w15",
+   "id": "w6a1fb0d1",
    "nombre": "Pantalón fino achupinado",
    "detalle": "wewenil con microfibra y elastano, lycra",
    "linea": "Premium",
@@ -532,60 +834,110 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 58787
+     "p": 58787,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 58787
+     "p": 58787,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 58787
+     "p": 58787,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 58800
+     "p": 58800,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61351
+     "p": 61351,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 64232
+     "p": 64232,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 67524
+     "p": 67524,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 71145
+     "p": 71145,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 74930
+     "p": 74930,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 78222
+     "p": 78222,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 80280
+     "p": 80280,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 82337
+     "p": 82337,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w16",
+   "id": "w01fbaec9",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -594,60 +946,110 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 60480
+     "p": 60480,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 60480
+     "p": 60480,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 60480
+     "p": 60480,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 61269
+     "p": 61269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 63820
+     "p": 63820,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 67524
+     "p": 67524,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 70815
+     "p": 70815,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 74437
+     "p": 74437,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 78222
+     "p": 78222,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 79868
+     "p": 79868,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 81926
+     "p": 81926,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 87275
+     "p": 87275,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w17",
+   "id": "wf2555412",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, ketten frisado/piqué de poliéster",
    "linea": "Clásica",
@@ -656,60 +1058,111 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 30609
+     "p": 30609,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 30609
+     "p": 30609,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 30609
+     "p": 30609,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 31411
+     "p": 31411,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 32238
+     "p": 32238,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 33440
+     "p": 33440,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 34508
+     "p": 34508,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 35683
+     "p": 35683,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 36912
+     "p": 36912,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 37446
+     "p": 37446,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 38113
+     "p": 38113,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 39849
+     "p": 39849,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w18",
+   "id": "wec452c2d",
    "nombre": "Pantalón súper fino",
    "detalle": "",
    "linea": "Premium",
@@ -718,60 +1171,110 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
-     "p": 45405
+     "p": 45405,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 46574
+     "p": 46574,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 47781
+     "p": 47781,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 49534
+     "p": 49534,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 51092
+     "p": 51092,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 54598
+     "p": 54598,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 55377
+     "p": 55377,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 56351
+     "p": 56351,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 58882
+     "p": 58882,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 60051
+     "p": 60051,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 61497
+     "p": 61497,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w19",
+   "id": "wc1b9f73a",
    "nombre": "Pollera hockey",
    "detalle": "",
    "linea": "",
@@ -780,7 +1283,6 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "10",
@@ -806,10 +1308,11 @@ window.LISTA = {
      "t": "20",
      "p": 37966
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w20",
+   "id": "w9c0610b7",
    "nombre": "Pollera pantalón (wewenil con microfibra y lycra)",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -818,60 +1321,114 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
-     "p": 52152
+     "p": 52152,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 53053
+     "p": 53053,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 54043
+     "p": 54043,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 55394
+     "p": 55394,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56294
+     "p": 56294,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57554
+     "p": 57554,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 58995
+     "p": 58995,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 64337
+     "p": 64337,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 66219
+     "p": 66219,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 68272
+     "p": 68272,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 70154
+     "p": 70154,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 71694
+     "p": 71694,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w21",
+   "id": "w53d43b20",
    "nombre": "Pollera pantalón (wewenil con microfibra y lycra) (opción 2)",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -880,60 +1437,114 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
-     "p": 40092
+     "p": 40092,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 40784
+     "p": 40784,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 41546
+     "p": 41546,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 42584
+     "p": 42584,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43276
+     "p": 43276,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44245
+     "p": 44245,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 45353
+     "p": 45353,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 49459
+     "p": 49459,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 50906
+     "p": 50906,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 52485
+     "p": 52485,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 53931
+     "p": 53931,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 55115
+     "p": 55115,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w22",
+   "id": "we47576fa",
    "nombre": "Remera neo drive",
    "detalle": "antitranspirante, más suave, fadette",
    "linea": "Premium",
@@ -942,60 +1553,111 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
-     "p": 47992
+     "p": 47992,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 47992
+     "p": 47992,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 47992
+     "p": 47992,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 48131
+     "p": 48131,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 49410
+     "p": 49410,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 49790
+     "p": 49790,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 51346
+     "p": 51346,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 51657
+     "p": 51657,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 53351
+     "p": 53351,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 54561
+     "p": 54561,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 54872
+     "p": 54872,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 55598
+     "p": 55598,
+     "n": [
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w23",
+   "id": "w184396a0",
    "nombre": "Remera o musculosa",
    "detalle": "",
    "linea": "Premium",
@@ -1004,7 +1666,6 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "10",
@@ -1042,10 +1703,11 @@ window.LISTA = {
      "t": "50",
      "p": 59529
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w24",
+   "id": "w7d02c412",
    "nombre": "Short",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -1054,60 +1716,114 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
-     "p": 46128
+     "p": 46128,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 47007
+     "p": 47007,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 47974
+     "p": 47974,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 49292
+     "p": 49292,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 50170
+     "p": 50170,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 51401
+     "p": 51401,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
-   "id": "w25",
+   "id": "w91290fde",
    "nombre": "Short básquet",
    "detalle": "",
    "linea": "Premium",
@@ -1116,7 +1832,6 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "10",
@@ -1142,10 +1857,11 @@ window.LISTA = {
      "t": "20",
      "p": 38408
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w26",
+   "id": "w83fb8b36",
    "nombre": "Short mujer",
    "detalle": "",
    "linea": "Premium",
@@ -1154,7 +1870,6 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "10",
@@ -1176,10 +1891,11 @@ window.LISTA = {
      "t": "18",
      "p": 35895
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w27",
+   "id": "wdd17df60",
    "nombre": "Short standard",
    "detalle": "",
    "linea": "Premium",
@@ -1188,7 +1904,6 @@ window.LISTA = {
    "colegios": [
     "cjh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "10",
@@ -1214,10 +1929,11 @@ window.LISTA = {
      "t": "20",
      "p": 38111
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w28",
+   "id": "w343b6237",
    "nombre": "Bermuda clases gris",
    "detalle": "",
    "linea": "",
@@ -1226,7 +1942,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -1260,10 +1975,11 @@ window.LISTA = {
      "t": "40",
      "p": 46098
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w29",
+   "id": "w9e50cb32",
    "nombre": "Buzo secundaria",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -1271,9 +1987,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "ib"
-   ],
-   "niveles": [
-    "Secundaria"
    ],
    "talles": [
     {
@@ -1304,10 +2017,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 106460
     }
+   ],
+   "niveles": [
+    "Secundaria"
    ]
   },
   {
-   "id": "w30",
+   "id": "w94bb7b6e",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -1316,7 +2032,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -1338,10 +2053,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w31",
+   "id": "wa45c09a2",
    "nombre": "Campera abrigo",
    "detalle": "microfibra semi resinada, forrería térmica y antipilling, doble polar, polar en el cuello",
    "linea": "Premium",
@@ -1350,7 +2066,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1392,10 +2107,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 145585
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w32",
+   "id": "w03d6346d",
    "nombre": "Campera de gimnasia",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -1404,7 +2120,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1446,10 +2161,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 113280
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w33",
+   "id": "w1d023ac1",
    "nombre": "Campera de gimnasia jardín primaria",
    "detalle": "doble frisa, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -1457,10 +2173,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "ib"
-   ],
-   "niveles": [
-    "Jardín",
-    "Primaria"
    ],
    "talles": [
     {
@@ -1507,10 +2219,14 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 102837
     }
+   ],
+   "niveles": [
+    "Jardín",
+    "Primaria"
    ]
   },
   {
-   "id": "w34",
+   "id": "w89ea9968",
    "nombre": "Chaleco polar",
    "detalle": "doble polar, antipilling, no achica",
    "linea": "",
@@ -1519,7 +2235,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1561,10 +2276,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 85759
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w35",
+   "id": "w7f761acd",
    "nombre": "Chomba (jersey)",
    "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -1573,7 +2289,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1627,10 +2342,11 @@ window.LISTA = {
      "t": "50",
      "p": 57954
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w36",
+   "id": "w5d207d45",
    "nombre": "Chomba (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -1639,7 +2355,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1693,10 +2408,11 @@ window.LISTA = {
      "t": "50",
      "p": 40501
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w37",
+   "id": "w02e64371",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -1705,7 +2421,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1759,10 +2474,11 @@ window.LISTA = {
      "t": "50",
      "p": 67192
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w38",
+   "id": "w06856720",
    "nombre": "Delantal",
    "detalle": "",
    "linea": "",
@@ -1771,7 +2487,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "3",
@@ -1789,10 +2504,11 @@ window.LISTA = {
      "t": "6",
      "p": 51126
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w39",
+   "id": "w92c5ea8b",
    "nombre": "Equipo de gimnasia",
    "detalle": "",
    "linea": "Premium",
@@ -1801,7 +2517,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -1843,10 +2558,11 @@ window.LISTA = {
      "t": "XXL",
      "p": 167745
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w40",
+   "id": "wfb0b4e54",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -1855,16 +2571,16 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w41",
+   "id": "w2c67bbc9",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -1873,16 +2589,16 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w42",
+   "id": "w187f32ff",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -1891,16 +2607,16 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w43",
+   "id": "wd8b3b17e",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -1909,16 +2625,16 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w44",
+   "id": "wc65315c7",
    "nombre": "Pantalón de dama sarga inta",
    "detalle": "",
    "linea": "",
@@ -1927,7 +2643,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -1977,10 +2692,11 @@ window.LISTA = {
      "t": "48",
      "p": 61679
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w45",
+   "id": "wd9d264c8",
    "nombre": "Pantalón frisado negro secundaria",
    "detalle": "doble frisa, color más firme, algodón con lycra, térmico, no achica, no pierde color",
    "linea": "Premium",
@@ -1988,9 +2704,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "ib"
-   ],
-   "niveles": [
-    "Secundaria"
    ],
    "talles": [
     {
@@ -2025,10 +2738,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 110576
     }
+   ],
+   "niveles": [
+    "Secundaria"
    ]
   },
   {
-   "id": "w46",
+   "id": "w066a16ff",
    "nombre": "Pantalón gris gabardina inta",
    "detalle": "",
    "linea": "",
@@ -2037,7 +2753,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -2087,10 +2802,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w47",
+   "id": "w11bbc974",
    "nombre": "Pantalón gris sarga de inta",
    "detalle": "",
    "linea": "",
@@ -2099,7 +2815,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -2149,10 +2864,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w48",
+   "id": "w4453b051",
    "nombre": "Pantalón grueso verde primaria",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -2160,9 +2876,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "ib"
-   ],
-   "niveles": [
-    "Primaria"
    ],
    "talles": [
     {
@@ -2209,10 +2922,13 @@ window.LISTA = {
      "t": "XXXL",
      "p": 87577
     }
+   ],
+   "niveles": [
+    "Primaria"
    ]
   },
   {
-   "id": "w49",
+   "id": "wc6e7027d",
    "nombre": "Pantalón grueso y fino",
    "detalle": "rústico",
    "linea": "Clásica",
@@ -2221,7 +2937,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2271,10 +2986,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 51570
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w50",
+   "id": "w13548ab3",
    "nombre": "Pantalón rústico fino",
    "detalle": "algodón peinado con poliéster, no pierde color",
    "linea": "Premium",
@@ -2283,7 +2999,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2333,10 +3048,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 83998
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w51",
+   "id": "w35a5b5d1",
    "nombre": "Pantalón rústico verde primaria",
    "detalle": "",
    "linea": "Premium",
@@ -2345,9 +3061,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [
-    "Primaria"
-   ],
    "talles": [
     {
      "t": "2",
@@ -2397,10 +3110,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 83998
     }
+   ],
+   "niveles": [
+    "Primaria"
    ]
   },
   {
-   "id": "w52",
+   "id": "w3c9f00ce",
    "nombre": "Pollera gris sarga",
    "detalle": "",
    "linea": "",
@@ -2409,7 +3125,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -2459,10 +3174,11 @@ window.LISTA = {
      "t": "48",
      "p": 61064
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w53",
+   "id": "w2909121b",
    "nombre": "Pollera pantalón algodón/lycra",
    "detalle": "",
    "linea": "Premium",
@@ -2471,7 +3187,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -2509,10 +3224,11 @@ window.LISTA = {
      "t": "42",
      "p": 53170
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w54",
+   "id": "wbef8ef39",
    "nombre": "Pullover",
    "detalle": "doble hilo, más resistente, antipilling (no forma pelotita)",
    "linea": "",
@@ -2521,7 +3237,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -2575,10 +3290,11 @@ window.LISTA = {
      "t": "30",
      "p": 74341
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w55",
+   "id": "w5ea80175",
    "nombre": "Remera (calidad superior)",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -2587,7 +3303,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2641,10 +3356,11 @@ window.LISTA = {
      "t": "50",
      "p": 65197
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w56",
+   "id": "w485d7ef1",
    "nombre": "Remera (jersey)",
    "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -2653,7 +3369,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2707,10 +3422,11 @@ window.LISTA = {
      "t": "50",
      "p": 44386
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w57",
+   "id": "w7ffe9d27",
    "nombre": "Remera (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -2719,7 +3435,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2773,10 +3488,11 @@ window.LISTA = {
      "t": "50",
      "p": 41855
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w58",
+   "id": "wdf11435a",
    "nombre": "Remera manga larga",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -2785,7 +3501,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2827,10 +3542,11 @@ window.LISTA = {
      "t": "44",
      "p": 65197
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w59",
+   "id": "w2b3f1746",
    "nombre": "Short hombre negro secundaria",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -2839,9 +3555,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [
-    "Secundaria"
-   ],
    "talles": [
     {
      "t": "10",
@@ -2871,10 +3584,13 @@ window.LISTA = {
      "t": "22",
      "p": 52038
     }
+   ],
+   "niveles": [
+    "Secundaria"
    ]
   },
   {
-   "id": "w60",
+   "id": "w67e1c9ec",
    "nombre": "Short mujer negro secundaria",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -2883,9 +3599,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [
-    "Secundaria"
-   ],
    "talles": [
     {
      "t": "10",
@@ -2915,10 +3628,13 @@ window.LISTA = {
      "t": "22",
      "p": 52038
     }
+   ],
+   "niveles": [
+    "Secundaria"
    ]
   },
   {
-   "id": "w61",
+   "id": "w9add3432",
    "nombre": "Short rústico",
    "detalle": "no pierde color, no achica",
    "linea": "Premium",
@@ -2927,7 +3643,6 @@ window.LISTA = {
    "colegios": [
     "ib"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -2965,10 +3680,11 @@ window.LISTA = {
      "t": "18",
      "p": 47728
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w62",
+   "id": "wffe0ae45",
    "nombre": "Bermuda clases gris",
    "detalle": "",
    "linea": "",
@@ -2977,7 +3693,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3011,10 +3726,11 @@ window.LISTA = {
      "t": "40",
      "p": 46098
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w63",
+   "id": "w9a0ca85e",
    "nombre": "Buzo algodón/poliéster",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -3023,7 +3739,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3065,10 +3780,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 104295
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w64",
+   "id": "wdf90b038",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -3077,7 +3793,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -3099,10 +3814,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w65",
+   "id": "w54ffce3c",
    "nombre": "Campera de gimnasia",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -3111,7 +3827,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3153,10 +3868,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 113280
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w66",
+   "id": "w8074f5e6",
    "nombre": "Campera universitaria",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -3165,7 +3881,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3207,10 +3922,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 113280
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w67",
+   "id": "wde0ae4ff",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -3219,7 +3935,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3273,10 +3988,11 @@ window.LISTA = {
      "t": "50",
      "p": 64564
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w68",
+   "id": "wee7f705e",
    "nombre": "Equipo de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -3285,7 +4001,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -3323,10 +4038,11 @@ window.LISTA = {
      "t": "XXL",
      "p": 181661
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w69",
+   "id": "w7d408a6b",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -3335,16 +4051,16 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w70",
+   "id": "w92966cd9",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -3353,16 +4069,16 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w71",
+   "id": "w2333a1ea",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -3371,16 +4087,16 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w72",
+   "id": "wfa745054",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -3389,16 +4105,16 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w73",
+   "id": "w44f33ec1",
    "nombre": "Pantalón de dama sarga inta",
    "detalle": "",
    "linea": "",
@@ -3407,7 +4123,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3457,10 +4172,11 @@ window.LISTA = {
      "t": "48",
      "p": 61679
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w74",
+   "id": "wb183d675",
    "nombre": "Pantalón fino achupinado",
    "detalle": "algodón rústico, algodón peinado con poliéster, no pierde color",
    "linea": "Premium",
@@ -3469,7 +4185,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3519,10 +4234,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 88223
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w75",
+   "id": "w6cf106dc",
    "nombre": "Pantalón gris gabardina inta",
    "detalle": "",
    "linea": "",
@@ -3531,7 +4247,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3581,10 +4296,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w76",
+   "id": "w2ff95f4e",
    "nombre": "Pantalón gris sarga de inta",
    "detalle": "",
    "linea": "",
@@ -3593,7 +4309,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3643,10 +4358,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w77",
+   "id": "w48b81d11",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -3655,7 +4371,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3701,10 +4416,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 87577
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w78",
+   "id": "w625a3537",
    "nombre": "Pollera",
    "detalle": "escocesa, doble escocés, antipilling, (no forma pelotita)",
    "linea": "",
@@ -3713,7 +4429,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3763,10 +4478,11 @@ window.LISTA = {
      "t": "48",
      "p": 81738
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w79",
+   "id": "w6aa46f39",
    "nombre": "Pollera pantalón algodón/lycra",
    "detalle": "",
    "linea": "Premium",
@@ -3775,7 +4491,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3813,10 +4528,11 @@ window.LISTA = {
      "t": "42",
      "p": 53170
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w80",
+   "id": "w148e4f65",
    "nombre": "Remera (algodón peinado 24,1)",
    "detalle": "algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -3825,7 +4541,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3875,10 +4590,11 @@ window.LISTA = {
      "t": "50",
      "p": 47062
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w81",
+   "id": "w91c5b748",
    "nombre": "Remera (piqué doble)",
    "detalle": "piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -3887,7 +4603,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -3933,10 +4648,11 @@ window.LISTA = {
      "t": "50",
      "p": 64564
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w82",
+   "id": "wc30d8316",
    "nombre": "Short rústico",
    "detalle": "microfibra",
    "linea": "Premium",
@@ -3945,7 +4661,6 @@ window.LISTA = {
    "colegios": [
     "sj"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -3983,10 +4698,11 @@ window.LISTA = {
      "t": "18",
      "p": 47728
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w83",
+   "id": "wdbbfc6d4",
    "nombre": "Bermuda clases gris",
    "detalle": "",
    "linea": "",
@@ -3995,7 +4711,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -4029,10 +4744,11 @@ window.LISTA = {
      "t": "40",
      "p": 46098
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w84",
+   "id": "wfcf89a82",
    "nombre": "Buzo algodón/poliéster",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -4041,7 +4757,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -4083,10 +4798,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 104295
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w85",
+   "id": "w778d2728",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -4095,7 +4811,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -4117,10 +4832,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w86",
+   "id": "w67f6133f",
    "nombre": "Campera de gimnasia",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -4129,7 +4845,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -4171,10 +4886,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 113280
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w87",
+   "id": "w686a2682",
    "nombre": "Chaleco",
    "detalle": "polar antipilling",
    "linea": "",
@@ -4183,7 +4899,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -4221,10 +4936,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 74651
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w88",
+   "id": "w046c3f63",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -4233,7 +4949,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -4287,10 +5002,11 @@ window.LISTA = {
      "t": "50",
      "p": 64564
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w89",
+   "id": "wbcb4ee4c",
    "nombre": "Equipo de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -4299,7 +5015,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -4337,10 +5052,11 @@ window.LISTA = {
      "t": "XXL",
      "p": 181661
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w90",
+   "id": "wc1b40007",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -4349,16 +5065,16 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w91",
+   "id": "wbc1faefa",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -4367,16 +5083,16 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w92",
+   "id": "w4c92b212",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -4385,16 +5101,16 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w93",
+   "id": "we2d1cbff",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -4403,16 +5119,16 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w94",
+   "id": "w01b6fe23",
    "nombre": "Mochila",
    "detalle": "",
    "linea": "",
@@ -4421,16 +5137,16 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 34000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w95",
+   "id": "wcad04b44",
    "nombre": "Pantalón de dama sarga inta",
    "detalle": "",
    "linea": "",
@@ -4439,7 +5155,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -4489,10 +5204,11 @@ window.LISTA = {
      "t": "48",
      "p": 61679
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w96",
+   "id": "wfc0b8473",
    "nombre": "Pantalón fino achupinado",
    "detalle": "algodón rústico, algodón peinado con poliéster, no pierde color",
    "linea": "Premium",
@@ -4501,7 +5217,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -4551,10 +5266,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 88223
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w97",
+   "id": "w06f1e104",
    "nombre": "Pantalón gris gabardina inta",
    "detalle": "",
    "linea": "",
@@ -4563,7 +5279,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -4613,10 +5328,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w98",
+   "id": "wbeaef736",
    "nombre": "Pantalón gris sarga de inta",
    "detalle": "",
    "linea": "",
@@ -4625,7 +5341,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -4675,10 +5390,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w99",
+   "id": "w7a22cbde",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -4687,7 +5403,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -4733,10 +5448,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 87577
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w100",
+   "id": "w62d35ab2",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, rústico",
    "linea": "Clásica",
@@ -4745,7 +5461,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -4795,10 +5510,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 51570
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w101",
+   "id": "w9a04f58f",
    "nombre": "Pollera pantalón algodón/lycra",
    "detalle": "",
    "linea": "Premium",
@@ -4807,7 +5523,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -4845,10 +5560,11 @@ window.LISTA = {
      "t": "42",
      "p": 53170
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w102",
+   "id": "w2846436b",
    "nombre": "Pollera primaria",
    "detalle": "escocesa, doble escocés, antipilling, (no forma pelotita)",
    "linea": "",
@@ -4856,9 +5572,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "lm"
-   ],
-   "niveles": [
-    "Primaria"
    ],
    "talles": [
     {
@@ -4909,10 +5622,13 @@ window.LISTA = {
      "t": "48",
      "p": 81738
     }
+   ],
+   "niveles": [
+    "Primaria"
    ]
   },
   {
-   "id": "w103",
+   "id": "w11a915ef",
    "nombre": "Pullover gris topo",
    "detalle": "doble hilo, más resistente, antipilling (no forma pelotita)",
    "linea": "",
@@ -4921,7 +5637,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -4975,10 +5690,11 @@ window.LISTA = {
      "t": "30",
      "p": 80801
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w104",
+   "id": "wf262dd27",
    "nombre": "Remera (algodón peinado 24,1)",
    "detalle": "algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -4987,7 +5703,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -5037,10 +5752,11 @@ window.LISTA = {
      "t": "50",
      "p": 47062
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w105",
+   "id": "w23f01229",
    "nombre": "Remera (piqué doble)",
    "detalle": "piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -5049,7 +5765,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -5095,10 +5810,11 @@ window.LISTA = {
      "t": "50",
      "p": 64564
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w106",
+   "id": "w73a01241",
    "nombre": "Short rústico",
    "detalle": "microfibra",
    "linea": "Premium",
@@ -5107,7 +5823,6 @@ window.LISTA = {
    "colegios": [
     "lm"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -5145,10 +5860,11 @@ window.LISTA = {
      "t": "18",
      "p": 47728
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w107",
+   "id": "w13a48124",
    "nombre": "Bermuda clases gris",
    "detalle": "",
    "linea": "",
@@ -5157,7 +5873,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -5191,10 +5906,11 @@ window.LISTA = {
      "t": "40",
      "p": 46098
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w108",
+   "id": "w6056c3df",
    "nombre": "Buzo",
    "detalle": "algodón poliéster, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -5203,7 +5919,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -5245,10 +5960,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 96782
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w109",
+   "id": "w7511e02e",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -5257,7 +5973,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -5279,10 +5994,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w110",
+   "id": "w9f38a6e7",
    "nombre": "Campera",
    "detalle": "ketten",
    "linea": "Clásica",
@@ -5291,7 +6007,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -5333,10 +6048,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 56898
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w111",
+   "id": "wa9fd22ba",
    "nombre": "Campera de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -5345,7 +6061,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -5387,10 +6102,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 108152
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w112",
+   "id": "w0ceb0edd",
    "nombre": "Campera polar con capucha",
    "detalle": "polar antipilling",
    "linea": "Premium",
@@ -5399,7 +6115,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -5441,10 +6156,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 97060
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w113",
+   "id": "w1956c4ab",
    "nombre": "Chaleco",
    "detalle": "polar antipilling",
    "linea": "",
@@ -5453,7 +6169,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -5491,10 +6206,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 74651
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w114",
+   "id": "w2f7db8d0",
    "nombre": "Chomba (algodón poliéster)",
    "detalle": "algodón poliéster, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -5503,7 +6219,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -5557,10 +6272,11 @@ window.LISTA = {
      "t": "50",
      "p": 66737
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w115",
+   "id": "w1d7b87b7",
    "nombre": "Chomba (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, doble hilo, más resistente, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -5569,7 +6285,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -5623,10 +6338,11 @@ window.LISTA = {
      "t": "50",
      "p": 42796
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w116",
+   "id": "w03064160",
    "nombre": "Delantal",
    "detalle": "",
    "linea": "",
@@ -5635,7 +6351,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "3",
@@ -5653,10 +6368,11 @@ window.LISTA = {
      "t": "6",
      "p": 50084
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w117",
+   "id": "w5958dba3",
    "nombre": "Equipo de gimnasia",
    "detalle": "",
    "linea": "Premium",
@@ -5665,7 +6381,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -5707,10 +6422,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 175492
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w118",
+   "id": "wb28916e6",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -5719,16 +6435,16 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w119",
+   "id": "w7a5e9d7b",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -5737,16 +6453,16 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w120",
+   "id": "wf53fa6fe",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -5755,16 +6471,16 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w121",
+   "id": "w63bbb062",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -5773,16 +6489,16 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w122",
+   "id": "wb7d5d065",
    "nombre": "Mochila",
    "detalle": "",
    "linea": "",
@@ -5791,16 +6507,16 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 34000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w123",
+   "id": "wda4b8594",
    "nombre": "Pantalón de dama sarga inta",
    "detalle": "",
    "linea": "",
@@ -5809,7 +6525,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -5859,10 +6574,11 @@ window.LISTA = {
      "t": "48",
      "p": 61679
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w124",
+   "id": "w24d96ac4",
    "nombre": "Pantalón fino achupinado",
    "detalle": "wewenil con microfibra y elastano, lycra",
    "linea": "Premium",
@@ -5871,7 +6587,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -5921,10 +6636,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 89397
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w125",
+   "id": "wcea06dc8",
    "nombre": "Pantalón gris gabardina inta",
    "detalle": "",
    "linea": "",
@@ -5933,7 +6649,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -5983,10 +6698,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w126",
+   "id": "w56b3de9d",
    "nombre": "Pantalón gris sarga de inta",
    "detalle": "",
    "linea": "",
@@ -5995,7 +6711,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -6045,10 +6760,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w127",
+   "id": "w3c35a590",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -6057,7 +6773,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -6107,10 +6822,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 94515
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w128",
+   "id": "w62295f15",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, ketten frisado/piqué de poliéster",
    "linea": "Clásica",
@@ -6119,7 +6835,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -6169,10 +6884,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 46847
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w129",
+   "id": "w3baa9eb4",
    "nombre": "Pollera pantalón algodón/lycra",
    "detalle": "",
    "linea": "Premium",
@@ -6181,7 +6897,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -6219,10 +6934,11 @@ window.LISTA = {
      "t": "42",
      "p": 53170
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w130",
+   "id": "w62066d5d",
    "nombre": "Pullover azul",
    "detalle": "doble hilo, más resistente, antipilling (no forma pelotita)",
    "linea": "",
@@ -6231,7 +6947,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -6285,10 +7000,11 @@ window.LISTA = {
      "t": "30",
      "p": 88916
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w131",
+   "id": "w8875d7e9",
    "nombre": "Remera",
    "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -6297,7 +7013,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -6347,10 +7062,11 @@ window.LISTA = {
      "t": "50",
      "p": 47062
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w132",
+   "id": "we0f09a31",
    "nombre": "Short",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -6359,7 +7075,6 @@ window.LISTA = {
    "colegios": [
     "isa"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -6409,10 +7124,11 @@ window.LISTA = {
      "t": "26",
      "p": 52806
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w133",
+   "id": "w783ad13a",
    "nombre": "Campera de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -6420,615 +7136,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 73660
-    },
-    {
-     "t": "4",
-     "p": 73660
-    },
-    {
-     "t": "6",
-     "p": 73660
-    },
-    {
-     "t": "8",
-     "p": 76214
-    },
-    {
-     "t": "10",
-     "p": 81322
-    },
-    {
-     "t": "12",
-     "p": 86005
-    },
-    {
-     "t": "14",
-     "p": 91283
-    },
-    {
-     "t": "XL",
-     "p": 94944
-    },
-    {
-     "t": "XXL",
-     "p": 97498
-    },
-    {
-     "t": "XXXL",
-     "p": 102606
-    },
-    {
-     "t": "XXXXL",
-     "p": 107714
-    }
-   ]
-  },
-  {
-   "id": "w134",
-   "nombre": "Chomba",
-   "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
-   "linea": "Clásica",
-   "categoria": "Remeras y chombas",
-   "promo": "C",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 29967
-    },
-    {
-     "t": "4",
-     "p": 29967
-    },
-    {
-     "t": "6",
-     "p": 29967
-    },
-    {
-     "t": "8",
-     "p": 30257
-    },
-    {
-     "t": "10",
-     "p": 30606
-    },
-    {
-     "t": "12",
-     "p": 30970
-    },
-    {
-     "t": "14",
-     "p": 31333
-    },
-    {
-     "t": "40",
-     "p": 31697
-    },
-    {
-     "t": "42",
-     "p": 32351
-    },
-    {
-     "t": "44",
-     "p": 33296
-    },
-    {
-     "t": "46",
-     "p": 34241
-    },
-    {
-     "t": "48",
-     "p": 35186
-    },
-    {
-     "t": "50",
-     "p": 35841
-    }
-   ]
-  },
-  {
-   "id": "w135",
-   "nombre": "Chomba algodón poliéster",
-   "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
-   "linea": "Premium",
-   "categoria": "Remeras y chombas",
-   "promo": "B",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 54127
-    },
-    {
-     "t": "4",
-     "p": 54127
-    },
-    {
-     "t": "6",
-     "p": 54127
-    },
-    {
-     "t": "8",
-     "p": 54719
-    },
-    {
-     "t": "10",
-     "p": 55429
-    },
-    {
-     "t": "12",
-     "p": 56169
-    },
-    {
-     "t": "14",
-     "p": 56909
-    },
-    {
-     "t": "40",
-     "p": 58240
-    },
-    {
-     "t": "42",
-     "p": 60163
-    },
-    {
-     "t": "44",
-     "p": 62086
-    },
-    {
-     "t": "46",
-     "p": 64009
-    },
-    {
-     "t": "48",
-     "p": 65341
-    },
-    {
-     "t": "50",
-     "p": 66672
-    }
-   ]
-  },
-  {
-   "id": "w136",
-   "nombre": "Medias can can",
-   "detalle": "",
-   "linea": "",
-   "categoria": "Accesorios",
-   "promo": "C",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "Único",
-     "p": 16000
-    }
-   ]
-  },
-  {
-   "id": "w137",
-   "nombre": "Medias colegial",
-   "detalle": "",
-   "linea": "",
-   "categoria": "Accesorios",
-   "promo": "C",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "Único",
-     "p": 4000
-    }
-   ]
-  },
-  {
-   "id": "w138",
-   "nombre": "Medias elemento",
-   "detalle": "",
-   "linea": "",
-   "categoria": "Accesorios",
-   "promo": "C",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "Único",
-     "p": 4300
-    }
-   ]
-  },
-  {
-   "id": "w139",
-   "nombre": "Medias stylo",
-   "detalle": "",
-   "linea": "",
-   "categoria": "Accesorios",
-   "promo": "C",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "Único",
-     "p": 4300
-    }
-   ]
-  },
-  {
-   "id": "w140",
-   "nombre": "Pantalón fino achupinado",
-   "detalle": "algodón rústico, algodón peinado con poliéster, no pierde color",
-   "linea": "Premium",
-   "categoria": "Pantalones y equipos",
-   "promo": "A",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 61616
-    },
-    {
-     "t": "4",
-     "p": 61616
-    },
-    {
-     "t": "6",
-     "p": 61616
-    },
-    {
-     "t": "8",
-     "p": 63332
-    },
-    {
-     "t": "10",
-     "p": 65991
-    },
-    {
-     "t": "12",
-     "p": 68993
-    },
-    {
-     "t": "14",
-     "p": 72425
-    },
-    {
-     "t": "44",
-     "p": 76199
-    },
-    {
-     "t": "XL",
-     "p": 80145
-    },
-    {
-     "t": "XXL",
-     "p": 83576
-    },
-    {
-     "t": "XXXL",
-     "p": 85721
-    },
-    {
-     "t": "XXXXL",
-     "p": 87866
-    }
-   ]
-  },
-  {
-   "id": "w141",
-   "nombre": "Pantalón grueso achupinado",
-   "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
-   "linea": "Premium",
-   "categoria": "Pantalones y equipos",
-   "promo": "A",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 63692
-    },
-    {
-     "t": "4",
-     "p": 63692
-    },
-    {
-     "t": "6",
-     "p": 63692
-    },
-    {
-     "t": "8",
-     "p": 66204
-    },
-    {
-     "t": "10",
-     "p": 68799
-    },
-    {
-     "t": "12",
-     "p": 72569
-    },
-    {
-     "t": "14",
-     "p": 75918
-    },
-    {
-     "t": "44",
-     "p": 79602
-    },
-    {
-     "t": "XL",
-     "p": 83453
-    },
-    {
-     "t": "XXL",
-     "p": 85130
-    },
-    {
-     "t": "XXXL",
-     "p": 87223
-    }
-   ]
-  },
-  {
-   "id": "w142",
-   "nombre": "Pantalón grueso y fino",
-   "detalle": "rústico",
-   "linea": "Clásica",
-   "categoria": "Pantalones y equipos",
-   "promo": "C",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 39612
-    },
-    {
-     "t": "4",
-     "p": 39612
-    },
-    {
-     "t": "6",
-     "p": 39612
-    },
-    {
-     "t": "8",
-     "p": 40649
-    },
-    {
-     "t": "10",
-     "p": 41720
-    },
-    {
-     "t": "12",
-     "p": 43275
-    },
-    {
-     "t": "14",
-     "p": 44658
-    },
-    {
-     "t": "44",
-     "p": 46178
-    },
-    {
-     "t": "XL",
-     "p": 47768
-    },
-    {
-     "t": "XXL",
-     "p": 48459
-    },
-    {
-     "t": "XXXL",
-     "p": 49323
-    },
-    {
-     "t": "XXXXL",
-     "p": 51570
-    }
-   ]
-  },
-  {
-   "id": "w143",
-   "nombre": "Pollera pantalón algodón/lycra",
-   "detalle": "",
-   "linea": "Premium",
-   "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "6",
-     "p": 39690
-    },
-    {
-     "t": "8",
-     "p": 39690
-    },
-    {
-     "t": "10",
-     "p": 42186
-    },
-    {
-     "t": "12",
-     "p": 42186
-    },
-    {
-     "t": "14",
-     "p": 42186
-    },
-    {
-     "t": "36",
-     "p": 50749
-    },
-    {
-     "t": "38",
-     "p": 50749
-    },
-    {
-     "t": "40",
-     "p": 53170
-    },
-    {
-     "t": "42",
-     "p": 53170
-    }
-   ]
-  },
-  {
-   "id": "w144",
-   "nombre": "Remera",
-   "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
-   "linea": "Premium",
-   "categoria": "Remeras y chombas",
-   "promo": "B",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 42819
-    },
-    {
-     "t": "4",
-     "p": 42819
-    },
-    {
-     "t": "6",
-     "p": 42819
-    },
-    {
-     "t": "8",
-     "p": 43197
-    },
-    {
-     "t": "10",
-     "p": 43650
-    },
-    {
-     "t": "12",
-     "p": 44122
-    },
-    {
-     "t": "14",
-     "p": 44594
-    },
-    {
-     "t": "40",
-     "p": 45066
-    },
-    {
-     "t": "42",
-     "p": 45537
-    },
-    {
-     "t": "44",
-     "p": 46009
-    },
-    {
-     "t": "48",
-     "p": 46670
-    },
-    {
-     "t": "50",
-     "p": 47331
-    }
-   ]
-  },
-  {
-   "id": "w145",
-   "nombre": "Short rústico",
-   "detalle": "microfibra",
-   "linea": "Premium",
-   "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
-   "colegios": [
-    "rd"
-   ],
-   "niveles": [],
-   "talles": [
-    {
-     "t": "2",
-     "p": 42098
-    },
-    {
-     "t": "4",
-     "p": 42098
-    },
-    {
-     "t": "6",
-     "p": 42098
-    },
-    {
-     "t": "8",
-     "p": 42813
-    },
-    {
-     "t": "10",
-     "p": 43599
-    },
-    {
-     "t": "12",
-     "p": 44672
-    },
-    {
-     "t": "14",
-     "p": 45389
-    },
-    {
-     "t": "16",
-     "p": 46390
-    },
-    {
-     "t": "18",
-     "p": 47535
-    }
-   ]
-  },
-  {
-   "id": "w146",
-   "nombre": "Campera de gimnasia",
-   "detalle": "wewenil con microfibra y lycra",
-   "linea": "Premium",
-   "categoria": "Buzos, camperas y abrigo",
-   "promo": "A",
-   "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -7075,20 +7182,18 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 107714
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w147",
+   "id": "w9b2cf5e2",
    "nombre": "Chomba",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
    "categoria": "Remeras y chombas",
    "promo": "C",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7143,20 +7248,18 @@ window.LISTA = {
      "t": "50",
      "p": 35841
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w148",
+   "id": "w75f7dbc8",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
    "promo": "B",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7211,100 +7314,90 @@ window.LISTA = {
      "t": "50",
      "p": 66672
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w149",
+   "id": "w6430ee82",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
    "categoria": "Accesorios",
    "promo": "C",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w150",
+   "id": "w2fac9989",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
    "categoria": "Accesorios",
    "promo": "C",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w151",
+   "id": "w224f7017",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
    "categoria": "Accesorios",
    "promo": "C",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w152",
+   "id": "w2a427c75",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
    "categoria": "Accesorios",
    "promo": "C",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w153",
+   "id": "w25ce7cad",
    "nombre": "Pantalón fino achupinado",
    "detalle": "algodón rústico, algodón peinado con poliéster, no pierde color",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
    "promo": "A",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7355,20 +7448,18 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 87866
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w154",
+   "id": "w3f70d5ca",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
    "promo": "A",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7415,20 +7506,18 @@ window.LISTA = {
      "t": "XXXL",
      "p": 87223
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w155",
+   "id": "wf8796d49",
    "nombre": "Pantalón grueso y fino",
    "detalle": "rústico",
    "linea": "Clásica",
    "categoria": "Pantalones y equipos",
    "promo": "C",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7479,20 +7568,18 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 51570
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w156",
+   "id": "w8ecee0ff",
    "nombre": "Pollera pantalón algodón/lycra",
    "detalle": "",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
    "promo": "B",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7531,20 +7618,18 @@ window.LISTA = {
      "t": "42",
      "p": 53170
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w157",
+   "id": "w3a48cc13",
    "nombre": "Remera",
    "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
    "promo": "B",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7595,20 +7680,18 @@ window.LISTA = {
      "t": "50",
      "p": 47331
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w158",
+   "id": "wc7938b7c",
    "nombre": "Short rústico",
    "detalle": "microfibra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
    "promo": "B",
    "colegios": [
-    "jn"
-   ],
-   "niveles": [
-    "Jardín"
+    "rd"
    ],
    "talles": [
     {
@@ -7647,10 +7730,643 @@ window.LISTA = {
      "t": "18",
      "p": 47535
     }
+   ],
+   "niveles": []
+  },
+  {
+   "id": "w3cd27550",
+   "nombre": "Campera de gimnasia",
+   "detalle": "wewenil con microfibra y lycra",
+   "linea": "Premium",
+   "categoria": "Buzos, camperas y abrigo",
+   "promo": "A",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 73660
+    },
+    {
+     "t": "4",
+     "p": 73660
+    },
+    {
+     "t": "6",
+     "p": 73660
+    },
+    {
+     "t": "8",
+     "p": 76214
+    },
+    {
+     "t": "10",
+     "p": 81322
+    },
+    {
+     "t": "12",
+     "p": 86005
+    },
+    {
+     "t": "14",
+     "p": 91283
+    },
+    {
+     "t": "XL",
+     "p": 94944
+    },
+    {
+     "t": "XXL",
+     "p": 97498
+    },
+    {
+     "t": "XXXL",
+     "p": 102606
+    },
+    {
+     "t": "XXXXL",
+     "p": 107714
+    }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w159",
+   "id": "w16842483",
+   "nombre": "Chomba",
+   "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
+   "linea": "Clásica",
+   "categoria": "Remeras y chombas",
+   "promo": "C",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 29967
+    },
+    {
+     "t": "4",
+     "p": 29967
+    },
+    {
+     "t": "6",
+     "p": 29967
+    },
+    {
+     "t": "8",
+     "p": 30257
+    },
+    {
+     "t": "10",
+     "p": 30606
+    },
+    {
+     "t": "12",
+     "p": 30970
+    },
+    {
+     "t": "14",
+     "p": 31333
+    },
+    {
+     "t": "40",
+     "p": 31697
+    },
+    {
+     "t": "42",
+     "p": 32351
+    },
+    {
+     "t": "44",
+     "p": 33296
+    },
+    {
+     "t": "46",
+     "p": 34241
+    },
+    {
+     "t": "48",
+     "p": 35186
+    },
+    {
+     "t": "50",
+     "p": 35841
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "wb3ed558b",
+   "nombre": "Chomba algodón poliéster",
+   "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
+   "linea": "Premium",
+   "categoria": "Remeras y chombas",
+   "promo": "B",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 54127
+    },
+    {
+     "t": "4",
+     "p": 54127
+    },
+    {
+     "t": "6",
+     "p": 54127
+    },
+    {
+     "t": "8",
+     "p": 54719
+    },
+    {
+     "t": "10",
+     "p": 55429
+    },
+    {
+     "t": "12",
+     "p": 56169
+    },
+    {
+     "t": "14",
+     "p": 56909
+    },
+    {
+     "t": "40",
+     "p": 58240
+    },
+    {
+     "t": "42",
+     "p": 60163
+    },
+    {
+     "t": "44",
+     "p": 62086
+    },
+    {
+     "t": "46",
+     "p": 64009
+    },
+    {
+     "t": "48",
+     "p": 65341
+    },
+    {
+     "t": "50",
+     "p": 66672
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w988d3d37",
+   "nombre": "Medias can can",
+   "detalle": "",
+   "linea": "",
+   "categoria": "Accesorios",
+   "promo": "C",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "Único",
+     "p": 16000
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w5ac49209",
+   "nombre": "Medias colegial",
+   "detalle": "",
+   "linea": "",
+   "categoria": "Accesorios",
+   "promo": "C",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "Único",
+     "p": 4000
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w7a832d71",
+   "nombre": "Medias elemento",
+   "detalle": "",
+   "linea": "",
+   "categoria": "Accesorios",
+   "promo": "C",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "Único",
+     "p": 4300
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w005fb144",
+   "nombre": "Medias stylo",
+   "detalle": "",
+   "linea": "",
+   "categoria": "Accesorios",
+   "promo": "C",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "Único",
+     "p": 4300
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w17e9ca06",
+   "nombre": "Pantalón fino achupinado",
+   "detalle": "algodón rústico, algodón peinado con poliéster, no pierde color",
+   "linea": "Premium",
+   "categoria": "Pantalones y equipos",
+   "promo": "A",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 61616
+    },
+    {
+     "t": "4",
+     "p": 61616
+    },
+    {
+     "t": "6",
+     "p": 61616
+    },
+    {
+     "t": "8",
+     "p": 63332
+    },
+    {
+     "t": "10",
+     "p": 65991
+    },
+    {
+     "t": "12",
+     "p": 68993
+    },
+    {
+     "t": "14",
+     "p": 72425
+    },
+    {
+     "t": "44",
+     "p": 76199
+    },
+    {
+     "t": "XL",
+     "p": 80145
+    },
+    {
+     "t": "XXL",
+     "p": 83576
+    },
+    {
+     "t": "XXXL",
+     "p": 85721
+    },
+    {
+     "t": "XXXXL",
+     "p": 87866
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "wf3319fae",
+   "nombre": "Pantalón grueso achupinado",
+   "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
+   "linea": "Premium",
+   "categoria": "Pantalones y equipos",
+   "promo": "A",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 63692
+    },
+    {
+     "t": "4",
+     "p": 63692
+    },
+    {
+     "t": "6",
+     "p": 63692
+    },
+    {
+     "t": "8",
+     "p": 66204
+    },
+    {
+     "t": "10",
+     "p": 68799
+    },
+    {
+     "t": "12",
+     "p": 72569
+    },
+    {
+     "t": "14",
+     "p": 75918
+    },
+    {
+     "t": "44",
+     "p": 79602
+    },
+    {
+     "t": "XL",
+     "p": 83453
+    },
+    {
+     "t": "XXL",
+     "p": 85130
+    },
+    {
+     "t": "XXXL",
+     "p": 87223
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w7f57564a",
+   "nombre": "Pantalón grueso y fino",
+   "detalle": "rústico",
+   "linea": "Clásica",
+   "categoria": "Pantalones y equipos",
+   "promo": "C",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 39612
+    },
+    {
+     "t": "4",
+     "p": 39612
+    },
+    {
+     "t": "6",
+     "p": 39612
+    },
+    {
+     "t": "8",
+     "p": 40649
+    },
+    {
+     "t": "10",
+     "p": 41720
+    },
+    {
+     "t": "12",
+     "p": 43275
+    },
+    {
+     "t": "14",
+     "p": 44658
+    },
+    {
+     "t": "44",
+     "p": 46178
+    },
+    {
+     "t": "XL",
+     "p": 47768
+    },
+    {
+     "t": "XXL",
+     "p": 48459
+    },
+    {
+     "t": "XXXL",
+     "p": 49323
+    },
+    {
+     "t": "XXXXL",
+     "p": 51570
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "wb428c903",
+   "nombre": "Pollera pantalón algodón/lycra",
+   "detalle": "",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "6",
+     "p": 39690
+    },
+    {
+     "t": "8",
+     "p": 39690
+    },
+    {
+     "t": "10",
+     "p": 42186
+    },
+    {
+     "t": "12",
+     "p": 42186
+    },
+    {
+     "t": "14",
+     "p": 42186
+    },
+    {
+     "t": "36",
+     "p": 50749
+    },
+    {
+     "t": "38",
+     "p": 50749
+    },
+    {
+     "t": "40",
+     "p": 53170
+    },
+    {
+     "t": "42",
+     "p": 53170
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w033f656c",
+   "nombre": "Remera",
+   "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
+   "linea": "Premium",
+   "categoria": "Remeras y chombas",
+   "promo": "B",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 42819
+    },
+    {
+     "t": "4",
+     "p": 42819
+    },
+    {
+     "t": "6",
+     "p": 42819
+    },
+    {
+     "t": "8",
+     "p": 43197
+    },
+    {
+     "t": "10",
+     "p": 43650
+    },
+    {
+     "t": "12",
+     "p": 44122
+    },
+    {
+     "t": "14",
+     "p": 44594
+    },
+    {
+     "t": "40",
+     "p": 45066
+    },
+    {
+     "t": "42",
+     "p": 45537
+    },
+    {
+     "t": "44",
+     "p": 46009
+    },
+    {
+     "t": "48",
+     "p": 46670
+    },
+    {
+     "t": "50",
+     "p": 47331
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "w657df29e",
+   "nombre": "Short rústico",
+   "detalle": "microfibra",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "jn"
+   ],
+   "talles": [
+    {
+     "t": "2",
+     "p": 42098
+    },
+    {
+     "t": "4",
+     "p": 42098
+    },
+    {
+     "t": "6",
+     "p": 42098
+    },
+    {
+     "t": "8",
+     "p": 42813
+    },
+    {
+     "t": "10",
+     "p": 43599
+    },
+    {
+     "t": "12",
+     "p": 44672
+    },
+    {
+     "t": "14",
+     "p": 45389
+    },
+    {
+     "t": "16",
+     "p": 46390
+    },
+    {
+     "t": "18",
+     "p": 47535
+    }
+   ],
+   "niveles": [
+    "Jardín"
+   ]
+  },
+  {
+   "id": "wb27510c3",
    "nombre": "Buzo",
    "detalle": "deportivo frisado, doble frisa",
    "linea": "Premium",
@@ -7659,7 +8375,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -7671,32 +8386,63 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 77576
+     "p": 77576,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 82140
+     "p": 82140,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 86455
+     "p": 86455,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XL",
-     "p": 90854
+     "p": 90854,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXL",
-     "p": 95833
+     "p": 95833,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 100813
+     "p": 100813,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w160",
+   "id": "w78ba2e01",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -7705,7 +8451,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -7727,10 +8472,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w161",
+   "id": "w03808cac",
    "nombre": "Campera abrigo",
    "detalle": "microfibra semi resinada, forrería térmica y antipilling",
    "linea": "Premium",
@@ -7739,7 +8485,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -7773,10 +8518,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 142126
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w162",
+   "id": "w28f32ec9",
    "nombre": "Campera de gimnasia (deportivo)",
    "detalle": "deportivo, ketten frisado",
    "linea": "Clásica",
@@ -7785,7 +8531,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -7805,36 +8550,72 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 44157
+     "p": 44157,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 45724
+     "p": 45724,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 47491
+     "p": 47491,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XL",
-     "p": 48716
+     "p": 48716,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXL",
-     "p": 49571
+     "p": 49571,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 51281
+     "p": 51281,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 52991
+     "p": 52991,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w163",
+   "id": "w96c5a01b",
    "nombre": "Campera de gimnasia (wewenil con microfibra y lycra)",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -7843,7 +8624,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -7859,36 +8639,66 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 92772
+     "p": 92772,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 98020
+     "p": 98020,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 101660
+     "p": 101660,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 104199
+     "p": 104199,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 109278
+     "p": 109278,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 114357
+     "p": 114357,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 116474
+     "p": 116474,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w164",
+   "id": "wf83c5eca",
    "nombre": "Chomba (algodón poliéster)",
    "detalle": "algodón poliéster, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -7897,7 +8707,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -7909,44 +8718,89 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 63556
+     "p": 63556,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 64272
+     "p": 64272,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 64989
+     "p": 64989,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 66278
+     "p": 66278,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 68140
+     "p": 68140,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 70003
+     "p": 70003,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 71865
+     "p": 71865,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "48",
-     "p": 73154
+     "p": 73154,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "50",
-     "p": 74444
+     "p": 74444,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w165",
+   "id": "w27c52934",
    "nombre": "Chomba (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -7955,7 +8809,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -7967,44 +8820,89 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 33637
+     "p": 33637,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 34004
+     "p": 34004,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 34371
+     "p": 34371,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 35033
+     "p": 35033,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 35988
+     "p": 35988,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 36944
+     "p": 36944,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 37899
+     "p": 37899,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "48",
-     "p": 38561
+     "p": 38561,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "50",
-     "p": 39222
+     "p": 39222,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w166",
+   "id": "wc2be1d18",
    "nombre": "Equipo de gimnasia",
    "detalle": "",
    "linea": "Premium",
@@ -8013,7 +8911,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -8055,10 +8952,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 187416
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w167",
+   "id": "wd6c3c891",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -8067,16 +8965,16 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w168",
+   "id": "w3bad7c61",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -8085,16 +8983,16 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w169",
+   "id": "w4978a63d",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -8103,16 +9001,16 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w170",
+   "id": "w5f996bc6",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -8121,16 +9019,16 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w171",
+   "id": "w249e89e0",
    "nombre": "Pantalón fino",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -8139,7 +9037,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -8155,40 +9052,79 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 66928
+     "p": 66928,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 69973
+     "p": 69973,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 73454
+     "p": 73454,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 77282
+     "p": 77282,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XL",
-     "p": 81284
+     "p": 81284,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXL",
-     "p": 84764
+     "p": 84764,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 86939
+     "p": 86939,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 89114
+     "p": 89114,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w172",
+   "id": "w3c2488cc",
    "nombre": "Pantalón grueso",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -8197,7 +9133,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -8243,10 +9178,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 94334
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w173",
+   "id": "wacce52c8",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, tela clásica",
    "linea": "Clásica",
@@ -8255,7 +9191,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -8271,40 +9206,79 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 34145
+     "p": 34145,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 35413
+     "p": 35413,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 36541
+     "p": 36541,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 37781
+     "p": 37781,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XL",
-     "p": 39078
+     "p": 39078,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXL",
-     "p": 39641
+     "p": 39641,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 40346
+     "p": 40346,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 42178
+     "p": 42178,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w174",
+   "id": "w8370a5fc",
    "nombre": "Pollera escocesa",
    "detalle": "doble escocés, antipilling, (no forma pelotita)",
    "linea": "",
@@ -8313,7 +9287,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8325,44 +9298,87 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 69960
+     "p": 69960,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 71138
+     "p": 71138,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 72315
+     "p": 72315,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "36",
-     "p": 73888
+     "p": 73888,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "38",
-     "p": 75457
+     "p": 75457,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 77026
+     "p": 77026,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 78599
+     "p": 78599,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 80169
+     "p": 80169,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 81738
+     "p": 81738,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w175",
+   "id": "w1f1e93fa",
    "nombre": "Pullover",
    "detalle": "lycra/algodón, antipilling (no forma pelotita)",
    "linea": "",
@@ -8371,7 +9387,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8425,10 +9440,11 @@ window.LISTA = {
      "t": "30",
      "p": 85722
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w176",
+   "id": "w0d608c3d",
    "nombre": "Remera",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -8437,7 +9453,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8449,44 +9464,89 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 33937
+     "p": 33937,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 34304
+     "p": 34304,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 34671
+     "p": 34671,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 35333
+     "p": 35333,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 36288
+     "p": 36288,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 37244
+     "p": 37244,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 38199
+     "p": 38199,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "48",
-     "p": 38861
+     "p": 38861,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "50",
-     "p": 39522
+     "p": 39522,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w177",
+   "id": "w4058aead",
    "nombre": "Remera algodón poliéster",
    "detalle": "piqué calidad premium, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -8495,7 +9555,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8511,40 +9570,80 @@ window.LISTA = {
     },
     {
      "t": "12",
-     "p": 61887
+     "p": 61887,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 62677
+     "p": 62677,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 64100
+     "p": 64100,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 66155
+     "p": 66155,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 68210
+     "p": 68210,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 70265
+     "p": 70265,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "48",
-     "p": 71687
+     "p": 71687,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "50",
-     "p": 73110
+     "p": 73110,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w178",
+   "id": "wc92a0dc3",
    "nombre": "Remera jersey",
    "detalle": "jersey peinado, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -8553,7 +9652,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8565,44 +9663,89 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 44587
+     "p": 44587,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 45056
+     "p": 45056,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 45526
+     "p": 45526,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 45995
+     "p": 45995,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 46464
+     "p": 46464,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 46934
+     "p": 46934,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 47591
+     "p": 47591,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "48",
-     "p": 48248
+     "p": 48248,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "50",
-     "p": 49092
+     "p": 49092,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w179",
+   "id": "w0b8fa61d",
    "nombre": "Remera poliéster",
    "detalle": "poliéster, dry fit, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -8611,7 +9754,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8623,44 +9765,89 @@ window.LISTA = {
     },
     {
      "t": "10",
-     "p": 61096
+     "p": 61096,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "12",
-     "p": 61887
+     "p": 61887,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "14",
-     "p": 62677
+     "p": 62677,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "40",
-     "p": 64100
+     "p": 64100,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "42",
-     "p": 66155
+     "p": 66155,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "44",
-     "p": 68210
+     "p": 68210,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "46",
-     "p": 70265
+     "p": 70265,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "48",
-     "p": 71687
+     "p": 71687,
+     "n": [
+      "Primaria",
+      "Secundaria",
+      "Profesorado"
+     ]
     },
     {
      "t": "50",
-     "p": 73110
+     "p": 73110,
+     "n": [
+      "Secundaria",
+      "Profesorado"
+     ]
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w180",
+   "id": "we578e784",
    "nombre": "Short de básquet",
    "detalle": "sedamil",
    "linea": "Premium",
@@ -8669,7 +9856,6 @@ window.LISTA = {
    "colegios": [
     "ijh"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "14",
@@ -8687,10 +9873,15 @@ window.LISTA = {
      "t": "XXXL",
      "p": 45065
     }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria",
+    "Profesorado"
    ]
   },
   {
-   "id": "w181",
+   "id": "w42d2c0b4",
    "nombre": "Buzo",
    "detalle": "deportivo frisado, doble frisa",
    "linea": "Premium",
@@ -8699,7 +9890,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8733,10 +9923,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 100813
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w182",
+   "id": "w65a4c2e7",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -8745,7 +9936,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -8767,10 +9957,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w183",
+   "id": "w28d6a92d",
    "nombre": "Campera abrigo",
    "detalle": "microfibra semi resinada, forrería térmica y antipilling",
    "linea": "Premium",
@@ -8779,7 +9970,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8813,10 +10003,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 142126
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w184",
+   "id": "w70310a5b",
    "nombre": "Campera de gimnasia (deportivo)",
    "detalle": "deportivo, ketten frisado",
    "linea": "Clásica",
@@ -8825,7 +10016,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -8871,10 +10061,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 52991
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w185",
+   "id": "w7507e835",
    "nombre": "Campera de gimnasia (wewenil con microfibra y lycra)",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -8883,7 +10074,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -8925,10 +10115,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 116474
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w186",
+   "id": "w09ba40f6",
    "nombre": "Chomba (algodón poliéster)",
    "detalle": "algodón poliéster, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -8937,7 +10128,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -8983,10 +10173,11 @@ window.LISTA = {
      "t": "50",
      "p": 74444
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w187",
+   "id": "wd5960008",
    "nombre": "Chomba (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -8995,7 +10186,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9041,10 +10231,11 @@ window.LISTA = {
      "t": "50",
      "p": 39222
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w188",
+   "id": "w78aad221",
    "nombre": "Equipo de gimnasia",
    "detalle": "",
    "linea": "Premium",
@@ -9053,7 +10244,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -9095,10 +10285,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 187416
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w189",
+   "id": "wb427625d",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -9107,16 +10298,16 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w190",
+   "id": "w0f18d530",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -9125,16 +10316,16 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w191",
+   "id": "wd024f3cd",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -9143,16 +10334,16 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w192",
+   "id": "wf305f306",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -9161,16 +10352,16 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w193",
+   "id": "w8475ab82",
    "nombre": "Pantalón fino",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -9179,7 +10370,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -9225,10 +10415,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 89114
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w194",
+   "id": "w1c851d5b",
    "nombre": "Pantalón grueso",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -9237,7 +10428,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -9283,10 +10473,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 94334
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w195",
+   "id": "w6e5d272a",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, tela clásica",
    "linea": "Clásica",
@@ -9295,7 +10486,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -9341,10 +10531,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 42178
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w196",
+   "id": "w2f7c6639",
    "nombre": "Pollera escocesa",
    "detalle": "doble escocés, antipilling, (no forma pelotita)",
    "linea": "",
@@ -9353,7 +10544,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9399,10 +10589,11 @@ window.LISTA = {
      "t": "46",
      "p": 81738
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w197",
+   "id": "w9be9f3be",
    "nombre": "Pollera pantalón",
    "detalle": "microfibra",
    "linea": "Premium",
@@ -9411,7 +10602,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9437,10 +10627,11 @@ window.LISTA = {
      "t": "16",
      "p": 42759
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w198",
+   "id": "wef1747e8",
    "nombre": "Pullover",
    "detalle": "lycra/algodón, antipilling (no forma pelotita)",
    "linea": "",
@@ -9449,7 +10640,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9503,10 +10693,11 @@ window.LISTA = {
      "t": "30",
      "p": 85722
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w199",
+   "id": "w32dcad74",
    "nombre": "Remera",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -9515,7 +10706,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9561,10 +10751,11 @@ window.LISTA = {
      "t": "50",
      "p": 39522
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w200",
+   "id": "wfc5008d0",
    "nombre": "Remera algodón poliéster",
    "detalle": "piqué calidad premium, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -9573,7 +10764,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9619,10 +10809,11 @@ window.LISTA = {
      "t": "50",
      "p": 73110
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w201",
+   "id": "w9a16b632",
    "nombre": "Remera jersey",
    "detalle": "jersey peinado, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -9631,7 +10822,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9677,10 +10867,11 @@ window.LISTA = {
      "t": "50",
      "p": 49092
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w202",
+   "id": "web7849d7",
    "nombre": "Remera poliéster",
    "detalle": "poliéster, dry fit, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -9689,7 +10880,6 @@ window.LISTA = {
    "colegios": [
     "aguer"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -9735,10 +10925,11 @@ window.LISTA = {
      "t": "50",
      "p": 73110
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w203",
+   "id": "w15886c6b",
    "nombre": "Short primaria",
    "detalle": "microfibra",
    "linea": "Premium",
@@ -9746,9 +10937,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "aguer"
-   ],
-   "niveles": [
-    "Primaria"
    ],
    "talles": [
     {
@@ -9783,10 +10971,13 @@ window.LISTA = {
      "t": "18",
      "p": 40247
     }
+   ],
+   "niveles": [
+    "Primaria"
    ]
   },
   {
-   "id": "w204",
+   "id": "w5c731a45",
    "nombre": "Campera abrigo",
    "detalle": "microfibra semi resinada, forrería térmica y antipilling",
    "linea": "Premium",
@@ -9794,9 +10985,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -9831,10 +11019,13 @@ window.LISTA = {
      "t": "XXXL",
      "p": 142126
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w205",
+   "id": "w77b4c1df",
    "nombre": "Campera de gimnasia (deportivo)",
    "detalle": "deportivo, ketten frisado",
    "linea": "Clásica",
@@ -9842,9 +11033,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -9891,10 +11079,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 52991
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w206",
+   "id": "w218fee02",
    "nombre": "Campera de gimnasia (wewenil con microfibra y lycra)",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -9902,9 +11093,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -9947,10 +11135,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 116474
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w207",
+   "id": "w6403cd5b",
    "nombre": "Chomba (algodón poliéster)",
    "detalle": "algodón poliéster, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -9958,9 +11149,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10007,10 +11195,13 @@ window.LISTA = {
      "t": "50",
      "p": 74444
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w208",
+   "id": "wf261129c",
    "nombre": "Chomba (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -10018,9 +11209,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10067,10 +11255,13 @@ window.LISTA = {
      "t": "50",
      "p": 39222
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w209",
+   "id": "w55724248",
    "nombre": "Equipo de gimnasia",
    "detalle": "",
    "linea": "Premium",
@@ -10078,9 +11269,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10123,10 +11311,13 @@ window.LISTA = {
      "t": "XXXL",
      "p": 187416
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w210",
+   "id": "w1edcf9ef",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -10135,18 +11326,18 @@ window.LISTA = {
    "colegios": [
     "prof"
    ],
-   "niveles": [
-    "Profesorado"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w211",
+   "id": "w9863d962",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -10155,18 +11346,18 @@ window.LISTA = {
    "colegios": [
     "prof"
    ],
-   "niveles": [
-    "Profesorado"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w212",
+   "id": "we4414a50",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -10175,18 +11366,18 @@ window.LISTA = {
    "colegios": [
     "prof"
    ],
-   "niveles": [
-    "Profesorado"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w213",
+   "id": "w31363e3d",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -10195,18 +11386,18 @@ window.LISTA = {
    "colegios": [
     "prof"
    ],
-   "niveles": [
-    "Profesorado"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w214",
+   "id": "w4afc5258",
    "nombre": "Pantalón fino",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -10214,9 +11405,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10263,10 +11451,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 89114
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w215",
+   "id": "w5e2b85fb",
    "nombre": "Pantalón grueso",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -10274,9 +11465,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10323,10 +11511,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 94334
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w216",
+   "id": "w33a89ce3",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, tela clásica",
    "linea": "Clásica",
@@ -10334,9 +11525,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10383,10 +11571,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 42178
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w217",
+   "id": "w4a510c07",
    "nombre": "Pollera escocesa",
    "detalle": "doble escocés, antipilling, (no forma pelotita)",
    "linea": "",
@@ -10394,9 +11585,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10443,10 +11631,13 @@ window.LISTA = {
      "t": "46",
      "p": 81738
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w218",
+   "id": "w347978d9",
    "nombre": "Remera",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -10454,9 +11645,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10503,10 +11691,13 @@ window.LISTA = {
      "t": "50",
      "p": 39522
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w219",
+   "id": "w7a6f3150",
    "nombre": "Remera algodón poliéster",
    "detalle": "piqué calidad premium, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -10514,9 +11705,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10563,10 +11751,13 @@ window.LISTA = {
      "t": "50",
      "p": 73110
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w220",
+   "id": "w42fe0c4a",
    "nombre": "Remera jersey",
    "detalle": "jersey peinado, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -10574,9 +11765,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10623,10 +11811,13 @@ window.LISTA = {
      "t": "50",
      "p": 49092
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w221",
+   "id": "wa9bc48b7",
    "nombre": "Remera poliéster",
    "detalle": "poliéster, dry fit, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -10634,9 +11825,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10683,10 +11871,13 @@ window.LISTA = {
      "t": "50",
      "p": 73110
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w222",
+   "id": "w4ab8a34a",
    "nombre": "Short de básquet",
    "detalle": "sedamil",
    "linea": "Premium",
@@ -10694,9 +11885,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "prof"
-   ],
-   "niveles": [
-    "Profesorado"
    ],
    "talles": [
     {
@@ -10715,10 +11903,13 @@ window.LISTA = {
      "t": "XXXL",
      "p": 45065
     }
+   ],
+   "niveles": [
+    "Profesorado"
    ]
   },
   {
-   "id": "w223",
+   "id": "w349b0c2d",
    "nombre": "Campera de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -10726,9 +11917,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -10771,10 +11959,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 107714
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w224",
+   "id": "w4409af2d",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -10783,18 +11974,18 @@ window.LISTA = {
    "colegios": [
     "jb"
    ],
-   "niveles": [
-    "Jardín"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w225",
+   "id": "wd31b7bef",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -10803,18 +11994,18 @@ window.LISTA = {
    "colegios": [
     "jb"
    ],
-   "niveles": [
-    "Jardín"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w226",
+   "id": "w84ef637d",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -10823,18 +12014,18 @@ window.LISTA = {
    "colegios": [
     "jb"
    ],
-   "niveles": [
-    "Jardín"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w227",
+   "id": "wf904b00f",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -10843,18 +12034,18 @@ window.LISTA = {
    "colegios": [
     "jb"
    ],
-   "niveles": [
-    "Jardín"
-   ],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w228",
+   "id": "w1f0f2894",
    "nombre": "Pantalón fino achupinado",
    "detalle": "algodón rústico, algodón peinado con poliéster, no pierde color",
    "linea": "Premium",
@@ -10862,9 +12053,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -10915,10 +12103,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 87866
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w229",
+   "id": "wdea7c84f",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -10926,9 +12117,6 @@ window.LISTA = {
    "promo": "A",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -10975,10 +12163,13 @@ window.LISTA = {
      "t": "XXXL",
      "p": 87223
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w230",
+   "id": "wc215d334",
    "nombre": "Pantalón grueso y fino",
    "detalle": "rústico",
    "linea": "Clásica",
@@ -10986,9 +12177,6 @@ window.LISTA = {
    "promo": "C",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -11039,10 +12227,13 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 51570
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w231",
+   "id": "w676b9731",
    "nombre": "Pollera pantalón algodón/lycra",
    "detalle": "",
    "linea": "Premium",
@@ -11050,9 +12241,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -11091,10 +12279,13 @@ window.LISTA = {
      "t": "42",
      "p": 53170
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w232",
+   "id": "we1147ef9",
    "nombre": "Remera",
    "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -11102,9 +12293,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -11155,10 +12343,13 @@ window.LISTA = {
      "t": "50",
      "p": 47331
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w233",
+   "id": "wf681ec06",
    "nombre": "Short rústico",
    "detalle": "microfibra",
    "linea": "Premium",
@@ -11166,9 +12357,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "jb"
-   ],
-   "niveles": [
-    "Jardín"
    ],
    "talles": [
     {
@@ -11207,10 +12395,13 @@ window.LISTA = {
      "t": "18",
      "p": 47535
     }
+   ],
+   "niveles": [
+    "Jardín"
    ]
   },
   {
-   "id": "w234",
+   "id": "w595ffcee",
    "nombre": "Buzo",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -11219,7 +12410,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -11261,10 +12451,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 98532
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w235",
+   "id": "w03b2cbc5",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -11273,7 +12464,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -11295,10 +12485,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w236",
+   "id": "w90034374",
    "nombre": "Campera",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -11307,7 +12498,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -11349,10 +12539,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 102965
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w237",
+   "id": "w02eb0603",
    "nombre": "Campera de gimnasia con capucha",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -11361,7 +12552,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -11403,10 +12593,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 114190
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w238",
+   "id": "w7994300e",
    "nombre": "Chomba",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -11415,7 +12606,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -11469,10 +12659,11 @@ window.LISTA = {
      "t": "50",
      "p": 39222
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w239",
+   "id": "wae2056ae",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -11481,7 +12672,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -11535,10 +12725,11 @@ window.LISTA = {
      "t": "50",
      "p": 66540
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w240",
+   "id": "waef09f58",
    "nombre": "Delantal",
    "detalle": "",
    "linea": "",
@@ -11547,7 +12738,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "3",
@@ -11569,10 +12759,11 @@ window.LISTA = {
      "t": "7",
      "p": 44358
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w241",
+   "id": "wde894b5c",
    "nombre": "Equipo de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -11581,7 +12772,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -11619,10 +12809,11 @@ window.LISTA = {
      "t": "XXL",
      "p": 166373
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w242",
+   "id": "wbc39fe80",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -11631,16 +12822,16 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w243",
+   "id": "w10dd6603",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -11649,16 +12840,16 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w244",
+   "id": "wd5779fda",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -11667,16 +12858,16 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w245",
+   "id": "wa9ad522c",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -11685,16 +12876,16 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w246",
+   "id": "w2e86a461",
    "nombre": "Pantalón de dama sarga inta",
    "detalle": "",
    "linea": "",
@@ -11703,7 +12894,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -11753,10 +12943,11 @@ window.LISTA = {
      "t": "48",
      "p": 61679
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w247",
+   "id": "w2a7f27ce",
    "nombre": "Pantalón de gimnasia (tela anterior)",
    "detalle": "wewenil grueso, muy resistente, no achica, no se deforma no pierde color",
    "linea": "Premium",
@@ -11765,7 +12956,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -11807,10 +12997,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 84571
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w248",
+   "id": "w013d0715",
    "nombre": "Pantalón fino achupinado",
    "detalle": "wewenil con microfibra y elastano, lycra",
    "linea": "Premium",
@@ -11819,7 +13010,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -11869,10 +13059,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 80723
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w249",
+   "id": "w14c4c81e",
    "nombre": "Pantalón gris gabardina inta",
    "detalle": "",
    "linea": "",
@@ -11881,7 +13072,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -11931,10 +13121,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w250",
+   "id": "wbdd41f01",
    "nombre": "Pantalón gris sarga de inta",
    "detalle": "",
    "linea": "",
@@ -11943,7 +13134,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -11993,10 +13183,11 @@ window.LISTA = {
      "t": "48",
      "p": 85059
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w251",
+   "id": "wdb2d5265",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -12005,7 +13196,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12055,10 +13245,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 85564
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w252",
+   "id": "w34ad1fd2",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, ketten frisado/piqué de poliéster",
    "linea": "Clásica",
@@ -12067,7 +13258,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12117,10 +13307,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 42178
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w253",
+   "id": "wdefca315",
    "nombre": "Pollera gris sarga",
    "detalle": "",
    "linea": "",
@@ -12129,7 +13320,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -12179,10 +13369,11 @@ window.LISTA = {
      "t": "48",
      "p": 61064
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w254",
+   "id": "w571dba26",
    "nombre": "Pullover liso",
    "detalle": "doble hilo, más resistente, antipilling (no forma pelotita)",
    "linea": "",
@@ -12191,7 +13382,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -12241,10 +13431,11 @@ window.LISTA = {
      "t": "28",
      "p": 76061
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w255",
+   "id": "w8b367941",
    "nombre": "Remera",
    "detalle": "jersey, algodón peinado 24,1, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -12253,7 +13444,6 @@ window.LISTA = {
    "colegios": [
     "el"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12303,10 +13493,11 @@ window.LISTA = {
      "t": "50",
      "p": 47062
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w256",
+   "id": "w35790d3b",
    "nombre": "Short primaria",
    "detalle": "microfibra",
    "linea": "Premium",
@@ -12314,9 +13505,6 @@ window.LISTA = {
    "promo": "B",
    "colegios": [
     "el"
-   ],
-   "niveles": [
-    "Primaria"
    ],
    "talles": [
     {
@@ -12355,10 +13543,13 @@ window.LISTA = {
      "t": "18",
      "p": 39767
     }
+   ],
+   "niveles": [
+    "Primaria"
    ]
   },
   {
-   "id": "w257",
+   "id": "w5c0f18f8",
    "nombre": "Buzo algodón/poliéster (doble frisa)",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "linea": "Premium",
@@ -12367,7 +13558,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12409,10 +13599,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 106290
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w258",
+   "id": "w20800b25",
    "nombre": "Buzo algodón/poliéster (menos denso)",
    "detalle": "menos denso, algodón peinado con poliéster, calidad clásica",
    "linea": "Clásica",
@@ -12421,7 +13612,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12463,10 +13653,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 55525
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w259",
+   "id": "w9b6a0953",
    "nombre": "Calza corta",
    "detalle": "",
    "linea": "",
@@ -12475,7 +13666,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "1",
@@ -12497,10 +13687,11 @@ window.LISTA = {
      "t": "5",
      "p": 33788
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w260",
+   "id": "w3729949a",
    "nombre": "Campera de gimnasia (algodón peinado con poliéster)",
    "detalle": "algodón peinado con poliéster, forrería térmica y antipilling, doble polar, polar en el cuello",
    "linea": "Premium",
@@ -12509,7 +13700,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12555,10 +13745,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 115740
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w261",
+   "id": "w1878df15",
    "nombre": "Campera de gimnasia (ketten)",
    "detalle": "ketten",
    "linea": "Clásica",
@@ -12567,7 +13758,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12613,10 +13803,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 57936
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w262",
+   "id": "weaf7faa0",
    "nombre": "Chaleco",
    "detalle": "polar antipilling",
    "linea": "",
@@ -12625,7 +13816,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -12663,10 +13853,11 @@ window.LISTA = {
      "t": "XXXL",
      "p": 71450
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w263",
+   "id": "w568354d0",
    "nombre": "Chomba",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -12675,7 +13866,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12729,10 +13919,11 @@ window.LISTA = {
      "t": "50",
      "p": 41121
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w264",
+   "id": "w99e4f57b",
    "nombre": "Chomba algodón poliéster",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -12741,7 +13932,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12795,10 +13985,11 @@ window.LISTA = {
      "t": "50",
      "p": 66540
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w265",
+   "id": "w85ec82e2",
    "nombre": "Equipo de gimnasia",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -12807,7 +13998,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "4",
@@ -12845,10 +14035,11 @@ window.LISTA = {
      "t": "XXL",
      "p": 175148
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w266",
+   "id": "w767ce59e",
    "nombre": "Medias can can",
    "detalle": "",
    "linea": "",
@@ -12857,16 +14048,16 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w267",
+   "id": "wc1bdc51b",
    "nombre": "Medias colegial",
    "detalle": "",
    "linea": "",
@@ -12875,16 +14066,16 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w268",
+   "id": "we325265d",
    "nombre": "Medias elemento",
    "detalle": "",
    "linea": "",
@@ -12893,16 +14084,16 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w269",
+   "id": "w364677d6",
    "nombre": "Medias stylo",
    "detalle": "",
    "linea": "",
@@ -12911,16 +14102,16 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 4300
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w270",
+   "id": "w987cf1be",
    "nombre": "Morral",
    "detalle": "",
    "linea": "",
@@ -12929,16 +14120,16 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "Único",
      "p": 16000
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w271",
+   "id": "w575b6ac5",
    "nombre": "Pantalón fino achupinado",
    "detalle": "wewenil con microfibra y elastano, lycra",
    "linea": "Premium",
@@ -12947,7 +14138,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -12997,10 +14187,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 82337
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w272",
+   "id": "w756f7df5",
    "nombre": "Pantalón grueso achupinado",
    "detalle": "wewenil con microfibra y lycra",
    "linea": "Premium",
@@ -13009,7 +14200,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -13059,10 +14249,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 87275
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w273",
+   "id": "w1963e646",
    "nombre": "Pantalón grueso y fino",
    "detalle": "deportivo, ketten frisado/piqué de poliéster",
    "linea": "Clásica",
@@ -13071,7 +14262,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -13121,10 +14311,11 @@ window.LISTA = {
      "t": "XXXXL",
      "p": 41601
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w274",
+   "id": "w9c30edf1",
    "nombre": "Pollera kilt azul arciel",
    "detalle": "",
    "linea": "",
@@ -13133,7 +14324,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -13183,10 +14373,11 @@ window.LISTA = {
      "t": "48",
      "p": 65031
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w275",
+   "id": "w97560b18",
    "nombre": "Pollera pantalón azul arciel tapa",
    "detalle": "",
    "linea": "Premium",
@@ -13195,7 +14386,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -13233,10 +14423,11 @@ window.LISTA = {
      "t": "42",
      "p": 42841
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w276",
+   "id": "w7497abdd",
    "nombre": "Remera (calidad superior)",
    "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
    "linea": "Premium",
@@ -13245,7 +14436,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -13299,10 +14489,11 @@ window.LISTA = {
      "t": "50",
      "p": 66540
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w277",
+   "id": "w557c8ec2",
    "nombre": "Remera (jersey)",
    "detalle": "jersey",
    "linea": "Premium",
@@ -13311,7 +14502,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -13365,10 +14555,11 @@ window.LISTA = {
      "t": "50",
      "p": 45931
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w278",
+   "id": "w8f815a11",
    "nombre": "Remera (piqué clásico colegial)",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
    "linea": "Clásica",
@@ -13377,7 +14568,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "2",
@@ -13431,10 +14621,11 @@ window.LISTA = {
      "t": "50",
      "p": 40153
     }
-   ]
+   ],
+   "niveles": []
   },
   {
-   "id": "w279",
+   "id": "w67b726eb",
    "nombre": "Short gabardina azul",
    "detalle": "",
    "linea": "Premium",
@@ -13443,7 +14634,6 @@ window.LISTA = {
    "colegios": [
     "as"
    ],
-   "niveles": [],
    "talles": [
     {
      "t": "6",
@@ -13481,7 +14671,8 @@ window.LISTA = {
      "t": "42",
      "p": 30977
     }
-   ]
+   ],
+   "niveles": []
   }
  ]
 };
