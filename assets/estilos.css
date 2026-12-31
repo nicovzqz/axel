@@ -249,7 +249,7 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
 @media(min-width:801px){
   .bot.is-open{top:var(--bot-top,87px);left:var(--bot-left,48vw);right:0;bottom:0;display:block}
   .bot.is-open .bot-panel{width:100%;height:100%;box-shadow:-30px 0 60px -40px #172b45aa;border-left:1px solid #172b4526;animation:slidein .35s cubic-bezier(.2,.8,.3,1)}
-  .bot.is-open .bot-log,.bot.is-open .bot-chips,.bot.is-open .bot-progress,.bot.is-open .bot-form{padding-left:max(24px,calc((100% - 760px)/2));padding-right:max(24px,calc((100% - 760px)/2))}
+  .bot.is-open .bot-log,.bot.is-open .bot-fold,.bot.is-open .bot-chips,.bot.is-open .bot-progress,.bot.is-open .bot-form{padding-left:max(24px,calc((100% - 760px)/2));padding-right:max(24px,calc((100% - 760px)/2))}
   .bot.is-open .bot-form{background:#fff}
   .bot.is-open .bot-form input{border:1px solid var(--line);margin:12px 0}
   .bot.is-open .bot-form button{margin:12px 0}
@@ -311,6 +311,14 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
 
 .bot-chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 20px 14px}
 .bot-chips:empty{display:none}
+/* Barra con flecha que baja y sube las opciones del presupuesto. */
+.bot-fold{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:8px 20px;margin-bottom:10px;background:var(--navy);color:#fff;border:0;font-size:15px;font-weight:700;text-align:left}
+.bot-fold[hidden]{display:none}
+.bot-fold i{width:36px;height:36px;flex:none;display:grid;place-content:center;border-radius:50%;background:#fff;color:var(--red);transition:transform .25s}
+.bot-fold svg{width:24px;height:24px;stroke-width:3}
+.is-folded .bot-fold{margin-bottom:0}
+.is-folded .bot-fold i{transform:rotate(180deg)}
+.bot-panel.is-folded .bot-chips,.bot-panel.is-folded .bot-human{display:none}
 .bot-chips button{background:#fff;border:1px solid var(--navy);color:var(--navy);padding:9px 15px;font-size:14px;font-weight:600;transition:background .2s,color .2s}
 .bot-chips button:hover{background:var(--navy);color:#fff}
 .bot-chips.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:6px;max-height:172px;overflow-y:auto}

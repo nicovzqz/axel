@@ -48,6 +48,7 @@
     close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     send: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
     chat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+    down: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>',
     wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>'
   };
   root.innerHTML = `
@@ -66,7 +67,8 @@
       </header>
       <div class="bot-progress" hidden><span></span><small></small></div>
       <div class="bot-log" role="log" aria-live="polite"></div>
-      <div class="bot-chips"></div>
+      <button type="button" class="bot-fold" aria-controls="bot-chips" aria-expanded="true" hidden><span></span><i aria-hidden="true">${ICON.down}</i></button>
+      <div class="bot-chips" id="bot-chips"></div>
       <div class="bot-foot">
         <button type="button" class="bot-human" data-nav="human">${ICON.wa}Atención personalizada</button>
         <form class="bot-form">
@@ -80,6 +82,7 @@
   const panel = root.querySelector('.bot-panel');
   const log = root.querySelector('.bot-log');
   const chipsBox = root.querySelector('.bot-chips');
+  const fold = root.querySelector('.bot-fold');
   const input = root.querySelector('input');
   const backBtn = root.querySelector('[data-nav="back"]');
   const progress = root.querySelector('.bot-progress');
@@ -147,7 +150,19 @@
   };
   const EMOJI_LINEA = {Premium: '⭐', 'Clásica': '✔️'};
   const sinEmoji = label => label.replace(/^\p{Extended_Pictographic}\uFE0F?\s/u, '');
+  /* Con el presupuesto a la vista, las opciones se bajan y se suben con la barra de la flecha.
+     En teléfonos y pantallas bajas arrancan minimizadas, para que el presupuesto se lea entero. */
+  function plegar(cerrado) {
+    panel.classList.toggle('is-folded', cerrado);
+    fold.setAttribute('aria-expanded', String(!cerrado));
+    fold.querySelector('span').textContent = cerrado ? 'Reservar, PDF y más opciones' : 'Ocultar opciones';
+  }
+  fold.onclick = () => plegar(!panel.classList.contains('is-folded'));
   function setChips(list, mode) {
+    const plegable = mode === 'plegable';
+    if (plegable) mode = 'list';
+    fold.hidden = !plegable;
+    plegar(plegable && matchMedia('(max-width:800px),(max-height:900px)').matches);
     chipActions = list;
     chipsBox.innerHTML = list.map(([label], i) =>
       `<button type="button" data-i="${i}"${PRINCIPAL.includes(label) ? ' class="primary"' : ''}>${esc(label)}</button>`).join('');
@@ -492,7 +507,7 @@
         ['➕ Agregar otra prenda', otraPrenda],
         ['➖ Quitar una prenda', () => go('quitar')],
         ['🔄 Quiero otro presupuesto', otroPresupuesto]
-      ]);
+      ], 'plegable');
     },
     quitar() {
       say('➖ ¿Cuál quitamos?', ctx.cart.map((it, i) => {
