@@ -2,7 +2,7 @@
 window.LISTA = {
  "fuente": {
   "archivo": "lista_web.csv",
-  "fecha": "2026-12-15"
+  "fecha": "2026-12-31"
  },
  "colegios": {
   "cjh": "Colegio José Hernández",
@@ -1976,7 +1976,9 @@ window.LISTA = {
      "p": 46098
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria"
+   ]
   },
   {
    "id": "w9e50cb32",
@@ -2069,46 +2071,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 122486
+     "p": 122486,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 123775
+     "p": 123775,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 125832
+     "p": 125832,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 128095
+     "p": 128095,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 130282
+     "p": 130282,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 133047
+     "p": 133047,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 135893
+     "p": 135893,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 139215
+     "p": 139215,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 142489
+     "p": 142489,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 145585
+     "p": 145585,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w03d6346d",
@@ -2121,22 +2168,6 @@ window.LISTA = {
     "ib"
    ],
    "talles": [
-    {
-     "t": "2",
-     "p": 81211
-    },
-    {
-     "t": "4",
-     "p": 81211
-    },
-    {
-     "t": "6",
-     "p": 85302
-    },
-    {
-     "t": "8",
-     "p": 86938
-    },
     {
      "t": "10",
      "p": 91355
@@ -2162,7 +2193,9 @@ window.LISTA = {
      "p": 113280
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Secundaria"
+   ]
   },
   {
    "id": "w1d023ac1",
@@ -2177,47 +2210,85 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 78318
+     "p": 78318,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 78318
+     "p": 78318,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 78318
+     "p": 78318,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 78318
+     "p": 78318,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 82777
+     "p": 82777,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 85563
+     "p": 85563,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "14",
-     "p": 89461
+     "p": 89461,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 95033
+     "p": 95033,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 99492
+     "p": 99492,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 102837
+     "p": 102837,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 102837
+     "p": 102837,
+     "n": [
+      "Primaria"
+     ]
     }
    ],
    "niveles": [
@@ -2238,46 +2309,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 67657
+     "p": 67657,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 67657
+     "p": 67657,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 68304
+     "p": 68304,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 70243
+     "p": 70243,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 71859
+     "p": 71859,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 73928
+     "p": 73928,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 76061
+     "p": 76061,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 79294
+     "p": 79294,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 82526
+     "p": 82526,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 85759
+     "p": 85759,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w7f761acd",
@@ -2292,58 +2408,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 52571
+     "p": 52571,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 52571
+     "p": 52571,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 52571
+     "p": 52571,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 52950
+     "p": 52950,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 53405
+     "p": 53405,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 53878
+     "p": 53878,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 54352
+     "p": 54352,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 54826
+     "p": 54826,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 55300
+     "p": 55300,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 55774
+     "p": 55774,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 56437
+     "p": 56437,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 57101
+     "p": 57101,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 57954
+     "p": 57954,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w5d207d45",
@@ -2358,58 +2529,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 34066
+     "p": 34066,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 34066
+     "p": 34066,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 34066
+     "p": 34066,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 34369
+     "p": 34369,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 34733
+     "p": 34733,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 35113
+     "p": 35113,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 35492
+     "p": 35492,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 36175
+     "p": 36175,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 37162
+     "p": 37162,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 38148
+     "p": 38148,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 39135
+     "p": 39135,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 39818
+     "p": 39818,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 40501
+     "p": 40501,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w02e64371",
@@ -2424,58 +2650,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 54925
+     "p": 54925,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54925
+     "p": 54925,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54925
+     "p": 54925,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 55504
+     "p": 55504,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 56198
+     "p": 56198,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56921
+     "p": 56921,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57645
+     "p": 57645,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 58947
+     "p": 58947,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 60827
+     "p": 60827,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 62708
+     "p": 62708,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 64588
+     "p": 64588,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 65890
+     "p": 65890,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 67192
+     "p": 67192,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w06856720",
@@ -2865,7 +3146,9 @@ window.LISTA = {
      "p": 85059
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria"
+   ]
   },
   {
    "id": "w4453b051",
@@ -2880,50 +3163,88 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 63950
+     "p": 63950,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 63950
+     "p": 63950,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 63950
+     "p": 63950,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 66473
+     "p": 66473,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 69079
+     "p": 69079,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 72863
+     "p": 72863,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "14",
-     "p": 76226
+     "p": 76226,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "44",
-     "p": 79926
+     "p": 79926,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 83793
+     "p": 83793,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 85475
+     "p": 85475,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 87577
+     "p": 87577,
+     "n": [
+      "Primaria"
+     ]
     }
    ],
    "niveles": [
+    "Jardín",
     "Primaria"
    ]
   },
@@ -2940,54 +3261,96 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "6",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 40649
+     "p": 40649,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 41720
+     "p": 41720,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43275
+     "p": 43275,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44658
+     "p": 44658,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "44",
-     "p": 46178
+     "p": 46178,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 47768
+     "p": 47768,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 48459
+     "p": 48459,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 49323
+     "p": 49323,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 51570
+     "p": 51570,
+     "n": [
+      "Primaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria"
+   ]
   },
   {
    "id": "w13548ab3",
@@ -3002,54 +3365,104 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 61407
+     "p": 61407,
+     "n": [
+      "Jardín"
+     ]
     },
     {
      "t": "4",
-     "p": 61407
+     "p": 61407,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 61407
+     "p": 61407,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 62884
+     "p": 62884,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 65173
+     "p": 65173,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 67756
+     "p": 67756,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 70710
+     "p": 70710,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 73958
+     "p": 73958,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 77354
+     "p": 77354,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 80307
+     "p": 80307,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 82153
+     "p": 82153,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 83998
+     "p": 83998,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w35a5b5d1",
@@ -3128,54 +3541,103 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 44017
+     "p": 44017,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 44017
+     "p": 44017,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 47225
+     "p": 47225,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 47225
+     "p": 47225,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 50434
+     "p": 50434,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 50434
+     "p": 50434,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 56440
+     "p": 56440,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 56440
+     "p": 56440,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 59268
+     "p": 59268,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 59268
+     "p": 59268,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 59268
+     "p": 59268,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 61064
+     "p": 61064,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w2909121b",
@@ -3190,42 +3652,108 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "44",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "48",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wbef8ef39",
@@ -3240,58 +3768,111 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 59366
+     "p": 59366,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 59366
+     "p": 59366,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61029
+     "p": 61029,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 61029
+     "p": 61029,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 62693
+     "p": 62693,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 62693
+     "p": 62693,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 66022
+     "p": 66022,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 66022
+     "p": 66022,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 69350
+     "p": 69350,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 69350
+     "p": 69350,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 71013
+     "p": 71013,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "28",
-     "p": 71013
+     "p": 71013,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "30",
-     "p": 74341
+     "p": 74341,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w5ea80175",
@@ -3306,58 +3887,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 52930
+     "p": 52930,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 52930
+     "p": 52930,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 52930
+     "p": 52930,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 53508
+     "p": 53508,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 54203
+     "p": 54203,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 54926
+     "p": 54926,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 55649
+     "p": 55649,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 56951
+     "p": 56951,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 58832
+     "p": 58832,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 60712
+     "p": 60712,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 62593
+     "p": 62593,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 63895
+     "p": 63895,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 65197
+     "p": 65197,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w485d7ef1",
@@ -3372,58 +4008,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 39002
+     "p": 39002,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 39002
+     "p": 39002,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 39002
+     "p": 39002,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 39382
+     "p": 39382,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 39836
+     "p": 39836,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 40310
+     "p": 40310,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 40784
+     "p": 40784,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 41258
+     "p": 41258,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 41732
+     "p": 41732,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 42206
+     "p": 42206,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 42869
+     "p": 42869,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 43533
+     "p": 43533,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 44386
+     "p": 44386,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w7ffe9d27",
@@ -3438,58 +4129,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 35091
+     "p": 35091,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 35091
+     "p": 35091,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 35091
+     "p": 35091,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 35410
+     "p": 35410,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 35793
+     "p": 35793,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 36192
+     "p": 36192,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 36590
+     "p": 36590,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 37308
+     "p": 37308,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 38345
+     "p": 38345,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 39382
+     "p": 39382,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 40419
+     "p": 40419,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 41137
+     "p": 41137,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 41855
+     "p": 41855,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wdf11435a",
@@ -3504,46 +4250,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 53508
+     "p": 53508,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54203
+     "p": 54203,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54926
+     "p": 54926,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 55649
+     "p": 55649,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 56951
+     "p": 56951,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 58832
+     "p": 58832,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 60712
+     "p": 60712,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 62593
+     "p": 62593,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 63895
+     "p": 63895,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 65197
+     "p": 65197,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w2b3f1746",
@@ -3583,6 +4374,14 @@ window.LISTA = {
     {
      "t": "22",
      "p": 52038
+    },
+    {
+     "t": "24",
+     "p": 53444
+    },
+    {
+     "t": "26",
+     "p": 54481
     }
    ],
    "niveles": [
@@ -3627,6 +4426,14 @@ window.LISTA = {
     {
      "t": "22",
      "p": 52038
+    },
+    {
+     "t": "24",
+     "p": 53444
+    },
+    {
+     "t": "26",
+     "p": 54481
     }
    ],
    "niveles": [
@@ -3646,42 +4453,116 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42987
+     "p": 42987,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43777
+     "p": 43777,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 44855
+     "p": 44855,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 45573
+     "p": 45573,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 46579
+     "p": 46579,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 47728
+     "p": 47728,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "20",
+     "p": 48670,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "22",
+     "p": 49708,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "24",
+     "p": 50745,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "26",
+     "p": 51783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wffe0ae45",
@@ -3742,46 +4623,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 69936
+     "p": 69936,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 69936
+     "p": 69936,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 74026
+     "p": 74026,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 76480
+     "p": 76480,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 80980
+     "p": 80980,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 85234
+     "p": 85234,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 89570
+     "p": 89570,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 94478
+     "p": 94478,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 99387
+     "p": 99387,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 104295
+     "p": 104295,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wdf90b038",
@@ -3830,46 +4756,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 81211
+     "p": 81211,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 81211
+     "p": 81211,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 85302
+     "p": 85302,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 86938
+     "p": 86938,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 91355
+     "p": 91355,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 95650
+     "p": 95650,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 100027
+     "p": 100027,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 104527
+     "p": 104527,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 108944
+     "p": 108944,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 113280
+     "p": 113280,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w8074f5e6",
@@ -3884,46 +4855,85 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 81211
+     "p": 81211,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 81211
+     "p": 81211,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 85302
+     "p": 85302,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 86938
+     "p": 86938,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 91355
+     "p": 91355,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 95650
+     "p": 95650,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 100027
+     "p": 100027,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 104527
+     "p": 104527,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 108944
+     "p": 108944,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 113280
+     "p": 113280,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wde0ae4ff",
@@ -3938,58 +4948,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 52989
+     "p": 52989,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 53676
+     "p": 53676,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 54393
+     "p": 54393,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 55109
+     "p": 55109,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 56398
+     "p": 56398,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 58261
+     "p": 58261,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 60123
+     "p": 60123,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 61985
+     "p": 61985,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 63275
+     "p": 63275,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 64564
+     "p": 64564,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wee7f705e",
@@ -4188,54 +5253,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 61867
+     "p": 61867,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 61867
+     "p": 61867,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 61867
+     "p": 61867,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 63589
+     "p": 63589,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 66259
+     "p": 66259,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 69274
+     "p": 69274,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 72719
+     "p": 72719,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 76509
+     "p": 76509,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 80471
+     "p": 80471,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 83916
+     "p": 83916,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 86070
+     "p": 86070,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 88223
+     "p": 88223,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w6cf106dc",
@@ -4374,50 +5490,98 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 63951
+     "p": 63951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 63951
+     "p": 63951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 63951
+     "p": 63951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 66473
+     "p": 66473,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 69079
+     "p": 69079,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 72864
+     "p": 72864,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 76226
+     "p": 76226,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 79926
+     "p": 79926,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 83793
+     "p": 83793,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 85476
+     "p": 85476,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 87577
+     "p": 87577,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w625a3537",
@@ -4432,54 +5596,103 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 69960
+     "p": 69960,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 71138
+     "p": 71138,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 72315
+     "p": 72315,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 73888
+     "p": 73888,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 75457
+     "p": 75457,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 77026
+     "p": 77026,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 78599
+     "p": 78599,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 80169
+     "p": 80169,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 81738
+     "p": 81738,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w6aa46f39",
@@ -4493,43 +5706,126 @@ window.LISTA = {
    ],
    "talles": [
     {
+     "t": "2",
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
+    },
+    {
+     "t": "4",
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
+    },
+    {
      "t": "6",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "44",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "48",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w148e4f65",
@@ -4543,55 +5839,101 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 42576
-    },
-    {
      "t": "4",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42951
+     "p": 42576,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43402
+     "p": 42951,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43871
+     "p": 43402,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44340
+     "p": 43871,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 44809
+     "p": 44340,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 45279
+     "p": 44809,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 45748
+     "p": 45279,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 45748,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 46405
+     "p": 46405,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 47062
+     "p": 47062,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w91c5b748",
@@ -4664,42 +6006,115 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42987
+     "p": 42987,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43777
+     "p": 43777,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 44855
+     "p": 44855,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 45573
+     "p": 45573,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 46579
+     "p": 46579,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 47728
+     "p": 47728,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "20",
+     "p": 48670,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "22",
+     "p": 49708,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "24",
+     "p": 50745,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "26",
+     "p": 51783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wdbbfc6d4",
@@ -4759,47 +6174,92 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 69936
-    },
-    {
      "t": "4",
-     "p": 69936
+     "p": 69936,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 74026
+     "p": 69936,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 76480
+     "p": 74026,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 80980
+     "p": 76480,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 85234
+     "p": 80980,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 89570
+     "p": 85234,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 94478
+     "p": 89570,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 99387
+     "p": 94478,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 104295
+     "p": 99387,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "XXXXL",
+     "p": 104295,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w778d2728",
@@ -4848,46 +6308,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 81211
+     "p": 81211,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 81211
+     "p": 81211,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 85302
+     "p": 85302,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 86938
+     "p": 86938,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 91355
+     "p": 91355,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 95650
+     "p": 95650,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 100027
+     "p": 100027,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 104527
+     "p": 104527,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 108944
+     "p": 108944,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 113280
+     "p": 113280,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w686a2682",
@@ -4902,42 +6407,83 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 59286
+     "p": 59286,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 59286
+     "p": 59286,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 59286
+     "p": 59286,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 60887
+     "p": 60887,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 62935
+     "p": 62935,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 65048
+     "p": 65048,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 68249
+     "p": 68249,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 71450
+     "p": 71450,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 74651
+     "p": 74651,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w046c3f63",
@@ -4952,58 +6498,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 52989
+     "p": 52989,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 53676
+     "p": 53676,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 54393
+     "p": 54393,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 55109
+     "p": 55109,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 56398
+     "p": 56398,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 58261
+     "p": 58261,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 60123
+     "p": 60123,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 61985
+     "p": 61985,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 63275
+     "p": 63275,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 64564
+     "p": 64564,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wbcb4ee4c",
@@ -5220,54 +6821,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 61867
+     "p": 61867,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 61867
+     "p": 61867,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 61867
+     "p": 61867,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 63589
+     "p": 63589,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 66259
+     "p": 66259,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 69274
+     "p": 69274,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 72719
+     "p": 72719,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 76509
+     "p": 76509,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 80471
+     "p": 80471,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 83916
+     "p": 83916,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 86070
+     "p": 86070,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 88223
+     "p": 88223,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w06f1e104",
@@ -5406,50 +7058,98 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 63951
+     "p": 63951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 63951
+     "p": 63951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 63951
+     "p": 63951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 66473
+     "p": 66473,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 69079
+     "p": 69079,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 72864
+     "p": 72864,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 76226
+     "p": 76226,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 79926
+     "p": 79926,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 83793
+     "p": 83793,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 85476
+     "p": 85476,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 87577
+     "p": 87577,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w62d35ab2",
@@ -5464,54 +7164,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 40649
+     "p": 40649,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 41720
+     "p": 41720,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43275
+     "p": 43275,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44658
+     "p": 44658,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 46178
+     "p": 46178,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 47768
+     "p": 47768,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 48459
+     "p": 48459,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 49323
+     "p": 49323,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 51570
+     "p": 51570,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w9a04f58f",
@@ -5526,46 +7277,112 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "44",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "48",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
-   "id": "w2846436b",
-   "nombre": "Pollera primaria",
+   "id": "wbcdc5451",
+   "nombre": "Pollera escocesa",
    "detalle": "escocesa, doble escocés, antipilling, (no forma pelotita)",
    "linea": "",
    "categoria": "Polleras, shorts y bermudas",
@@ -5576,55 +7393,102 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 69960
+     "p": 69960,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 71138
+     "p": 71138,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 72315
+     "p": 72315,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 73888
+     "p": 73888,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 75457
+     "p": 75457,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 77026
+     "p": 77026,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 78599
+     "p": 78599,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 80169
+     "p": 80169,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 81738
+     "p": 81738,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
    "niveles": [
-    "Primaria"
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
@@ -5640,58 +7504,111 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 58380
+     "p": 58380,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 58380
+     "p": 58380,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61071
+     "p": 61071,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 63755
+     "p": 63755,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 66439
+     "p": 66439,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 68307
+     "p": 68307,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 72628
+     "p": 72628,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 70060
+     "p": 70060,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 72628
+     "p": 72628,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 75197
+     "p": 75197,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 77881
+     "p": 77881,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "28",
-     "p": 79399
+     "p": 79399,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "30",
-     "p": 80801
+     "p": 80801,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wf262dd27",
@@ -5706,54 +7623,106 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42951
+     "p": 42951,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43402
+     "p": 43402,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43871
+     "p": 43871,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44340
+     "p": 44340,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 44809
+     "p": 44809,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 45279
+     "p": 45279,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 45748
+     "p": 45748,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 46405,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 46405
-    },
-    {
-     "t": "50",
-     "p": 47062
+     "p": 47062,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w23f01229",
@@ -5768,50 +7737,97 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 52416
+     "p": 52416,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 52989
+     "p": 52989,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 53676
+     "p": 53676,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 54393
+     "p": 54393,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 55109
+     "p": 55109,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 56398
+     "p": 56398,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 58261
+     "p": 58261,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 60123
+     "p": 60123,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 61985
+     "p": 61985,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 63275
+     "p": 63275,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 64564
+     "p": 64564,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w73a01241",
@@ -5826,42 +7842,116 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42269
+     "p": 42269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42987
+     "p": 42987,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43777
+     "p": 43777,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 44855
+     "p": 44855,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 45573
+     "p": 45573,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 46579
+     "p": 46579,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 47728
+     "p": 47728,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "20",
+     "p": 48670,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "22",
+     "p": 49708,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "24",
+     "p": 50745,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "26",
+     "p": 51783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w13a48124",
@@ -5922,46 +8012,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 66309
+     "p": 66309,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 66309
+     "p": 66309,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 66309
+     "p": 66309,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 70541
+     "p": 70541,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 73081
+     "p": 73081,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 77736
+     "p": 77736,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 82138
+     "p": 82138,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 86625
+     "p": 86625,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 91704
+     "p": 91704,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 96782
+     "p": 96782,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w7511e02e",
@@ -6010,46 +8145,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 45437
+     "p": 45437,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 45437
+     "p": 45437,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 46297
+     "p": 46297,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 48016
+     "p": 48016,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 49592
+     "p": 49592,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 51368
+     "p": 51368,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 52601
+     "p": 52601,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 53460
+     "p": 53460,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 55179
+     "p": 55179,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 56898
+     "p": 56898,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wa9fd22ba",
@@ -6064,46 +8244,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 73960
+     "p": 73960,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 73960
+     "p": 73960,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 76524
+     "p": 76524,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 81653
+     "p": 81653,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 86354
+     "p": 86354,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 91654
+     "p": 91654,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 95330
+     "p": 95330,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 97894
+     "p": 97894,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 103023
+     "p": 103023,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 108152
+     "p": 108152,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w0ceb0edd",
@@ -6118,46 +8343,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 70354
+     "p": 70354,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 71672
+     "p": 71672,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 74310
+     "p": 74310,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 76618
+     "p": 76618,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 79387
+     "p": 79387,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 81564
+     "p": 81564,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 85520
+     "p": 85520,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 89476
+     "p": 89476,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 93433
+     "p": 93433,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 97060
+     "p": 97060,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w1956c4ab",
@@ -6172,42 +8442,83 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 56725
+     "p": 56725,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 57366
+     "p": 57366,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 59286
+     "p": 59286,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 60887
+     "p": 60887,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 62935
+     "p": 62935,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 65048
+     "p": 65048,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 68249
+     "p": 68249,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 71450
+     "p": 71450,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 74651
+     "p": 74651,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w2f7db8d0",
@@ -6222,58 +8533,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 54589
+     "p": 54589,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54589
+     "p": 54589,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54589
+     "p": 54589,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 55162
+     "p": 55162,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 55850
+     "p": 55850,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56566
+     "p": 56566,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57283
+     "p": 57283,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 58572
+     "p": 58572,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 60434
+     "p": 60434,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 62297
+     "p": 62297,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 64159
+     "p": 64159,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 65448
+     "p": 65448,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 66737
+     "p": 66737,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w1d7b87b7",
@@ -6288,58 +8654,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 36022
+     "p": 36022,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 36022
+     "p": 36022,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 36022
+     "p": 36022,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 36341
+     "p": 36341,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 36724
+     "p": 36724,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 37124
+     "p": 37124,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 37523
+     "p": 37523,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 38242
+     "p": 38242,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 39281
+     "p": 39281,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 40319
+     "p": 40319,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 41358
+     "p": 41358,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 42077
+     "p": 42077,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 42796
+     "p": 42796,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w03064160",
@@ -6353,7 +8774,7 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "3",
+     "t": "2",
      "p": 47321
     },
     {
@@ -6361,15 +8782,17 @@ window.LISTA = {
      "p": 48011
     },
     {
-     "t": "5",
+     "t": "6",
      "p": 49395
     },
     {
-     "t": "6",
+     "t": "8",
      "p": 50084
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín"
+   ]
   },
   {
    "id": "w5958dba3",
@@ -6590,54 +9013,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 63297
+     "p": 63297,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 63297
+     "p": 63297,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 63297
+     "p": 63297,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 65003
+     "p": 65003,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 67647
+     "p": 67647,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 70632
+     "p": 70632,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 74044
+     "p": 74044,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 77797
+     "p": 77797,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 81721
+     "p": 81721,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 85132
+     "p": 85132,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 87265
+     "p": 87265,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 89397
+     "p": 89397,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wcea06dc8",
@@ -6776,54 +9250,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 65003
+     "p": 65003,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 65003
+     "p": 65003,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 65003
+     "p": 65003,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 67562
+     "p": 67562,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 70206
+     "p": 70206,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 74044
+     "p": 74044,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 77456
+     "p": 77456,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 81209
+     "p": 81209,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 85132
+     "p": 85132,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 86838
+     "p": 86838,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 88971
+     "p": 88971,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 94515
+     "p": 94515,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w62295f15",
@@ -6838,54 +9363,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 36383
+     "p": 36383,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 36383
+     "p": 36383,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 36383
+     "p": 36383,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 37290
+     "p": 37290,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 38228
+     "p": 38228,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 39589
+     "p": 39589,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 40798
+     "p": 40798,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 42129
+     "p": 42129,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 43520
+     "p": 43520,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 44125
+     "p": 44125,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 44881
+     "p": 44881,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 46847
+     "p": 46847,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w3baa9eb4",
@@ -6900,42 +9476,97 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 39690
+     "p": 39690,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "14",
-     "p": 42186
+     "p": 42186,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "36",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "38",
-     "p": 50749
+     "p": 50749,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "40",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "42",
-     "p": 53170
+     "p": 53170,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "44",
+     "p": 53170,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 53170,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "48",
+     "p": 53170,
+     "n": [
+      "Primaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria"
+   ]
   },
   {
    "id": "w62066d5d",
@@ -6950,58 +9581,111 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 61106
+     "p": 61106,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 64080
+     "p": 64080,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 67056
+     "p": 67056,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 70031
+     "p": 70031,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 73005
+     "p": 73005,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 75074
+     "p": 75074,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 77015
+     "p": 77015,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 79863
+     "p": 79863,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 79863
+     "p": 79863,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 82704
+     "p": 82704,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 85678
+     "p": 85678,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "28",
-     "p": 87362
+     "p": 87362,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "30",
-     "p": 88916
+     "p": 88916,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w8875d7e9",
@@ -7015,55 +9699,106 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 42576
-    },
-    {
      "t": "4",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42951
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43402
+     "p": 42951,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43871
+     "p": 43402,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44340
+     "p": 43871,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 44809
+     "p": 44340,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 45279
+     "p": 44809,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 45748
+     "p": 45279,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 45748,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 46405
+     "p": 46405,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 47062
+     "p": 47062,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "we0f09a31",
@@ -7078,54 +9813,108 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 46128
+     "p": 46128,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 47007
+     "p": 47007,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 47974
+     "p": 47974,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 49292
+     "p": 49292,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 50170
+     "p": 50170,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 51401
+     "p": 51401,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 52806
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w783ad13a",
@@ -7140,50 +9929,93 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 73660
+     "p": 73660,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 73660
+     "p": 73660,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 73660
+     "p": 73660,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 76214
+     "p": 76214,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 81322
+     "p": 81322,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 86005
+     "p": 86005,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 91283
+     "p": 91283,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 94944
+     "p": 94944,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 97498
+     "p": 97498,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 102606
+     "p": 102606,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 107714
+     "p": 107714,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w9b2cf5e2",
@@ -7198,58 +10030,107 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 29967
+     "p": 29967,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 29967
+     "p": 29967,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 29967
+     "p": 29967,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 30257
+     "p": 30257,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 30606
+     "p": 30606,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 30970
+     "p": 30970,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 31333
+     "p": 31333,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 31697
+     "p": 31697,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 32351
+     "p": 32351,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 33296
+     "p": 33296,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 34241
+     "p": 34241,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 35186
+     "p": 35186,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 35841
+     "p": 35841,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w75f7dbc8",
@@ -7264,58 +10145,107 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 54127
+     "p": 54127,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54127
+     "p": 54127,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54127
+     "p": 54127,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 54719
+     "p": 54719,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 55429
+     "p": 55429,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56169
+     "p": 56169,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 56909
+     "p": 56909,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 58240
+     "p": 58240,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 60163
+     "p": 60163,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 62086
+     "p": 62086,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 64009
+     "p": 64009,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 65341
+     "p": 65341,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 66672
+     "p": 66672,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w6430ee82",
@@ -7402,54 +10332,99 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 61616
+     "p": 61616,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 61616
+     "p": 61616,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 61616
+     "p": 61616,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 63332
+     "p": 63332,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 65991
+     "p": 65991,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 68993
+     "p": 68993,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 72425
+     "p": 72425,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 76199
+     "p": 76199,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 80145
+     "p": 80145,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 83576
+     "p": 83576,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 85721
+     "p": 85721,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 87866
+     "p": 87866,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w3f70d5ca",
@@ -7464,50 +10439,92 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 63692
+     "p": 63692,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 63692
+     "p": 63692,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 63692
+     "p": 63692,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 66204
+     "p": 66204,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 68799
+     "p": 68799,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 72569
+     "p": 72569,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 75918
+     "p": 75918,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 79602
+     "p": 79602,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 83453
+     "p": 83453,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 85130
+     "p": 85130,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 87223
+     "p": 87223,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wf8796d49",
@@ -7522,54 +10539,99 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 39612
+     "p": 39612,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 40649
+     "p": 40649,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 41720
+     "p": 41720,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43275
+     "p": 43275,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44658
+     "p": 44658,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 46178
+     "p": 46178,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 47768
+     "p": 47768,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 48459
+     "p": 48459,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 49323
+     "p": 49323,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 51570
+     "p": 51570,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w8ecee0ff",
@@ -7582,6 +10644,10 @@ window.LISTA = {
     "rd"
    ],
    "talles": [
+    {
+     "t": "4",
+     "p": 39690
+    },
     {
      "t": "6",
      "p": 39690
@@ -7617,9 +10683,23 @@ window.LISTA = {
     {
      "t": "42",
      "p": 53170
+    },
+    {
+     "t": "44",
+     "p": 53170
+    },
+    {
+     "t": "46",
+     "p": 53170
+    },
+    {
+     "t": "48",
+     "p": 53170
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria"
+   ]
   },
   {
    "id": "w3a48cc13",
@@ -7633,55 +10713,101 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 42819
-    },
-    {
      "t": "4",
-     "p": 42819
+     "p": 42819,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42819
+     "p": 42819,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 43197
+     "p": 42819,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43650
+     "p": 43197,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 44122
+     "p": 43650,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44594
+     "p": 44122,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 45066
+     "p": 44594,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 45537
+     "p": 45066,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 46009
+     "p": 45537,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 46009,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 46670
+     "p": 46670,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 47331
+     "p": 47331,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wc7938b7c",
@@ -7696,42 +10822,109 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 42098
+     "p": 42269,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 42098
+     "p": 42269,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42098
+     "p": 42269,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42813
+     "p": 42987,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43599
+     "p": 43777,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 44672
+     "p": 44855,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 45389
+     "p": 45573,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 46390
+     "p": 46579,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 47535
+     "p": 47728,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "20",
+     "p": 48670,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "22",
+     "p": 49708,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "24",
+     "p": 50745,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "26",
+     "p": 51783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w3cd27550",
@@ -7763,166 +10956,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 81322
-    },
-    {
-     "t": "12",
-     "p": 86005
-    },
-    {
-     "t": "14",
-     "p": 91283
-    },
-    {
-     "t": "XL",
-     "p": 94944
-    },
-    {
-     "t": "XXL",
-     "p": 97498
-    },
-    {
-     "t": "XXXL",
-     "p": 102606
-    },
-    {
-     "t": "XXXXL",
-     "p": 107714
-    }
-   ],
-   "niveles": [
-    "Jardín"
-   ]
-  },
-  {
-   "id": "w16842483",
-   "nombre": "Chomba",
-   "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
-   "linea": "Clásica",
-   "categoria": "Remeras y chombas",
-   "promo": "C",
-   "colegios": [
-    "jn"
-   ],
-   "talles": [
-    {
-     "t": "2",
-     "p": 29967
-    },
-    {
-     "t": "4",
-     "p": 29967
-    },
-    {
-     "t": "6",
-     "p": 29967
-    },
-    {
-     "t": "8",
-     "p": 30257
-    },
-    {
-     "t": "10",
-     "p": 30606
-    },
-    {
-     "t": "12",
-     "p": 30970
-    },
-    {
-     "t": "14",
-     "p": 31333
-    },
-    {
-     "t": "40",
-     "p": 31697
-    },
-    {
-     "t": "42",
-     "p": 32351
-    },
-    {
-     "t": "44",
-     "p": 33296
-    },
-    {
-     "t": "46",
-     "p": 34241
-    },
-    {
-     "t": "48",
-     "p": 35186
-    },
-    {
-     "t": "50",
-     "p": 35841
-    }
-   ],
-   "niveles": [
-    "Jardín"
-   ]
-  },
-  {
-   "id": "wb3ed558b",
-   "nombre": "Chomba algodón poliéster",
-   "detalle": "calidad superior, piqué doble, compacto, piqué mercerizado, no achica blanco óptico, no forma olor",
-   "linea": "Premium",
-   "categoria": "Remeras y chombas",
-   "promo": "B",
-   "colegios": [
-    "jn"
-   ],
-   "talles": [
-    {
-     "t": "2",
-     "p": 54127
-    },
-    {
-     "t": "4",
-     "p": 54127
-    },
-    {
-     "t": "6",
-     "p": 54127
-    },
-    {
-     "t": "8",
-     "p": 54719
-    },
-    {
-     "t": "10",
-     "p": 55429
-    },
-    {
-     "t": "12",
-     "p": 56169
-    },
-    {
-     "t": "14",
-     "p": 56909
-    },
-    {
-     "t": "40",
-     "p": 58240
-    },
-    {
-     "t": "42",
-     "p": 60163
-    },
-    {
-     "t": "44",
-     "p": 62086
-    },
-    {
-     "t": "46",
-     "p": 64009
-    },
-    {
-     "t": "48",
-     "p": 65341
-    },
-    {
-     "t": "50",
-     "p": 66672
     }
    ],
    "niveles": [
@@ -8039,34 +11072,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 65991
-    },
-    {
-     "t": "12",
-     "p": 68993
-    },
-    {
-     "t": "14",
-     "p": 72425
-    },
-    {
-     "t": "44",
-     "p": 76199
-    },
-    {
-     "t": "XL",
-     "p": 80145
-    },
-    {
-     "t": "XXL",
-     "p": 83576
-    },
-    {
-     "t": "XXXL",
-     "p": 85721
-    },
-    {
-     "t": "XXXXL",
-     "p": 87866
     }
    ],
    "niveles": [
@@ -8103,30 +11108,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 68799
-    },
-    {
-     "t": "12",
-     "p": 72569
-    },
-    {
-     "t": "14",
-     "p": 75918
-    },
-    {
-     "t": "44",
-     "p": 79602
-    },
-    {
-     "t": "XL",
-     "p": 83453
-    },
-    {
-     "t": "XXL",
-     "p": 85130
-    },
-    {
-     "t": "XXXL",
-     "p": 87223
     }
    ],
    "niveles": [
@@ -8163,34 +11144,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 41720
-    },
-    {
-     "t": "12",
-     "p": 43275
-    },
-    {
-     "t": "14",
-     "p": 44658
-    },
-    {
-     "t": "44",
-     "p": 46178
-    },
-    {
-     "t": "XL",
-     "p": 47768
-    },
-    {
-     "t": "XXL",
-     "p": 48459
-    },
-    {
-     "t": "XXXL",
-     "p": 49323
-    },
-    {
-     "t": "XXXXL",
-     "p": 51570
     }
    ],
    "niveles": [
@@ -8209,6 +11162,10 @@ window.LISTA = {
    ],
    "talles": [
     {
+     "t": "4",
+     "p": 39690
+    },
+    {
      "t": "6",
      "p": 39690
     },
@@ -8227,22 +11184,6 @@ window.LISTA = {
     {
      "t": "14",
      "p": 42186
-    },
-    {
-     "t": "36",
-     "p": 50749
-    },
-    {
-     "t": "38",
-     "p": 50749
-    },
-    {
-     "t": "40",
-     "p": 53170
-    },
-    {
-     "t": "42",
-     "p": 53170
     }
    ],
    "niveles": [
@@ -8261,10 +11202,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 42819
-    },
-    {
      "t": "4",
      "p": 42819
     },
@@ -8274,39 +11211,15 @@ window.LISTA = {
     },
     {
      "t": "8",
-     "p": 43197
+     "p": 42819
     },
     {
      "t": "10",
-     "p": 43650
+     "p": 43197
     },
     {
      "t": "12",
-     "p": 44122
-    },
-    {
-     "t": "14",
-     "p": 44594
-    },
-    {
-     "t": "40",
-     "p": 45066
-    },
-    {
-     "t": "42",
-     "p": 45537
-    },
-    {
-     "t": "44",
-     "p": 46009
-    },
-    {
-     "t": "48",
-     "p": 46670
-    },
-    {
-     "t": "50",
-     "p": 47331
+     "p": 43650
     }
    ],
    "niveles": [
@@ -8326,39 +11239,23 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 42098
+     "p": 42269
     },
     {
      "t": "4",
-     "p": 42098
+     "p": 42269
     },
     {
      "t": "6",
-     "p": 42098
+     "p": 42269
     },
     {
      "t": "8",
-     "p": 42813
+     "p": 42987
     },
     {
      "t": "10",
-     "p": 43599
-    },
-    {
-     "t": "12",
-     "p": 44672
-    },
-    {
-     "t": "14",
-     "p": 45389
-    },
-    {
-     "t": "16",
-     "p": 46390
-    },
-    {
-     "t": "18",
-     "p": 47535
+     "p": 43777
     }
    ],
    "niveles": [
@@ -8377,69 +11274,34 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 70936
-    },
-    {
-     "t": "8",
-     "p": 75086
-    },
-    {
      "t": "10",
-     "p": 77576,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 77576
     },
     {
      "t": "12",
-     "p": 82140,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 82140
     },
     {
      "t": "14",
-     "p": 86455,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 86455
     },
     {
      "t": "XL",
-     "p": 90854,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 90854
     },
     {
      "t": "XXL",
-     "p": 95833,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 95833
     },
     {
      "t": "XXXL",
-     "p": 100813,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 100813
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w78ba2e01",
@@ -8487,14 +11349,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 123799
-    },
-    {
-     "t": "8",
-     "p": 125779
-    },
-    {
      "t": "10",
      "p": 127979
     },
@@ -8519,7 +11373,10 @@ window.LISTA = {
      "p": 142126
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w28f32ec9",
@@ -8533,86 +11390,38 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 41592
-    },
-    {
-     "t": "4",
-     "p": 41592
-    },
-    {
-     "t": "6",
-     "p": 41592
-    },
-    {
-     "t": "8",
-     "p": 42447
-    },
-    {
      "t": "10",
-     "p": 44157,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 44157
     },
     {
      "t": "12",
-     "p": 45724,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 45724
     },
     {
      "t": "14",
-     "p": 47491,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 47491
     },
     {
      "t": "XL",
-     "p": 48716,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 48716
     },
     {
      "t": "XXL",
-     "p": 49571,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 49571
     },
     {
      "t": "XXXL",
-     "p": 51281,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 51281
     },
     {
      "t": "XXXXL",
-     "p": 52991,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 52991
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w96c5a01b",
@@ -8626,76 +11435,38 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 80498
-    },
-    {
-     "t": "6",
-     "p": 83037
-    },
-    {
-     "t": "8",
-     "p": 88116
-    },
-    {
      "t": "10",
-     "p": 92772,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 92772
     },
     {
      "t": "12",
-     "p": 98020,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
+     "p": 98020
     },
     {
      "t": "14",
-     "p": 101660,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
+     "p": 101660
     },
     {
      "t": "XL",
-     "p": 104199,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
+     "p": 104199
     },
     {
      "t": "XXL",
-     "p": 109278,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
+     "p": 109278
     },
     {
      "t": "XXXL",
-     "p": 114357,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
+     "p": 114357
     },
     {
      "t": "XXXXL",
-     "p": 116474,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
+     "p": 116474
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wf83c5eca",
@@ -8709,20 +11480,11 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 62296
-    },
-    {
-     "t": "8",
-     "p": 62869
-    },
-    {
      "t": "10",
      "p": 63556,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8730,8 +11492,7 @@ window.LISTA = {
      "p": 64272,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8739,8 +11500,7 @@ window.LISTA = {
      "p": 64989,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8748,8 +11508,7 @@ window.LISTA = {
      "p": 66278,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8757,8 +11516,7 @@ window.LISTA = {
      "p": 68140,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8766,8 +11524,7 @@ window.LISTA = {
      "p": 70003,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8775,8 +11532,7 @@ window.LISTA = {
      "p": 71865,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -8784,20 +11540,21 @@ window.LISTA = {
      "p": 73154,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
      "t": "50",
      "p": 74444,
      "n": [
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w27c52934",
@@ -8811,95 +11568,46 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 32990
-    },
-    {
-     "t": "8",
-     "p": 33284
-    },
-    {
      "t": "10",
-     "p": 33637,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 33637
     },
     {
      "t": "12",
-     "p": 34004,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 34004
     },
     {
      "t": "14",
-     "p": 34371,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 34371
     },
     {
      "t": "40",
-     "p": 35033,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 35033
     },
     {
      "t": "42",
-     "p": 35988,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 35988
     },
     {
      "t": "44",
-     "p": 36944,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 36944
     },
     {
      "t": "46",
-     "p": 37899,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 37899
     },
     {
      "t": "48",
-     "p": 38561,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 38561
     },
     {
      "t": "50",
-     "p": 39222,
-     "n": [
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 39222
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wc2be1d18",
@@ -9039,24 +11747,11 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 62491
-    },
-    {
-     "t": "6",
-     "p": 62491
-    },
-    {
-     "t": "8",
-     "p": 64231
-    },
-    {
      "t": "10",
      "p": 66928,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9064,8 +11759,7 @@ window.LISTA = {
      "p": 69973,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9073,8 +11767,7 @@ window.LISTA = {
      "p": 73454,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9082,8 +11775,7 @@ window.LISTA = {
      "p": 77282,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9091,8 +11783,7 @@ window.LISTA = {
      "p": 81284,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9100,28 +11791,29 @@ window.LISTA = {
      "p": 84764,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
      "t": "XXXL",
      "p": 86939,
      "n": [
-      "Secundaria",
-      "Profesorado"
+      "Primaria",
+      "Secundaria"
      ]
     },
     {
      "t": "XXXXL",
      "p": 89114,
      "n": [
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w3c2488cc",
@@ -9135,51 +11827,73 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 64231
-    },
-    {
-     "t": "6",
-     "p": 64231
-    },
-    {
-     "t": "8",
-     "p": 66841
-    },
-    {
      "t": "10",
-     "p": 69538
+     "p": 69538,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 73454
+     "p": 73454,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 76934
+     "p": 76934,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 80762
+     "p": 80762,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 84764
+     "p": 84764,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 86504
+     "p": 86504,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 88679
+     "p": 88679,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 94334
+     "p": 94334,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wacce52c8",
@@ -9193,24 +11907,11 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 32425
-    },
-    {
-     "t": "6",
-     "p": 32425
-    },
-    {
-     "t": "8",
-     "p": 33271
-    },
-    {
      "t": "10",
      "p": 34145,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9218,8 +11919,7 @@ window.LISTA = {
      "p": 35413,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9227,8 +11927,7 @@ window.LISTA = {
      "p": 36541,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9236,8 +11935,7 @@ window.LISTA = {
      "p": 37781,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9245,8 +11943,7 @@ window.LISTA = {
      "p": 39078,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9254,28 +11951,29 @@ window.LISTA = {
      "p": 39641,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
      "t": "XXXL",
      "p": 40346,
      "n": [
-      "Secundaria",
-      "Profesorado"
+      "Primaria",
+      "Secundaria"
      ]
     },
     {
      "t": "XXXXL",
      "p": 42178,
      "n": [
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w8370a5fc",
@@ -9289,14 +11987,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 68783
-    },
-    {
-     "t": "8",
-     "p": 68783
-    },
-    {
      "t": "10",
      "p": 69960,
      "n": [
@@ -9308,8 +11998,7 @@ window.LISTA = {
      "p": 71138,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9317,8 +12006,7 @@ window.LISTA = {
      "p": 72315,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9326,8 +12014,7 @@ window.LISTA = {
      "p": 73888,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9335,8 +12022,7 @@ window.LISTA = {
      "p": 75457,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9344,8 +12030,7 @@ window.LISTA = {
      "p": 77026,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9353,8 +12038,7 @@ window.LISTA = {
      "p": 78599,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9362,8 +12046,7 @@ window.LISTA = {
      "p": 80169,
      "n": [
       "Primaria",
-      "Secundaria",
-      "Profesorado"
+      "Secundaria"
      ]
     },
     {
@@ -9375,7 +12058,10 @@ window.LISTA = {
      ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w1f1e93fa",
@@ -9388,14 +12074,6 @@ window.LISTA = {
     "ijh"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 59087
-    },
-    {
-     "t": "8",
-     "p": 61931
-    },
     {
      "t": "10",
      "p": 64789
@@ -9441,7 +12119,10 @@ window.LISTA = {
      "p": 85722
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w0d608c3d",
@@ -9455,95 +12136,46 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 33290
-    },
-    {
-     "t": "8",
-     "p": 33584
-    },
-    {
      "t": "10",
-     "p": 33937,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 33937
     },
     {
      "t": "12",
-     "p": 34304,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 34304
     },
     {
      "t": "14",
-     "p": 34671,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 34671
     },
     {
      "t": "40",
-     "p": 35333,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 35333
     },
     {
      "t": "42",
-     "p": 36288,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 36288
     },
     {
      "t": "44",
-     "p": 37244,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 37244
     },
     {
      "t": "46",
-     "p": 38199,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 38199
     },
     {
      "t": "48",
-     "p": 38861,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 38861
     },
     {
      "t": "50",
-     "p": 39522,
-     "n": [
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 39522
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w4058aead",
@@ -9557,90 +12189,42 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 59705
-    },
-    {
-     "t": "8",
-     "p": 60337
-    },
-    {
-     "t": "10",
-     "p": 61096
-    },
-    {
      "t": "12",
-     "p": 61887,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 61887
     },
     {
      "t": "14",
-     "p": 62677,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 62677
     },
     {
      "t": "40",
-     "p": 64100,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 64100
     },
     {
      "t": "42",
-     "p": 66155,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 66155
     },
     {
      "t": "44",
-     "p": 68210,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 68210
     },
     {
      "t": "46",
-     "p": 70265,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 70265
     },
     {
      "t": "48",
-     "p": 71687,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 71687
     },
     {
      "t": "50",
-     "p": 73110,
-     "n": [
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 73110
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wc92a0dc3",
@@ -9654,95 +12238,46 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 43761
-    },
-    {
-     "t": "8",
-     "p": 44137
-    },
-    {
      "t": "10",
-     "p": 44587,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 44587
     },
     {
      "t": "12",
-     "p": 45056,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 45056
     },
     {
      "t": "14",
-     "p": 45526,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 45526
     },
     {
      "t": "40",
-     "p": 45995,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 45995
     },
     {
      "t": "42",
-     "p": 46464,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 46464
     },
     {
      "t": "44",
-     "p": 46934,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 46934
     },
     {
      "t": "46",
-     "p": 47591,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 47591
     },
     {
      "t": "48",
-     "p": 48248,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 48248
     },
     {
      "t": "50",
-     "p": 49092,
-     "n": [
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 49092
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w0b8fa61d",
@@ -9756,95 +12291,46 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 59705
-    },
-    {
-     "t": "8",
-     "p": 60337
-    },
-    {
      "t": "10",
-     "p": 61096,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 61096
     },
     {
      "t": "12",
-     "p": 61887,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 61887
     },
     {
      "t": "14",
-     "p": 62677,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 62677
     },
     {
      "t": "40",
-     "p": 64100,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 64100
     },
     {
      "t": "42",
-     "p": 66155,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 66155
     },
     {
      "t": "44",
-     "p": 68210,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 68210
     },
     {
      "t": "46",
-     "p": 70265,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 70265
     },
     {
      "t": "48",
-     "p": 71687,
-     "n": [
-      "Primaria",
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 71687
     },
     {
      "t": "50",
-     "p": 73110,
-     "n": [
-      "Secundaria",
-      "Profesorado"
-     ]
+     "p": 73110
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "we578e784",
@@ -9862,22 +12348,185 @@ window.LISTA = {
      "p": 41797
     },
     {
-     "t": "XL",
+     "t": "16",
      "p": 42520
     },
     {
-     "t": "XXL",
+     "t": "18",
      "p": 43974
     },
     {
-     "t": "XXXL",
+     "t": "20",
      "p": 45065
     }
    ],
    "niveles": [
     "Primaria",
-    "Secundaria",
-    "Profesorado"
+    "Secundaria"
+   ]
+  },
+  {
+   "id": "w48d0d9dc",
+   "nombre": "Pollera pantalón",
+   "detalle": "",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "ijh"
+   ],
+   "talles": [
+    {
+     "t": "10",
+     "p": 41835
+    },
+    {
+     "t": "12",
+     "p": 42142
+    },
+    {
+     "t": "14",
+     "p": 42449
+    },
+    {
+     "t": "16",
+     "p": 42759
+    }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
+  },
+  {
+   "id": "we2bbfae4",
+   "nombre": "Short microfibra",
+   "detalle": "",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "ijh"
+   ],
+   "talles": [
+    {
+     "t": "10",
+     "p": 38689
+    },
+    {
+     "t": "12",
+     "p": 38975
+    },
+    {
+     "t": "14",
+     "p": 39258
+    },
+    {
+     "t": "16",
+     "p": 39678
+    },
+    {
+     "t": "18",
+     "p": 40247
+    }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
+  },
+  {
+   "id": "w825efb76",
+   "nombre": "Short",
+   "detalle": "wewenil con microfibra y lycra",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "ijh"
+   ],
+   "talles": [
+    {
+     "t": "12",
+     "p": 50170
+    },
+    {
+     "t": "14",
+     "p": 51401
+    },
+    {
+     "t": "16",
+     "p": 52806
+    },
+    {
+     "t": "18",
+     "p": 52806
+    },
+    {
+     "t": "20",
+     "p": 52806
+    },
+    {
+     "t": "22",
+     "p": 52806
+    },
+    {
+     "t": "24",
+     "p": 52806
+    },
+    {
+     "t": "26",
+     "p": 52806
+    }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
+  },
+  {
+   "id": "wb1fd7a96",
+   "nombre": "Pollera pantalón algodón/lycra",
+   "detalle": "",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "ijh"
+   ],
+   "talles": [
+    {
+     "t": "10",
+     "p": 42186
+    },
+    {
+     "t": "12",
+     "p": 42186
+    },
+    {
+     "t": "14",
+     "p": 42186
+    },
+    {
+     "t": "36",
+     "p": 50749
+    },
+    {
+     "t": "38",
+     "p": 50749
+    },
+    {
+     "t": "40",
+     "p": 53170
+    },
+    {
+     "t": "42",
+     "p": 53170
+    }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
@@ -9924,7 +12573,10 @@ window.LISTA = {
      "p": 100813
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w65a4c2e7",
@@ -9973,38 +12625,71 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 123799
+     "p": 123799,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 125779
+     "p": 125779,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 127979
+     "p": 127979,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 130094
+     "p": 130094,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 132811
+     "p": 132811,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 135607
+     "p": 135607,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 138892
+     "p": 138892,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 142126
+     "p": 142126,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w70310a5b",
@@ -10018,51 +12703,80 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 41592
-    },
-    {
-     "t": "4",
-     "p": 41592
-    },
-    {
      "t": "6",
-     "p": 41592
+     "p": 41592,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42447
+     "p": 42447,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 44157
+     "p": 44157,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 45724
+     "p": 45724,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 47491
+     "p": 47491,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 48716
+     "p": 48716,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 49571
+     "p": 49571,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 51281
+     "p": 51281,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 52991
+     "p": 52991,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w7507e835",
@@ -10076,47 +12790,80 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 80498
-    },
-    {
      "t": "6",
-     "p": 83037
+     "p": 83037,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 88116
+     "p": 88116,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 92772
+     "p": 92772,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 98020
+     "p": 98020,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 101660
+     "p": 101660,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 104199
+     "p": 104199,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 109278
+     "p": 109278,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 114357
+     "p": 114357,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 116474
+     "p": 116474,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w09ba40f6",
@@ -10131,50 +12878,94 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 62296
+     "p": 62296,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 62869
+     "p": 62869,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 63556
+     "p": 63556,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 64272
+     "p": 64272,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 64989
+     "p": 64989,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 66278
+     "p": 66278,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 68140
+     "p": 68140,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 70003
+     "p": 70003,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 71865
+     "p": 71865,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 73154
+     "p": 73154,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 74444
+     "p": 74444,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wd5960008",
@@ -10189,50 +12980,95 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 32990
+     "p": 32990,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 33284
+     "p": 33284,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 33637
+     "p": 33637,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 34004
+     "p": 34004,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 34371
+     "p": 34371,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 35033
+     "p": 35033,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 35988
+     "p": 35988,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 36944
+     "p": 36944,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 37899
+     "p": 37899,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 38561
+     "p": 38561,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 39222
+     "p": 39222,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w78aad221",
@@ -10373,50 +13209,86 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 62491
+     "p": 62491,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 62491
+     "p": 62491,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 64231
+     "p": 64231,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 66928
+     "p": 66928,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 69973
+     "p": 69973,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 73454
+     "p": 73454,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 77282
+     "p": 77282,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 81284
+     "p": 81284,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 84764
+     "p": 84764,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 86939
-    },
-    {
-     "t": "XXXXL",
-     "p": 89114
+     "p": 86939,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w1c851d5b",
@@ -10431,50 +13303,86 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 64231
+     "p": 64231,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 64231
+     "p": 64231,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 66841
+     "p": 66841,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 69538
+     "p": 69538,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 73454
+     "p": 73454,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 76934
+     "p": 76934,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 80762
+     "p": 80762,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 84764
+     "p": 84764,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 86504
+     "p": 86504,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 88679
-    },
-    {
-     "t": "XXXXL",
-     "p": 94334
+     "p": 88679,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w6e5d272a",
@@ -10489,50 +13397,86 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 32425
+     "p": 32425,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 32425
+     "p": 32425,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 33271
+     "p": 33271,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 34145
+     "p": 34145,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 35413
+     "p": 35413,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 36541
+     "p": 36541,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 37781
+     "p": 37781,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 39078
+     "p": 39078,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 39641
+     "p": 39641,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 40346
-    },
-    {
-     "t": "XXXXL",
-     "p": 42178
+     "p": 40346,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w2f7c6639",
@@ -10547,50 +13491,86 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 68783
+     "p": 68783,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 69960
+     "p": 69960,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 71138
+     "p": 71138,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 72315
+     "p": 72315,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 73888
+     "p": 73888,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 75457
+     "p": 75457,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 77026
+     "p": 77026,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 78599
+     "p": 78599,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 80169
-    },
-    {
-     "t": "46",
-     "p": 81738
+     "p": 80169,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w9be9f3be",
@@ -10628,7 +13608,10 @@ window.LISTA = {
      "p": 42759
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wef1747e8",
@@ -10643,58 +13626,111 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 59087
+     "p": 59087,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 61931
+     "p": 61931,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 64789
+     "p": 64789,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 67638
+     "p": 67638,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 70487
+     "p": 70487,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 72465
+     "p": 72465,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 77051
+     "p": 77051,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "20",
-     "p": 74326
+     "p": 74326,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "22",
-     "p": 77051
+     "p": 77051,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "24",
-     "p": 79777
+     "p": 79777,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "26",
-     "p": 82626
+     "p": 82626,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "28",
-     "p": 84234
+     "p": 84234,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "30",
-     "p": 85722
+     "p": 85722,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w32dcad74",
@@ -10709,50 +13745,95 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 33290
+     "p": 33290,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 33584
+     "p": 33584,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 33937
+     "p": 33937,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 34304
+     "p": 34304,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 34671
+     "p": 34671,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 35333
+     "p": 35333,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 36288
+     "p": 36288,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 37244
+     "p": 37244,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 38199
+     "p": 38199,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 38861
+     "p": 38861,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 39522
+     "p": 39522,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wfc5008d0",
@@ -10767,50 +13848,95 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 59705
+     "p": 59705,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 60337
+     "p": 60337,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61096
+     "p": 61096,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 61887
+     "p": 61887,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 62677
+     "p": 62677,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 64100
+     "p": 64100,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 66155
+     "p": 66155,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 68210
+     "p": 68210,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 70265
+     "p": 70265,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 71687
+     "p": 71687,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 73110
+     "p": 73110,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w9a16b632",
@@ -10825,50 +13951,95 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 43761
+     "p": 43761,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 44137
+     "p": 44137,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 44587
+     "p": 44587,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 45056
+     "p": 45056,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 45526
+     "p": 45526,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 45995
+     "p": 45995,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 46464
+     "p": 46464,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 46934
+     "p": 46934,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 47591
+     "p": 47591,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 48248
+     "p": 48248,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 49092
+     "p": 49092,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "web7849d7",
@@ -10883,54 +14054,99 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 59705
+     "p": 59705,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 60337
+     "p": 60337,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61096
+     "p": 61096,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 61887
+     "p": 61887,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 62677
+     "p": 62677,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 64100
+     "p": 64100,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 66155
+     "p": 66155,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 68210
+     "p": 68210,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 70265
+     "p": 70265,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 71687
+     "p": 71687,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 73110
+     "p": 73110,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
-   "id": "w15886c6b",
-   "nombre": "Short primaria",
+   "id": "wc638dd81",
+   "nombre": "Short microfibra",
    "detalle": "microfibra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
@@ -10941,39 +14157,265 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 38406
+     "p": 38406,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 38406
+     "p": 38406,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 38406
+     "p": 38406,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 38689
+     "p": 38689,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 38975
+     "p": 38975,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 39258
+     "p": 39258,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 39678
+     "p": 39678,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 40247
+     "p": 40247,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
    "niveles": [
-    "Primaria"
+    "Primaria",
+    "Secundaria"
+   ]
+  },
+  {
+   "id": "w7c1b909d",
+   "nombre": "Short",
+   "detalle": "wewenil con microfibra y lycra",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "aguer"
+   ],
+   "talles": [
+    {
+     "t": "4",
+     "p": 46128,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "6",
+     "p": 47007,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "8",
+     "p": 47974,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "10",
+     "p": 49292,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "12",
+     "p": 50170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "14",
+     "p": 51401,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "16",
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "18",
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "20",
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "22",
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "24",
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "26",
+     "p": 52806,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
+  },
+  {
+   "id": "wc4a39d53",
+   "nombre": "Pollera pantalón algodón/lycra",
+   "detalle": "",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "aguer"
+   ],
+   "talles": [
+    {
+     "t": "6",
+     "p": 39690,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "8",
+     "p": 39690,
+     "n": [
+      "Primaria"
+     ]
+    },
+    {
+     "t": "10",
+     "p": 42186,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "12",
+     "p": 42186,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "14",
+     "p": 42186,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "36",
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "38",
+     "p": 50749,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "40",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "42",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    }
+   ],
+   "niveles": [
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
@@ -10987,14 +14429,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 123799
-    },
-    {
-     "t": "8",
-     "p": 125779
-    },
     {
      "t": "10",
      "p": 127979
@@ -11035,22 +14469,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "2",
-     "p": 41592
-    },
-    {
-     "t": "4",
-     "p": 41592
-    },
-    {
-     "t": "6",
-     "p": 41592
-    },
-    {
-     "t": "8",
-     "p": 42447
-    },
     {
      "t": "10",
      "p": 44157
@@ -11096,18 +14514,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 80498
-    },
-    {
-     "t": "6",
-     "p": 83037
-    },
-    {
-     "t": "8",
-     "p": 88116
-    },
-    {
      "t": "10",
      "p": 92772
     },
@@ -11151,14 +14557,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 62296
-    },
-    {
-     "t": "8",
-     "p": 62869
-    },
     {
      "t": "10",
      "p": 63556
@@ -11211,14 +14609,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 32990
-    },
-    {
-     "t": "8",
-     "p": 33284
-    },
     {
      "t": "10",
      "p": 33637
@@ -11408,18 +14798,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 62491
-    },
-    {
-     "t": "6",
-     "p": 62491
-    },
-    {
-     "t": "8",
-     "p": 64231
-    },
-    {
      "t": "10",
      "p": 66928
     },
@@ -11467,18 +14845,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "4",
-     "p": 64231
-    },
-    {
-     "t": "6",
-     "p": 64231
-    },
-    {
-     "t": "8",
-     "p": 66841
-    },
     {
      "t": "10",
      "p": 69538
@@ -11528,18 +14894,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "4",
-     "p": 32425
-    },
-    {
-     "t": "6",
-     "p": 32425
-    },
-    {
-     "t": "8",
-     "p": 33271
-    },
-    {
      "t": "10",
      "p": 34145
     },
@@ -11577,66 +14931,6 @@ window.LISTA = {
    ]
   },
   {
-   "id": "w4a510c07",
-   "nombre": "Pollera escocesa",
-   "detalle": "doble escocés, antipilling, (no forma pelotita)",
-   "linea": "",
-   "categoria": "Polleras, shorts y bermudas",
-   "promo": "C",
-   "colegios": [
-    "prof"
-   ],
-   "talles": [
-    {
-     "t": "6",
-     "p": 68783
-    },
-    {
-     "t": "8",
-     "p": 68783
-    },
-    {
-     "t": "10",
-     "p": 69960
-    },
-    {
-     "t": "12",
-     "p": 71138
-    },
-    {
-     "t": "14",
-     "p": 72315
-    },
-    {
-     "t": "36",
-     "p": 73888
-    },
-    {
-     "t": "38",
-     "p": 75457
-    },
-    {
-     "t": "40",
-     "p": 77026
-    },
-    {
-     "t": "42",
-     "p": 78599
-    },
-    {
-     "t": "44",
-     "p": 80169
-    },
-    {
-     "t": "46",
-     "p": 81738
-    }
-   ],
-   "niveles": [
-    "Profesorado"
-   ]
-  },
-  {
    "id": "w347978d9",
    "nombre": "Remera",
    "detalle": "piqué clásico colegial, blanco óptico, piqué algodón, excelente calidad 100%algodón",
@@ -11647,14 +14941,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 33290
-    },
-    {
-     "t": "8",
-     "p": 33584
-    },
     {
      "t": "10",
      "p": 33937
@@ -11708,18 +14994,6 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "6",
-     "p": 59705
-    },
-    {
-     "t": "8",
-     "p": 60337
-    },
-    {
-     "t": "10",
-     "p": 61096
-    },
-    {
      "t": "12",
      "p": 61887
     },
@@ -11767,14 +15041,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 43761
-    },
-    {
-     "t": "8",
-     "p": 44137
-    },
     {
      "t": "10",
      "p": 44587
@@ -11827,14 +15093,6 @@ window.LISTA = {
     "prof"
    ],
    "talles": [
-    {
-     "t": "6",
-     "p": 59705
-    },
-    {
-     "t": "8",
-     "p": 60337
-    },
     {
      "t": "10",
      "p": 61096
@@ -11892,16 +15150,64 @@ window.LISTA = {
      "p": 41797
     },
     {
-     "t": "XL",
+     "t": "16",
      "p": 42520
     },
     {
-     "t": "XXL",
+     "t": "18",
      "p": 43974
     },
     {
-     "t": "XXXL",
+     "t": "20",
      "p": 45065
+    }
+   ],
+   "niveles": [
+    "Profesorado"
+   ]
+  },
+  {
+   "id": "w6d70d654",
+   "nombre": "Short",
+   "detalle": "wewenil con microfibra y lycra",
+   "linea": "Premium",
+   "categoria": "Polleras, shorts y bermudas",
+   "promo": "B",
+   "colegios": [
+    "prof"
+   ],
+   "talles": [
+    {
+     "t": "12",
+     "p": 50170
+    },
+    {
+     "t": "14",
+     "p": 51401
+    },
+    {
+     "t": "16",
+     "p": 52806
+    },
+    {
+     "t": "18",
+     "p": 52806
+    },
+    {
+     "t": "20",
+     "p": 52806
+    },
+    {
+     "t": "22",
+     "p": 52806
+    },
+    {
+     "t": "24",
+     "p": 52806
+    },
+    {
+     "t": "26",
+     "p": 52806
     }
    ],
    "niveles": [
@@ -11920,6 +15226,14 @@ window.LISTA = {
    ],
    "talles": [
     {
+     "t": "1",
+     "p": 73660
+    },
+    {
+     "t": "2",
+     "p": 73660
+    },
+    {
      "t": "4",
      "p": 73660
     },
@@ -11934,30 +15248,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 81322
-    },
-    {
-     "t": "12",
-     "p": 86005
-    },
-    {
-     "t": "14",
-     "p": 91283
-    },
-    {
-     "t": "XL",
-     "p": 94944
-    },
-    {
-     "t": "XXL",
-     "p": 97498
-    },
-    {
-     "t": "XXXL",
-     "p": 102606
-    },
-    {
-     "t": "XXXXL",
-     "p": 107714
     }
    ],
    "niveles": [
@@ -12056,6 +15346,10 @@ window.LISTA = {
    ],
    "talles": [
     {
+     "t": "1",
+     "p": 61616
+    },
+    {
      "t": "2",
      "p": 61616
     },
@@ -12074,34 +15368,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 65991
-    },
-    {
-     "t": "12",
-     "p": 68993
-    },
-    {
-     "t": "14",
-     "p": 72425
-    },
-    {
-     "t": "44",
-     "p": 76199
-    },
-    {
-     "t": "XL",
-     "p": 80145
-    },
-    {
-     "t": "XXL",
-     "p": 83576
-    },
-    {
-     "t": "XXXL",
-     "p": 85721
-    },
-    {
-     "t": "XXXXL",
-     "p": 87866
     }
    ],
    "niveles": [
@@ -12119,6 +15385,10 @@ window.LISTA = {
     "jb"
    ],
    "talles": [
+    {
+     "t": "1",
+     "p": 63692
+    },
     {
      "t": "2",
      "p": 63692
@@ -12138,30 +15408,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 68799
-    },
-    {
-     "t": "12",
-     "p": 72569
-    },
-    {
-     "t": "14",
-     "p": 75918
-    },
-    {
-     "t": "44",
-     "p": 79602
-    },
-    {
-     "t": "XL",
-     "p": 83453
-    },
-    {
-     "t": "XXL",
-     "p": 85130
-    },
-    {
-     "t": "XXXL",
-     "p": 87223
     }
    ],
    "niveles": [
@@ -12179,6 +15425,10 @@ window.LISTA = {
     "jb"
    ],
    "talles": [
+    {
+     "t": "1",
+     "p": 39612
+    },
     {
      "t": "2",
      "p": 39612
@@ -12198,34 +15448,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 41720
-    },
-    {
-     "t": "12",
-     "p": 43275
-    },
-    {
-     "t": "14",
-     "p": 44658
-    },
-    {
-     "t": "44",
-     "p": 46178
-    },
-    {
-     "t": "XL",
-     "p": 47768
-    },
-    {
-     "t": "XXL",
-     "p": 48459
-    },
-    {
-     "t": "XXXL",
-     "p": 49323
-    },
-    {
-     "t": "XXXXL",
-     "p": 51570
     }
    ],
    "niveles": [
@@ -12244,6 +15466,14 @@ window.LISTA = {
    ],
    "talles": [
     {
+     "t": "2",
+     "p": 39690
+    },
+    {
+     "t": "4",
+     "p": 39690
+    },
+    {
      "t": "6",
      "p": 39690
     },
@@ -12254,30 +15484,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 42186
-    },
-    {
-     "t": "12",
-     "p": 42186
-    },
-    {
-     "t": "14",
-     "p": 42186
-    },
-    {
-     "t": "36",
-     "p": 50749
-    },
-    {
-     "t": "38",
-     "p": 50749
-    },
-    {
-     "t": "40",
-     "p": 53170
-    },
-    {
-     "t": "42",
-     "p": 53170
     }
    ],
    "niveles": [
@@ -12296,6 +15502,10 @@ window.LISTA = {
    ],
    "talles": [
     {
+     "t": "1",
+     "p": 42819
+    },
+    {
      "t": "2",
      "p": 42819
     },
@@ -12309,39 +15519,11 @@ window.LISTA = {
     },
     {
      "t": "8",
-     "p": 43197
+     "p": 42819
     },
     {
      "t": "10",
-     "p": 43650
-    },
-    {
-     "t": "12",
-     "p": 44122
-    },
-    {
-     "t": "14",
-     "p": 44594
-    },
-    {
-     "t": "40",
-     "p": 45066
-    },
-    {
-     "t": "42",
-     "p": 45537
-    },
-    {
-     "t": "44",
-     "p": 46009
-    },
-    {
-     "t": "48",
-     "p": 46670
-    },
-    {
-     "t": "50",
-     "p": 47331
+     "p": 43197
     }
    ],
    "niveles": [
@@ -12359,6 +15541,10 @@ window.LISTA = {
     "jb"
    ],
    "talles": [
+    {
+     "t": "1",
+     "p": 42098
+    },
     {
      "t": "2",
      "p": 42098
@@ -12378,22 +15564,6 @@ window.LISTA = {
     {
      "t": "10",
      "p": 43599
-    },
-    {
-     "t": "12",
-     "p": 44672
-    },
-    {
-     "t": "14",
-     "p": 45389
-    },
-    {
-     "t": "16",
-     "p": 46390
-    },
-    {
-     "t": "18",
-     "p": 47535
     }
    ],
    "niveles": [
@@ -12413,46 +15583,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 66068
+     "p": 66068,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 66068
+     "p": 66068,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 69933
+     "p": 69933,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 72252
+     "p": 72252,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 76503
+     "p": 76503,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 80522
+     "p": 80522,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 84619
+     "p": 84619,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 89256
+     "p": 89256,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 93894
+     "p": 93894,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 98532
+     "p": 98532,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w03b2cbc5",
@@ -12501,46 +15716,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 73919
+     "p": 73919,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 73919
+     "p": 73919,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 73919
+     "p": 73919,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 76481
+     "p": 76481,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 81606
+     "p": 81606,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 86306
+     "p": 86306,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 91601
+     "p": 91601,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 95275
+     "p": 95275,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 97839
+     "p": 97839,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 102965
+     "p": 102965,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w02eb0603",
@@ -12555,46 +15815,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 78919
+     "p": 78919,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 81409
+     "p": 81409,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 86388
+     "p": 86388,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 90953
+     "p": 90953,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 96098
+     "p": 96098,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 99667
+     "p": 99667,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 102156
+     "p": 102156,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 107136
+     "p": 107136,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 112115
+     "p": 112115,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 114190
+     "p": 114190,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w7994300e",
@@ -12609,58 +15914,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 32990
+     "p": 32990,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 32990
+     "p": 32990,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 32990
+     "p": 32990,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 33284
+     "p": 33284,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 33637
+     "p": 33637,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 34004
+     "p": 34004,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 34371
+     "p": 34371,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 35033
+     "p": 35033,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 35988
+     "p": 35988,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 36944
+     "p": 36944,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 37899
+     "p": 37899,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 38561
+     "p": 38561,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 39222
+     "p": 39222,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wae2056ae",
@@ -12675,58 +16035,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 54965
+     "p": 54965,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 55652
+     "p": 55652,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56369
+     "p": 56369,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57085
+     "p": 57085,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 58374
+     "p": 58374,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 60237
+     "p": 60237,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 62099
+     "p": 62099,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 63961
+     "p": 63961,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 65251
+     "p": 65251,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 66540
+     "p": 66540,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "waef09f58",
@@ -13013,54 +16428,106 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 57634
+     "p": 57634,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 57634
+     "p": 57634,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 57634
+     "p": 57634,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 57647
+     "p": 57647,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 60148
+     "p": 60148,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 62972
+     "p": 62972,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 66200
+     "p": 66200,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 69750
+     "p": 69750,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 73461
+     "p": 73461,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 76689
+     "p": 76689,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 78706
+     "p": 78706,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 80723
+     "p": 80723,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w14c4c81e",
@@ -13199,54 +16666,106 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 59294
+     "p": 59294,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 59294
+     "p": 59294,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 59294
+     "p": 59294,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 60068
+     "p": 60068,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 62569
+     "p": 62569,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 66200
+     "p": 66200,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 69427
+     "p": 69427,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 72977
+     "p": 72977,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 76689
+     "p": 76689,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 78302
+     "p": 78302,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 80319
+     "p": 80319,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 85564
+     "p": 85564,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w34ad1fd2",
@@ -13261,54 +16780,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 32425
+     "p": 32425,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 32425
+     "p": 32425,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 32425
+     "p": 32425,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 33271
+     "p": 33271,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 34145
+     "p": 34145,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 35413
+     "p": 35413,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 36541
+     "p": 36541,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 37781
+     "p": 37781,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 39078
+     "p": 39078,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 39641
+     "p": 39641,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 40346
+     "p": 40346,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 42178
+     "p": 42178,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "wdefca315",
@@ -13446,59 +17016,110 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 42576
-    },
-    {
      "t": "4",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 42576
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 42951
+     "p": 42576,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 43402
+     "p": 42951,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 43871
+     "p": 43402,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 44340
+     "p": 43871,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 44809
+     "p": 44340,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 45279
+     "p": 44809,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 45748
+     "p": 45279,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
+     "p": 45748,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 46405
+     "p": 46405,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 47062
+     "p": 47062,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
-   "id": "w35790d3b",
-   "nombre": "Short primaria",
+   "id": "wf9f810f1",
+   "nombre": "Short microfibra",
    "detalle": "microfibra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
@@ -13509,43 +17130,115 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 38066
+     "p": 38066,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 38066
+     "p": 38066,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 38066
+     "p": 38066,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 38263
+     "p": 38263,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 38465
+     "p": 38465,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 38664
+     "p": 38664,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 38966
+     "p": 38966,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "16",
-     "p": 39371
+     "p": 39371,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "18",
-     "p": 39767
+     "p": 39767,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "20",
+     "p": 40783,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "22",
+     "p": 41925,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "24",
+     "p": 42962,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "26",
+     "p": 43793,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
    "niveles": [
-    "Primaria"
+    "Jardín",
+    "Primaria",
+    "Secundaria"
    ]
   },
   {
@@ -13560,47 +17253,92 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "2",
-     "p": 71931
-    },
-    {
      "t": "4",
-     "p": 71931
+     "p": 71931,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 76022
+     "p": 71931,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 78476
+     "p": 76022,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 82975
+     "p": 78476,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 87229
+     "p": 82975,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 91565
+     "p": 87229,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 96473
+     "p": 91565,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 101382
+     "p": 96473,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 106290
+     "p": 101382,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "XXXXL",
+     "p": 106290,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w20800b25",
@@ -13615,46 +17353,91 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 44151
+     "p": 44151,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 44151
+     "p": 44151,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 44151
+     "p": 44151,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 45730
+     "p": 45730,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 46678
+     "p": 46678,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 48416
+     "p": 48416,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 50059
+     "p": 50059,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 51734
+     "p": 51734,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 53629
+     "p": 53629,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 55525
+     "p": 55525,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w9b6a0953",
@@ -13703,50 +17486,99 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 82557
+     "p": 82557,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 82557
+     "p": 82557,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 82557
+     "p": 82557,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 86790
+     "p": 86790,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 88483
+     "p": 88483,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 93054
+     "p": 93054,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 97498
+     "p": 97498,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 102027
+     "p": 102027,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 106682
+     "p": 106682,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 111253
+     "p": 111253,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 115740
+     "p": 115740,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w1878df15",
@@ -13761,50 +17593,99 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 46401
+     "p": 46401,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 46401
+     "p": 46401,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 46401
+     "p": 46401,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 47872
+     "p": 47872,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 48460
+     "p": 48460,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 50049
+     "p": 50049,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 51594
+     "p": 51594,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 53169
+     "p": 53169,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 54787
+     "p": 54787,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 56376
+     "p": 56376,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 57936
+     "p": 57936,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "weaf7faa0",
@@ -13819,42 +17700,83 @@ window.LISTA = {
    "talles": [
     {
      "t": "4",
-     "p": 56725
+     "p": 56725,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 56725
+     "p": 56725,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 57366
+     "p": 57366,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 59286
+     "p": 59286,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 60887
+     "p": 60887,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 62935
+     "p": 62935,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 65048
+     "p": 65048,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 68249
+     "p": 68249,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 71450
+     "p": 71450,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w568354d0",
@@ -13869,58 +17791,107 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 34685
+     "p": 34685,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 34685
+     "p": 34685,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 34685
+     "p": 34685,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 34989
+     "p": 34989,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 35353
+     "p": 35353,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 35732
+     "p": 35732,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 36112
+     "p": 36112,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 36795
+     "p": 36795,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 37781
+     "p": 37781,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 38768
+     "p": 38768,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 39755
+     "p": 39755,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 40438
+     "p": 40438,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 41121
+     "p": 41121,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w99e4f57b",
@@ -13935,58 +17906,107 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 54965
+     "p": 54965,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 55652
+     "p": 55652,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56369
+     "p": 56369,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57085
+     "p": 57085,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 58374
+     "p": 58374,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 60237
+     "p": 60237,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 62099
+     "p": 62099,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 63961
+     "p": 63961,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 65251
+     "p": 65251,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 66540
+     "p": 66540,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w85ec82e2",
@@ -14141,54 +18161,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 58787
+     "p": 58787,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 58787
+     "p": 58787,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 58787
+     "p": 58787,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 58800
+     "p": 58800,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 61351
+     "p": 61351,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 64232
+     "p": 64232,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 67524
+     "p": 67524,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 71145
+     "p": 71145,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 74930
+     "p": 74930,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 78222
+     "p": 78222,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 80280
+     "p": 80280,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 82337
+     "p": 82337,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w756f7df5",
@@ -14203,54 +18274,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 60480
+     "p": 60480,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 60480
+     "p": 60480,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 60480
+     "p": 60480,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 61269
+     "p": 61269,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 63820
+     "p": 63820,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 67524
+     "p": 67524,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 70815
+     "p": 70815,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 74437
+     "p": 74437,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 78222
+     "p": 78222,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 79868
+     "p": 79868,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 81926
+     "p": 81926,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 87275
+     "p": 87275,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w1963e646",
@@ -14265,54 +18387,105 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 31955
+     "p": 31955,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 31955
+     "p": 31955,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 31955
+     "p": 31955,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 32791
+     "p": 32791,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 33655
+     "p": 33655,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 34910
+     "p": 34910,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 36025
+     "p": 36025,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 37252
+     "p": 37252,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XL",
-     "p": 38534
+     "p": 38534,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXL",
-     "p": 39092
+     "p": 39092,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXL",
-     "p": 39789
+     "p": 39789,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "XXXXL",
-     "p": 41601
+     "p": 41601,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w9c30edf1",
@@ -14374,7 +18547,9 @@ window.LISTA = {
      "p": 65031
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Secundaria"
+   ]
   },
   {
    "id": "w97560b18",
@@ -14389,42 +18564,76 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 35449
+     "p": 35449,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 35449
+     "p": 35449,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 37201
+     "p": 37201,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "12",
-     "p": 37201
+     "p": 37201,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "14",
-     "p": 37201
+     "p": 37201,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "36",
-     "p": 37201
+     "p": 37201,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "38",
-     "p": 42841
+     "p": 42841,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "40",
-     "p": 42841
+     "p": 42841,
+     "n": [
+      "Primaria"
+     ]
     },
     {
      "t": "42",
-     "p": 42841
+     "p": 42841,
+     "n": [
+      "Primaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria"
+   ]
   },
   {
    "id": "w7497abdd",
@@ -14439,58 +18648,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 54392
+     "p": 54392,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 54965
+     "p": 54965,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 55652
+     "p": 55652,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 56369
+     "p": 56369,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 57085
+     "p": 57085,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 58374
+     "p": 58374,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 60237
+     "p": 60237,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 62099
+     "p": 62099,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 63961
+     "p": 63961,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 65251
+     "p": 65251,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 66540
+     "p": 66540,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w557c8ec2",
@@ -14505,58 +18769,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 40600
+     "p": 40600,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 40600
+     "p": 40600,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 40600
+     "p": 40600,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 40975
+     "p": 40975,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 41426
+     "p": 41426,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 41895
+     "p": 41895,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 42364
+     "p": 42364,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 42834
+     "p": 42834,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 43303
+     "p": 43303,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 43772
+     "p": 43772,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 44429
+     "p": 44429,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 45086
+     "p": 45086,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 45931
+     "p": 45931,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w8f815a11",
@@ -14571,58 +18890,113 @@ window.LISTA = {
    "talles": [
     {
      "t": "2",
-     "p": 33914
+     "p": 33914,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "4",
-     "p": 33914
+     "p": 33914,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "6",
-     "p": 33914
+     "p": 33914,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 34208
+     "p": 34208,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 34561
+     "p": 34561,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 34929
+     "p": 34929,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 35297
+     "p": 35297,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 35959
+     "p": 35959,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 36916
+     "p": 36916,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "44",
-     "p": 37872
+     "p": 37872,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "46",
-     "p": 38828
+     "p": 38828,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "48",
-     "p": 39491
+     "p": 39491,
+     "n": [
+      "Secundaria"
+     ]
     },
     {
      "t": "50",
-     "p": 40153
+     "p": 40153,
+     "n": [
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   },
   {
    "id": "w67b726eb",
@@ -14637,42 +19011,84 @@ window.LISTA = {
    "talles": [
     {
      "t": "6",
-     "p": 26122
+     "p": 26122,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "8",
-     "p": 26122
+     "p": 26122,
+     "n": [
+      "Jardín",
+      "Primaria"
+     ]
     },
     {
      "t": "10",
-     "p": 26969
+     "p": 26969,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "12",
-     "p": 26969
+     "p": 26969,
+     "n": [
+      "Jardín",
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "14",
-     "p": 26969
+     "p": 26969,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "36",
-     "p": 26969
+     "p": 26969,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "38",
-     "p": 30977
+     "p": 30977,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "40",
-     "p": 30977
+     "p": 30977,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     },
     {
      "t": "42",
-     "p": 30977
+     "p": 30977,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
     }
    ],
-   "niveles": []
+   "niveles": [
+    "Jardín",
+    "Primaria",
+    "Secundaria"
+   ]
   }
  ]
 };

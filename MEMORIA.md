@@ -96,6 +96,8 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
   y Línea): se juntan en una prenda y el asistente muestra a cada nivel solo sus talles.
 - Tabla "automatizada" de Axel (hoja `Hoja13`): `python scripts/niveles_automatizada.py EXCEL --forzar`
   pasa los niveles por talle a `lista_web.csv` (solo donde los precios coinciden; avisa lo que saltea).
+- Lista final de Axel (`listapreciosfinaldiciembre31122026.xlsx`, no se sube): `python scripts/importar_final.py EXCEL --forzar`
+  carga precios, talles y niveles de los 13 colegios. Sin `--forzar` muestra los cambios y avisa lo que saltea.
 - Línea: Premium, Clásica o vacío. Columnas de talle = precio de lista (vacío = no viene en ese talle).
 - Después: `python scripts/lista_web.py lista_web.csv`, subir los cambios y Render se actualiza solo.
 
@@ -112,10 +114,15 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 
 - [ ] **Cambiar la contraseña de la base de Supabase** (se compartió en el chat) y actualizar
       `DATABASE_URL` en Render → `uniformes-m-api` → Environment.
-- [ ] Axel completa la tabla automatizada (`Hoja13`) para los demás colegios. Al 15/12/2026 trae solo
-      Colegio e Instituto José Hernández (ya cargados con niveles por talle). Desde la fila 411 hay copias
-      desordenadas. No coinciden con la web: Pantalón grueso IJH (XXXL), dos shorts IJH y el buzo IJH
-      repetido con precios corridos.
+- [x] **31/12/2026:** lista final de Axel cargada para los 13 colegios (precios, talles y niveles).
+- [ ] Preguntarle a Axel por la lista final:
+      - Letras de los talles: el Excel dice talle 1 = M (buzos y camperas) o L (pantalones); la web muestra XL.
+      - Buzo secundaria del Ballester: precios corridos y falta el del T20 (quedó lo que había en la web).
+      - Pollera pantalón algodón/lycra de Aguer e IJH: faltan los precios de los talles 44, 46 y 48.
+      - Buzo de La Merced y de Alfonsina Storni: ahora arrancan en T4 con los mismos precios corridos un talle.
+      - CJH campera menos densa T2: $85.000 y el T4 $56.939. Pullover IJH, Aguer y La Merced: el 18 sale más que el 20.
+      - Prendas de la web que no están en el Excel (equipos, calzas, delantales, pantalones de vestir, etc.): siguen iguales.
+      - Chombas de Nenelandya y pollera escocesa del Profesorado: se quitaron, el Excel no las marca.
 - [ ] Hoja13 dice efectivo 30% off, 3 pagos 10% off y 6 pagos a precio de lista: confirmar con Axel si
       es la nueva condición (hoy el sitio aplica 20% en efectivo).
 - [ ] **Evitar que Supabase pause la base** (pasa tras 7 días sin uso y deja la API caída, como entre el 21/11 y
@@ -123,7 +130,6 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
       El workflow `.github/workflows/mantener-activo.yml` ya está, pero GitHub no lo corre por un problema de
       facturación de la cuenta.
 - [ ] Confirmar condición de **6 pagos** y el link del **canal** (hoy apunta a Instagram).
-- [ ] Revisar el talle repetido de "Pantalón grueso" (IJH) en la planilla original.
 - [x] **Bot de WhatsApp funcionando** (20/11/2026) con el número de prueba de Meta (+1 555-155-5704) y el celular
       de Nico como destinatario. App de Meta "Uniformes M Bot" (publicada), portfolio "Uniformes M" (sin verificar),
       usuario del sistema "Uniformes M Bot" con token sin vencimiento. Paso a paso en DESPLIEGUE.md, sección 5.
