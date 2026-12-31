@@ -294,7 +294,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
           `🧾 *TU PRESUPUESTO*\n🏫 ${SCHOOLS[ctx.sel.colegio]}${ctx.sel.nivel ? '\n🎒 ' + ctx.sel.nivel : ''}`,
           items.join('\n\n'),
           `${RAYA}\n💵 *EFECTIVO O TRANSFERENCIA*\n*${pesos(t.efectivo)}*${t.lista > t.efectivo ? `\n🎉 Ahorrás ${pesos(t.lista - t.efectivo)}` : ''}`,
-          `💳 *TARJETA*\n3 pagos de ${pesos(t.tresPagos / 3)} (total ${pesos(t.tresPagos)})\n6 pagos de ${pesos(t.seisPagos / 6)} (total ${pesos(t.seisPagos)})\n🗓️ ${datos.notaTresPagos(hoyAR())}`,
+          `💳 *TARJETA*\n3 pagos de ${pesos(t.tresPagos / 3)} (total ${pesos(t.tresPagos)})\n6 pagos de ${pesos(t.seisPagos / 6)} (total ${pesos(t.seisPagos)})\n🗓️ ${datos.TRES_PAGOS.texto}`,
           (vence.length ? `⏳ Promoción válida hasta el ${fecha(vence[0])}.\n` : '') + '📦 Te confirmamos si hay stock al reservar.'
         ].join('\n\n')),
         botones('¿Cómo seguimos?', '👇 *Tocá un botón*', [{id: 'r:reservar', titulo: '📦 Reservar'}, OTRA, {id: 'r:cambiar', titulo: '✏️ Cambiar algo'}])
@@ -321,10 +321,9 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     colegios: () => [botones('Nuestros colegios', `🏫 Hacemos los uniformes de:\n\n${COLEGIOS.map(([id]) => '▫️ ' + SCHOOLS[id]).join('\n')}`, [{id: 'm:presupuesto', titulo: '💲 Ver precios'}, PERSONA, MENU])],
     promos() {
       const live = PROMO_ORDER.filter(activePromo).map(g => PROMOS[g]);
-      const tres = datos.tresPagosVigente(hoyAR());
       const cuerpo = live.length
-        ? live.map(p => `🎉 *${p.nombre}*\n💵 *${p.efectivo}% menos* en efectivo o transferencia${tres ? `\n💳 *${p.tresPagos}% menos* en 3 pagos` : ''}\n💳 *${SEIS_PAGOS.descuento}% menos* en 6 pagos${p.vence ? `\n⏳ Hasta el ${fecha(p.vence)}` : ''}`).join('\n\n') +
-          `\n\n✅ Efectivo, transferencia y 6 pagos: todos los días.\n🗓️ ${datos.notaTresPagos(hoyAR())}`
+        ? live.map(p => `🎉 *${p.nombre}*\n💵 *${p.efectivo}% menos* en efectivo o transferencia\n💳 *${p.tresPagos}% menos* en 3 pagos\n💳 *${SEIS_PAGOS.descuento}% menos* en 6 pagos${p.vence ? `\n⏳ Hasta el ${fecha(p.vence)}` : ''}`).join('\n\n') +
+          `\n\n✅ Efectivo, transferencia y 6 pagos: todos los días.\n🗓️ ${datos.TRES_PAGOS.texto}`
         : `💵 *${SIN_PROMO.efectivo}% menos* pagando en efectivo o por transferencia.`;
       return [botones('Promociones', `${cuerpo}\n\n📣 Más novedades en nuestro Instagram: instagram.com/uniformescolegialesm`, [{id: 'm:presupuesto', titulo: '💲 Ver precios'}, PERSONA, MENU])];
     },

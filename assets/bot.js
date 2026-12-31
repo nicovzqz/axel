@@ -485,7 +485,7 @@
           <tr><th scope="row">💳 En 3 pagos<small>3 pagos de ${pesos(t.tresPagos / 3)}</small></th><td>${pesos(t.tresPagos)}</td></tr>
           <tr><th scope="row">💳 En 6 pagos<small>6 pagos de ${pesos(seis / 6)}</small></th><td>${pesos(seis)}</td></tr>
         </tfoot></table>
-        <small>${vence.length ? `⏳ Promoción válida hasta el ${vence[0]}. ` : ''}💳 ${COMERCIAL.notaTresPagos(isoDay(today()))}<br>📦 Confirmamos stock al reservar.</small></div>` +
+        <small>${vence.length ? `⏳ Promoción válida hasta el ${vence[0]}. ` : ''}💳 ${COMERCIAL.TRES_PAGOS.texto}<br>📦 Confirmamos stock al reservar.</small></div>` +
         waButtons(detalleParaWhatsApp(t), 'Enviar presupuesto por WhatsApp'), [
         ['📦 Reserva', () => go('reserva')],
         ['📄 Descargar presupuesto en PDF', descargarPDF],
@@ -531,11 +531,10 @@
     },
     promos() {
       const live = PROMO_ORDER.filter(g => activePromo(g)).map(g => PROMOS[g]);
-      const tres = COMERCIAL.tresPagosVigente(isoDay(today()));
       const promoTxt = live.length
-        ? '<div class="bot-card"><strong>🏷️ Promociones vigentes</strong><table class="bot-table promo"><thead><tr><th></th><th scope="col">💵 Efectivo</th>' + (tres ? '<th scope="col">💳 3 pagos</th>' : '') + '<th scope="col">💳 6 pagos</th></tr></thead><tbody>' +
-          live.map(p => `<tr><th scope="row">🎉 ${esc(p.nombre)}${p.vence ? `<small>⏳ Hasta el ${shortDate(p.vence)}</small>` : ''}</th><td>${p.efectivo}%</td>${tres ? `<td>${p.tresPagos}%</td>` : ''}<td>${SEIS_PAGOS.descuento}%</td></tr>`).join('') +
-          `</tbody></table><small>Efectivo incluye transferencia. Efectivo y 6 pagos: todos los días.<br>${COMERCIAL.notaTresPagos(isoDay(today()))}</small></div>`
+        ? '<div class="bot-card"><strong>🏷️ Promociones vigentes</strong><table class="bot-table promo"><thead><tr><th></th><th scope="col">Efectivo</th><th scope="col">3 pagos</th><th scope="col">6 pagos</th></tr></thead><tbody>' +
+          live.map(p => `<tr><th scope="row">${esc(p.nombre)}${p.vence ? `<small>⏳ Hasta el ${shortDate(p.vence)}</small>` : ''}</th><td>${p.efectivo}%</td><td>${p.tresPagos}%</td><td>${SEIS_PAGOS.descuento}%</td></tr>`).join('') +
+          `</tbody></table><small>Efectivo incluye transferencia. Efectivo y 6 pagos: todos los días.<br>${COMERCIAL.TRES_PAGOS.texto}</small></div>`
         : `<div class="bot-card"><strong>💵 Descuento por pago</strong><small>🎉 <b>${SIN_PROMO.efectivo}% off</b> pagando en efectivo o transferencia.</small></div>`;
       say(promoTxt, [['📝 Necesito presupuesto', () => go('presupuesto')]]);
     },

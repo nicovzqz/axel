@@ -55,7 +55,6 @@ const shortDate = iso => { const [, m, d] = iso.split('-'); return `${d}/${m}`; 
 /* Tabla de promos en el orden de PROMO_ORDER. Las vencidas no se muestran. */
 function renderPromoBar() {
   const live = PROMO_ORDER.filter(g => activePromo(g)).map(g => PROMOS[g]);
-  const tres = COMERCIAL.tresPagosVigente(isoDay(today()));
   $('promo-bar').hidden = !live.length;
   $('promo-bar').innerHTML = `<table>
     <caption>Promociones vigentes</caption>
@@ -63,10 +62,10 @@ function renderPromoBar() {
     <tbody>${live.map(p => `<tr>
       <th scope="row">${p.nombre}</th>
       <td data-label="Efectivo / transf."><b>${p.efectivo}% OFF</b></td>
-      <td data-label="3 pagos">${tres && p.tresPagos ? `<b>${p.tresPagos}% OFF</b>` : '<span aria-label="Sin descuento">—</span>'}</td>
+      <td data-label="3 pagos">${p.tresPagos ? `<b>${p.tresPagos}% OFF</b>` : '<span aria-label="Sin descuento">—</span>'}</td>
       <td data-label="6 pagos"><b>${SEIS_PAGOS.descuento}% OFF</b></td>
     </tr>`).join('')}</tbody>
-  </table><p class="fine">Efectivo, transferencia y 6 pagos: todos los días. ${COMERCIAL.notaTresPagos(isoDay(today()))}</p>`;
+  </table><p class="fine">Efectivo, transferencia y 6 pagos: todos los días. ${COMERCIAL.TRES_PAGOS.texto}</p>`;
 }
 
 /* ---------- Colegios (lista del diseño) ---------- */

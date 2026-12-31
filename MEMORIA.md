@@ -106,7 +106,7 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
 
 **Promociones** — `assets/comercial.js` (sitio, PDF y los dos bots). `PROMOS`: A = pantalón, buzo y campera Premium;
 C = todo lo demás. Sin `vence`, valen siempre. `TRES_PAGOS`: el descuento en 3 pagos vale solo ciertos días y hasta una
-fecha; si no queda ningún día, 3 pagos va a precio de lista.
+fecha; si no queda ningún día, los presupuestos calculan 3 pagos a precio de lista.
 
 **Publicar** — `git push` a `main`: Render vuelve a desplegar el sitio y la API.
 Cambiar el número `?v=…` de `index.html` cuando cambian los archivos de `assets/`.
@@ -133,7 +133,7 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 - [x] **31/12/2026:** promociones de `Promociones_Uniformes_M_final2026.xlsx` cargadas (45/35% efectivo y transferencia,
       25/20% en 3 pagos, 5% en 6 pagos).
 - [ ] **Días con descuento en 3 pagos de 2027:** cuando Axel los confirme, completar `TRES_PAGOS` en `assets/comercial.js`.
-- [ ] Confirmar con Axel si el Equipo de gimnasia Premium lleva 45% (el Excel no lo nombra: hoy 35%).
+- Equipo de gimnasia Premium: 35%, literal del Excel (decidido el 31/12/2026).
 - [ ] **Evitar que Supabase pause la base** (pasa tras 7 días sin uso y deja la API caída, como entre el 21/11 y
       el 15/12/2026): crear un monitor de UptimeRobot a `https://uniformes-m-api.onrender.com/api/salud`.
       El workflow `.github/workflows/mantener-activo.yml` ya está, pero GitHub no lo corre por un problema de

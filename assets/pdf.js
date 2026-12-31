@@ -212,10 +212,9 @@ async function buildBudgetPDF(now = new Date()) {
   let ny = y + 6;
   const notas = [];
   rows.filter(r => r.promo).map(r => r.promo).filter((p, i, a) => a.indexOf(p) === i).forEach(p => {
-    const tres = COMERCIAL.tresPagosVigente(isoDay(now)) && p.tresPagos;
-    notas.push(`${p.nombre}: ${p.efectivo}% off en efectivo o transferencia${tres ? `, ${tres}% off en 3 pagos` : ''}, ${SEIS_PAGOS.descuento}% off en 6 pagos.${p.vence ? ` Válido hasta el ${shortDate(p.vence)}.` : ''}`);
+    notas.push(`${p.nombre}: ${p.efectivo}% off en efectivo o transferencia${p.tresPagos ? `, ${p.tresPagos}% off en 3 pagos` : ''}, ${SEIS_PAGOS.descuento}% off en 6 pagos.${p.vence ? ` Válido hasta el ${shortDate(p.vence)}.` : ''}`);
   });
-  if (notas.length) notas.push(COMERCIAL.notaTresPagos(isoDay(now)));
+  if (notas.length) notas.push(COMERCIAL.TRES_PAGOS.texto);
   if (!notas.length) notas.push(`Descuento del ${SIN_PROMO.efectivo}% pagando en efectivo o transferencia.`);
   const f = LISTA.fuente.fecha ? LISTA.fuente.fecha.split('-').reverse().join('/') : '';
   notas.push(`Precios de la lista actualizada al ${f}. Presupuesto orientativo: confirmamos precios y stock en el local.`);

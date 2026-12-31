@@ -11,11 +11,11 @@ window.COMERCIAL = {
   /* Orden en que se muestran las promos. */
   PROMO_ORDER: ['A', 'C'],
   /* El descuento en 3 pagos vale solo algunos días (0 = domingo … 6 = sábado) y hasta una fecha.
-     Sin días por delante, 3 pagos va a precio de lista y se muestra "despues".
-     Cuando estén los días de 2027: cambiar dias, texto y hasta. */
+     Sin días por delante, los presupuestos calculan 3 pagos a precio de lista.
+     "texto" es la aclaración del Excel. Cuando estén los días de 2027: cambiar dias, hasta y texto. */
   TRES_PAGOS: {
-    dias: [3, 5, 6], texto: 'miércoles, viernes y sábados', hasta: '2026-12-31',
-    despues: 'Descuento en 3 pagos: pronto confirmamos los días de 2027.'
+    dias: [3, 5, 6], hasta: '2026-12-31',
+    texto: 'Descuento en 3 pagos: miércoles, viernes y sábados hasta el 31/12/2026. Días de 2027 por confirmar.'
   },
   /* Descuento cuando la promo de una prenda está vencida. */
   SIN_PROMO: {efectivo: 20, tresPagos: 0},
@@ -28,11 +28,6 @@ window.COMERCIAL = {
       if (d.toISOString().slice(0, 10) <= hasta && dias.includes(d.getUTCDay())) return true;
     }
     return false;
-  },
-  notaTresPagos(hoy) {
-    const {texto, hasta, despues} = this.TRES_PAGOS;
-    return this.tresPagosVigente(hoy)
-      ? `Descuento en 3 pagos: ${texto}, hasta el ${hasta.split('-').reverse().slice(0, 2).join('/')}.` : despues;
   },
   /* WhatsApp de atención personalizada del local. */
   WHATSAPP: ['541128963629', '541123477515'],
