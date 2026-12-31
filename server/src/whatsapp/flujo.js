@@ -171,13 +171,21 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
   function cap(s) { return s[0].toUpperCase() + s.slice(1); }
   const idOpcion = (paso, valor) => `o:${paso}:${valor}`;
 
-  /* Lo que ya eligió, arriba de cada pregunta: da seguridad de que se va por buen camino. */
-  function elegido(sel) {
-    const l = [];
-    if (sel.colegio) l.push(`✅ ${CORTO[sel.colegio]}${sel.nivel ? ' · ' + sel.nivel : ''}`);
-    const prenda = sel.prenda === 'Accesorios' ? sel.tipo : [sel.prenda, sel.tipo, sel.calidad].filter(Boolean).join(' · ');
-    if (prenda) l.push('✅ ' + prenda);
-    return l.length ? l.join('\n') + '\n\n' : '';
+  /* Lo que ya eligió, arriba de cada pregunta, como un presupuesto que se va llenando: un dato por renglón. */
+  const RAYA = '➖➖➖➖➖➖➖➖';
+  function elegido(sel, extra = []) {
+    if (!sel.colegio) return '';
+    const accesorio = sel.prenda === 'Accesorios' && sel.tipo;
+    const datos = [
+      ['🏫', 'Colegio', CORTO[sel.colegio].replace(/^Colegio /, '')],
+      ['🎒', 'Nivel', sel.nivel],
+      [emojiDe(sel.prenda), 'Prenda', accesorio || sel.prenda],
+      ['🧵', 'Tipo', accesorio ? '' : sel.tipo],
+      ['⭐', 'Calidad', sel.calidad],
+      ['📏', 'Talle', sel.talle],
+      ...extra
+    ];
+    return `🧾 *TU PEDIDO*\n${datos.filter(d => d[2]).map(([emoji, dato, valor]) => `${emoji} ${dato}: *${valor}*`).join('\n')}\n${RAYA}\n\n`;
   }
   function progreso(paso) {
     const i = ORDEN.indexOf(paso);
@@ -187,7 +195,8 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     const P = PREGUNTAS[paso];
     const sel = e.ctx.sel;
     const ops = P.opciones(sel);
-    const titulo = elegido(sel) + (typeof P.pregunta === 'function' ? P.pregunta(sel) : P.pregunta);
+    const n = e.ctx.cart.reduce((a, it) => a + it.qty, 0);
+    const titulo = elegido(sel, n ? [['🛒', 'Ya anotaste', `${n} ${n === 1 ? 'prenda' : 'prendas'}`]] : []) + (typeof P.pregunta === 'function' ? P.pregunta(sel) : P.pregunta);
     const conId = ops.map(o => ({...o, id: idOpcion(paso, o.valor)}));
     if (paso === 'talle') {
       const ejemplo = ops[Math.min(3, ops.length - 1)].valor;
@@ -258,12 +267,15 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     cantidad(e) {
       const {sel} = e.ctx;
       const p = prendasDe(sel)[0];
-      return [botones('Ya casi terminamos', `${elegido(sel)}📏 ${talleTxt(sel.talle)}\n💲 Precio: *${pesos(precioDe({id: p.id, t: sel.talle}))}* por unidad\n\n🔢 ¿Qué *cantidad* necesitás?\n\n👇 *Tocá un botón* o escribí la cantidad.`,
+      return [botones('Ya casi terminamos', `${elegido(sel, [['💲', 'Precio por unidad', pesos(precioDe({id: p.id, t: sel.talle}))]])}🔢 ¿Qué *cantidad* necesitás?\n\n👇 *Tocá un botón* o escribí la cantidad.`,
         [1, 2, 3].map(n => ({id: 'cant:' + n, titulo: String(n)})))];
     },
     agregado(e, {id, t, qty}) {
       const n = e.ctx.cart.reduce((a, it) => a + it.qty, 0);
-      return [botones('¡Listo! Anotado ✅', `${emojiDe(PRODUCTS[id].grupo)} *${qty} × ${describir(PRODUCTS[id])}*\n📏 ${talleTxt(t)}\n\n🛒 Llevás ${n} ${n === 1 ? 'prenda' : 'prendas'}.\n\n¿Necesitás algo más?`,
+      const p = PRODUCTS[id];
+      const ficha = elegido({...e.ctx.sel, prenda: p.grupo, tipo: p.tipo, calidad: p.linea, talle: t},
+        [['🔢', 'Cantidad', String(qty)], ['💲', 'Precio', pesos(precioDe({id, t}) * qty)]]);
+      return [botones('¡Listo! Anotado ✅', `${ficha}🛒 Llevás ${n} ${n === 1 ? 'prenda' : 'prendas'}.\n\n¿Necesitás algo más?`,
         [OTRA, {id: 'r:ver', titulo: '🧾 Ver el total'}])];
     },
     resumen(e) {
@@ -280,7 +292,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
         texto([
           `🧾 *TU PRESUPUESTO*\n🏫 ${SCHOOLS[ctx.sel.colegio]}${ctx.sel.nivel ? '\n🎒 ' + ctx.sel.nivel : ''}`,
           items.join('\n\n'),
-          `➖➖➖➖➖➖➖➖\n💵 *EFECTIVO O TRANSFERENCIA*\n*${pesos(t.efectivo)}*${t.lista > t.efectivo ? `\n🎉 Ahorrás ${pesos(t.lista - t.efectivo)}` : ''}`,
+          `${RAYA}\n💵 *EFECTIVO O TRANSFERENCIA*\n*${pesos(t.efectivo)}*${t.lista > t.efectivo ? `\n🎉 Ahorrás ${pesos(t.lista - t.efectivo)}` : ''}`,
           `💳 *TARJETA*\n3 pagos de ${pesos(t.tresPagos / 3)} (total ${pesos(t.tresPagos)})\n6 pagos de ${pesos(t.seisPagos / 6)} (total ${pesos(t.seisPagos)})`,
           (vence.length ? `⏳ Promoción válida hasta el ${fecha(vence[0])}.\n` : '') + '📦 Te confirmamos si hay stock al reservar.'
         ].join('\n\n')),
