@@ -194,7 +194,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
       return lista(e, progreso(paso), `${titulo}\n\n${ops.map(o => `▫️ *${o.corto}*  ${o.detalle}`).join('\n')}\n\n👉 *Escribí el talle* (por ejemplo: ${ejemplo}) o tocá *${P.boton}*.\n🤷 ¿No sabés cuál? Escribí *no sé*.`,
         P.boton, conId, [{id: 'nose', titulo: '🤷 No sé el talle', descripcion: 'Te ayudamos a elegirlo'}]);
     }
-    const renglones = ops.map((o, i) => `${numero(i + 1)} ${o.titulo}${o.detalle ? `\n      ${o.detalle}` : ''}`).join('\n');
+    const renglones = ops.map((o, i) => `${numero(i + 1)} ${o.titulo}${o.detalle ? `\n      ${o.detalle}` : ''}`).join('\n\n');
     if (ops.length <= 3 && ops.every(o => o.titulo.length <= 20)) {
       return botones(progreso(paso), `${titulo}\n\n${ops.some(o => o.detalle) ? renglones + '\n\n' : ''}👇 *Tocá un botón*`, conId);
     }
@@ -291,7 +291,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
       {id: 'r:quitar', titulo: '➖ Quitar prenda'}, {id: 'm:presupuesto', titulo: '🔄 Empezar de nuevo'}, PERSONA])],
     quitar(e) {
       const ops = e.ctx.cart.map((it, i) => ({id: `q:${i}:${it.id}:${it.t}`, titulo: `${it.qty} × ${PRODUCTS[it.id].grupo === 'Accesorios' ? PRODUCTS[it.id].tipo : PRODUCTS[it.id].grupo}`, descripcion: `${describir(PRODUCTS[it.id])}, ${talleTxt(it.t).toLowerCase()}`}));
-      return [lista(e, 'Quitar una prenda', `¿Cuál quitamos?\n\n${corta(ops.map((o, i) => `${numero(i + 1)} ${o.titulo}\n      ${o.descripcion}`).join('\n'), 850)}\n\n👉 *Escribí el número* o tocá *Ver prendas*.`, 'Ver prendas', ops)];
+      return [lista(e, 'Quitar una prenda', `¿Cuál quitamos?\n\n${corta(ops.map((o, i) => `${numero(i + 1)} ${o.titulo}\n      ${o.descripcion}`).join('\n\n'), 850)}\n\n👉 *Escribí el número* o tocá *Ver prendas*.`, 'Ver prendas', ops)];
     },
     reserva: () => [botones('Reservar', '📦 ¿Cómo preferís recibirlo?\n\n🏬 *Lo retiro:* pasás por el local de Villa Ballester.\n🚚 *Con envío:* se paga en efectivo o por transferencia.\n\n👇 *Tocá un botón*', [
       {id: 'rv:retiro', titulo: '🏬 Lo retiro'}, {id: 'rv:envio', titulo: '🚚 Con envío'}])],
