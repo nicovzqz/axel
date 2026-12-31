@@ -69,6 +69,8 @@ function renderPromoBar() {
 }
 
 /* ---------- Colegios (lista del diseño) ---------- */
+/* Escudo de cada colegio (assets/img/escudos). Los tres José Hernández comparten el mismo. */
+const ESCUDOS = {cjh: 'jh', ijh: 'jh', prof: 'jh'};
 function renderSchools() {
   const q = normal($('search').value);
   $('schools').replaceChildren();
@@ -80,7 +82,8 @@ function renderSchools() {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'school';
-    b.innerHTML = `<span>${String(i + 1).padStart(2, '0')} / COLEGIALES</span><strong></strong><small>Ver prendas y precios ↗</small>`;
+    b.innerHTML = `<span>${String(i + 1).padStart(2, '0')} / COLEGIALES</span><strong></strong><small>Ver prendas y precios ↗</small>
+      <img src="assets/img/escudos/${ESCUDOS[id] || id}.webp" alt="" width="84" height="84" loading="lazy">`;
     b.querySelector('strong').textContent = name;
     b.onclick = () => {
       $('school-title').textContent = name;

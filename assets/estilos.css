@@ -82,7 +82,10 @@ h2{font:normal clamp(34px,4vw,52px)/1.12 Georgia,serif;letter-spacing:-1.5px;mar
 .school-tools input{padding:13px 16px;border:1px solid var(--line);background:var(--cream);width:330px;max-width:100%}
 .school-tools span{font-size:12px;color:var(--muted)}
 .schools{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.school{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:25px;text-align:left;background:#fff;color:var(--navy);min-height:155px;display:flex;flex-direction:column;align-items:start;justify-content:space-between;gap:16px;transition:background .25s}
+.school{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:25px;text-align:left;background:#fff;color:var(--navy);min-height:155px;display:grid;grid-template-columns:minmax(0,1fr) 84px;grid-template-rows:auto 1fr auto;align-items:center;gap:16px;transition:background .25s}
+/* El borde fino separa del fondo blanco a los escudos con partes blancas. */
+.school img{grid-area:1/2/4/3;width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 0 1px rgba(23,43,69,.45));transition:transform .25s}
+.school:hover img{transform:scale(1.06)}
 .school:hover{background:var(--cream)}
 .school span{font-size:10px;letter-spacing:1px;color:var(--red)}
 .school strong{font:23px/1.2 Georgia;font-weight:normal}
@@ -361,7 +364,8 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
   .section-head p{margin-top:20px}
   .categories,.service,.history,.contact-grid{grid-template-columns:1fr;gap:28px}
   .schools{grid-template-columns:1fr 1fr}
-  .school{padding:18px;min-height:160px}
+  .school{padding:18px;min-height:160px;grid-template-columns:minmax(0,1fr) 64px;gap:12px}
+  .school img{width:64px;height:64px}
   .school strong{font-size:21px}
   .process{grid-template-columns:1fr 1fr}
   .business-grid{grid-template-columns:1fr}
@@ -399,7 +403,7 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
   .bot-chips{padding:2px 16px 12px}
   html.bot-lock,html.bot-lock body{overflow:hidden}
 }
-@media(max-width:480px){.schools{grid-template-columns:1fr}.process{grid-template-columns:1fr}}
+@media(max-width:480px){.schools{grid-template-columns:1fr}.school{grid-template-columns:minmax(0,1fr) 84px}.school img{width:84px;height:84px}.process{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
