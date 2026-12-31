@@ -2039,7 +2039,7 @@ window.LISTA = {
    "nombre": "Buzo secundaria",
    "detalle": "doble frisa, color más firme, algodón peinado con poliéster, más grueso, no achica, no pierde color",
    "grupo": "Buzo",
-   "tipo": "Secundaria",
+   "tipo": "Doble frisa",
    "linea": "Premium",
    "categoria": "Buzos, camperas y abrigo",
    "promo": "A",
@@ -2048,31 +2048,31 @@ window.LISTA = {
    ],
    "talles": [
     {
-     "t": "10",
-     "p": 80281
-    },
-    {
-     "t": "12",
+     "t": "8",
      "p": 84536
     },
     {
-     "t": "14",
+     "t": "10",
      "p": 88871
     },
     {
-     "t": "M",
+     "t": "12",
      "p": 93780
     },
     {
-     "t": "L",
+     "t": "14",
      "p": 98688
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 103597
     },
     {
-     "t": "XXL",
+     "t": "L",
+     "p": 106460
+    },
+    {
+     "t": "XL",
      "p": 106460
     }
    ],
@@ -12884,6 +12884,18 @@ window.LISTA = {
     {
      "t": "42",
      "p": 53170
+    },
+    {
+     "t": "44",
+     "p": 53170
+    },
+    {
+     "t": "46",
+     "p": 53170
+    },
+    {
+     "t": "48",
+     "p": 53170
     }
    ],
    "niveles": [
@@ -14818,6 +14830,22 @@ window.LISTA = {
     },
     {
      "t": "42",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "44",
+     "p": 53170,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "46",
      "p": 53170,
      "n": [
       "Primaria",

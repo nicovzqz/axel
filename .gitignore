@@ -10,3 +10,7 @@ __pycache__/
 !lista_web.xlsx
 .env
 node_modules/
+
+# Originales de las fotos (104 MB): se publican las versiones livianas de assets/img/.
+imagenes/
+imagenes*.zip

@@ -90,7 +90,6 @@ def tipo_cliente(c, prenda, modelo, tipo):
 # Bloques que no se cargan (por su primera fila) y por qué.
 SALTEAR = {
     794: 'mismos precios que el pantalón fino de la fila 757, que ya incluye Secundaria',
-    875: 'la columna de precios está corrida y falta el último; quedan los precios de la web',
 }
 
 

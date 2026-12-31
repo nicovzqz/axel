@@ -285,11 +285,7 @@ function restore() {
   } catch (e) { /* datos viejos o bloqueados */ }
 }
 
-/* ---------- Diseño original: colores, diálogos y consulta ---------- */
-document.querySelectorAll('[data-color]').forEach(b => b.onclick = () => {
-  document.querySelectorAll('[data-color]').forEach(c => c.setAttribute('aria-pressed', String(c === b)));
-  $('sweater').setAttribute('fill', b.dataset.color);
-});
+/* ---------- Diseño original: diálogos y consulta ---------- */
 document.querySelectorAll('[data-interest]').forEach(a => a.addEventListener('click', () => { $('interest').value = a.dataset.interest; }));
 document.querySelectorAll('dialog .close').forEach(b => b.onclick = () => b.closest('dialog').close());
 document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
@@ -337,6 +333,18 @@ addEventListener('scroll', onScroll, {passive: true});
 onScroll();
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Fotos de la portada: cambian solas hasta que alguien elige una. */
+const kids = [...document.querySelectorAll('.kids img')];
+const dots = [...document.querySelectorAll('.kid-dots button')];
+let kid = 0;
+function showKid(i) {
+  kid = i;
+  kids.forEach((k, n) => k.classList.toggle('on', n === i));
+  dots.forEach((d, n) => d.setAttribute('aria-pressed', String(n === i)));
+}
+const rotar = calm ? 0 : setInterval(() => { if (!document.hidden) showKid((kid + 1) % kids.length); }, 5000);
+dots.forEach((d, i) => { d.onclick = () => { clearInterval(rotar); showKid(i); }; });
+
 if ('IntersectionObserver' in window && !calm) {
   const io = new IntersectionObserver(entries => entries.forEach(en => {
     if (!en.isIntersecting) return;

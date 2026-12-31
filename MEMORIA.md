@@ -74,6 +74,7 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
 | `server/src/whatsapp/` | Bot de WhatsApp: `flujo.js` (conversación), `meta.js` (API de Meta), `datos.js`. |
 | `assets/bot.js` | Chat: menú, flujo de presupuesto, preguntas en el orden de la lista, límite de intentos, envío a la API. |
 | `privacidad.html` | Política de privacidad (la exige Meta para publicar la app). |
+| `assets/img/` | Imágenes de la página, ya achicadas (WebP). |
 | `assets/pdf.js` | PDF del presupuesto (jsPDF desde cdnjs). |
 | `assets/config.js` | Dirección de la API para el sitio publicado. |
 | `lista_web.csv` | **Planilla de precios que mantiene Axel** (se abre con Excel). |
@@ -121,9 +122,13 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
   4 = XXL; en pantalones y equipos 44 = M, 1 = L, 2 = XL, 3 = XXL, 4 = XXXL. El 44 se muestra como número y los
   chats lo ofrecen a quien pide M. `niveles_automatizada.py` usa las letras viejas: no volver a correrlo.
 - Precios corridos de los buzos de La Merced y Storni, campera T2 de CJH y pullovers: quedan como en el Excel (decidido).
-- [ ] Falta la respuesta sobre la lista final:
-      - Buzo secundaria del Ballester: precios corridos y falta el del T20 (quedó lo que había en la web).
-      - Pollera pantalón algodón/lycra de Aguer e IJH: faltan los precios de los talles 44, 46 y 48.
+- [x] **31/12/2026:** cargada la lista corregida (`listapreciosfinaldiciembrecor.xlsx`): Buzo secundaria del Ballester y
+      Pollera pantalón algodón/lycra de Aguer (44 y 46) e IJH (44 a 48).
+- [ ] Confirmar con Axel el Buzo secundaria del Ballester: L y XL quedaron al mismo precio ($106.460), los demás
+      talles subieron un escalón y ya no figura XXL.
+- [x] **31/12/2026:** página con las imágenes de Axel (carpeta `imagenes/`, no se sube): logo, portada con fotos,
+      boceto → taller → prenda, líneas Premium y Clásica, local de ayer y de hoy. Versiones livianas en `assets/img/`.
+- [ ] Confirmar que hay permiso para publicar las fotos de los chicos y el pie de la foto antigua (Casa Macri).
 - [ ] Hoja13 dice efectivo 30% off, 3 pagos 10% off y 6 pagos a precio de lista: confirmar con Axel si
       es la nueva condición (hoy el sitio aplica 20% en efectivo).
 - [ ] **Evitar que Supabase pause la base** (pasa tras 7 días sin uso y deja la API caída, como entre el 21/11 y
