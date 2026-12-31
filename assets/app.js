@@ -335,17 +335,30 @@ addEventListener('scroll', onScroll, {passive: true});
 onScroll();
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-/* Fotos de la portada: cambian solas hasta que alguien elige una. */
+/* Carrusel de la portada: gira solo, siempre. Tocar un punto muestra esa foto y sigue girando;
+   el botón de pausa lo detiene. Con "menos movimiento" en el sistema cambia con un fundido en vez de deslizar. */
 const kids = [...document.querySelectorAll('.kids img')];
-const dots = [...document.querySelectorAll('.kid-dots button')];
+const dots = [...document.querySelectorAll('.kid-dots [data-kid]')];
+const pausa = $('kid-pause');
 let kid = 0;
+let girar = 0;
 function showKid(i) {
-  kid = i;
-  kids.forEach((k, n) => k.classList.toggle('on', n === i));
+  if (i === kid) return;
+  kids.forEach((k, n) => { k.classList.toggle('out', n === kid); k.classList.toggle('on', n === i); });
   dots.forEach((d, n) => d.setAttribute('aria-pressed', String(n === i)));
+  kid = i;
 }
-const rotar = calm ? 0 : setInterval(() => { if (!document.hidden) showKid((kid + 1) % kids.length); }, 5000);
-dots.forEach((d, i) => { d.onclick = () => { clearInterval(rotar); showKid(i); }; });
+function arrancar() {
+  clearInterval(girar);
+  girar = setInterval(() => { if (!document.hidden) showKid((kid + 1) % kids.length); }, 4000);
+}
+dots.forEach((d, i) => { d.onclick = () => { showKid(i); if (!pausa.classList.contains('off')) arrancar(); }; });
+pausa.onclick = () => {
+  const off = pausa.classList.toggle('off');
+  pausa.setAttribute('aria-label', off ? 'Reanudar las fotos' : 'Pausar las fotos');
+  if (off) clearInterval(girar); else arrancar();
+};
+arrancar();
 
 if ('IntersectionObserver' in window && !calm) {
   const io = new IntersectionObserver(entries => entries.forEach(en => {

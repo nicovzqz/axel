@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" href="assets/img/icono.png?v=2" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/img/icono-celular.png?v=2">
-<link rel="stylesheet" href="assets/estilos.css?v=20261231g">
+<link rel="stylesheet" href="assets/estilos.css?v=20261231h">
 </head>
 <body>
 <header>
@@ -45,13 +45,14 @@
         <div class="stamp"><strong>60</strong>AÑOS<br>1966 — 2026</div>
         <div class="kids" role="group" aria-label="Chicos con uniformes hechos por nosotros">
           <img class="on" src="assets/img/chicos-1.webp" width="900" height="941" alt="Nena festejando con la chomba blanca del colegio San Joaquín">
-          <img src="assets/img/chicos-2.webp" width="900" height="1321" alt="Nena sonriendo con la remera blanca y verde del Instituto Ballester" loading="lazy">
-          <img src="assets/img/chicos-3.webp" width="900" height="1216" alt="Nene sonriendo con una remera blanca con vivos azules y rojos" loading="lazy">
+          <img src="assets/img/chicos-2.webp" width="900" height="1321" alt="Nena sonriendo con la remera blanca y verde del Instituto Ballester" fetchpriority="low">
+          <img src="assets/img/chicos-3.webp" width="900" height="1216" alt="Nene sonriendo con una remera blanca con vivos azules y rojos" fetchpriority="low">
         </div>
         <div class="kid-dots">
-          <button type="button" aria-label="Ver foto 1" aria-pressed="true"></button>
-          <button type="button" aria-label="Ver foto 2" aria-pressed="false"></button>
-          <button type="button" aria-label="Ver foto 3" aria-pressed="false"></button>
+          <button type="button" data-kid aria-label="Ver foto 1" aria-pressed="true"></button>
+          <button type="button" data-kid aria-label="Ver foto 2" aria-pressed="false"></button>
+          <button type="button" data-kid aria-label="Ver foto 3" aria-pressed="false"></button>
+          <button type="button" id="kid-pause" aria-label="Pausar las fotos"></button>
         </div>
       </div>
     </section>
@@ -265,11 +266,11 @@
   <p class="status" id="copy-status" aria-live="polite"></p>
 </dialog>
 
-<script src="precios.js?v=20261231g"></script>
-<script src="assets/comercial.js?v=20261231g"></script>
-<script src="assets/app.js?v=20261231g"></script>
-<script src="assets/pdf.js?v=20261231g"></script>
-<script src="assets/config.js?v=20261231g"></script>
-<script src="assets/bot.js?v=20261231g"></script>
+<script src="precios.js?v=20261231h"></script>
+<script src="assets/comercial.js?v=20261231h"></script>
+<script src="assets/app.js?v=20261231h"></script>
+<script src="assets/pdf.js?v=20261231h"></script>
+<script src="assets/config.js?v=20261231h"></script>
+<script src="assets/bot.js?v=20261231h"></script>
 </body>
 </html>

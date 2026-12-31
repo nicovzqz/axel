@@ -38,12 +38,17 @@ p.lead{font-size:18px;line-height:1.7;max-width:530px;color:var(--muted)}
 .hero-art{background:#1c3a6b url(img/tela.webp) center/cover;position:relative;margin:30px 0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;overflow:hidden}
 .hero-art::before{content:'';position:absolute;width:min(480px,86%);aspect-ratio:1;background:#f5f2eae6;border-radius:50%;bottom:-40px}
 .kids{position:absolute;inset:40px 24px 0}
-.kids img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease,visibility 0s .7s}
-.kids img.on{opacity:1;visibility:visible;transform:none;transition:opacity .7s ease,transform .7s ease}
+/* Cada foto espera a la derecha, entra (.on) y sale por la izquierda (.out). */
+.kids img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;visibility:hidden;transform:translateX(calc(100% + 30px))}
+.kids img.on,.kids img.out{visibility:visible;transition:transform .9s cubic-bezier(.6,.05,.2,1)}
+.kids img.on{transform:none}
+.kids img.out{transform:translateX(calc(-100% - 30px))}
 .kid-dots{position:relative;display:flex;gap:2px;align-self:flex-end;margin:0 12px 12px 0;background:#172b45b3;padding:0 6px}
 .kid-dots button{width:32px;height:32px;padding:0;border:0;background:none;display:grid;place-content:center}
-.kid-dots button::before{content:'';width:10px;height:10px;border-radius:50%;border:2px solid #fff}
+.kid-dots [data-kid]::before{content:'';width:10px;height:10px;border-radius:50%;border:2px solid #fff}
 .kid-dots button[aria-pressed=true]::before{background:#fff}
+#kid-pause::before{content:'';width:10px;height:12px;border:solid #fff;border-width:0 3px}
+#kid-pause.off::before{width:0;height:0;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #fff}
 .stamp{position:absolute;z-index:1;left:20px;bottom:20px;background:var(--red);color:#fff;border-radius:50%;width:104px;height:104px;display:grid;place-content:center;text-align:center;transform:rotate(9deg);line-height:1.1;font-size:11px;letter-spacing:1px;animation:stamp .9s cubic-bezier(.3,1.6,.5,1) .4s both;transition:transform .4s}
 .stamp:hover{transform:rotate(-6deg) scale(1.06)}
 .stamp strong{font:42px Georgia}
@@ -399,4 +404,7 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal.waiting{opacity:1;transform:none}
+  /* El carrusel sigue girando, con un fundido en lugar de deslizarse. */
+  .kids img,.kids img.out{visibility:visible;transform:none;opacity:0;transition:opacity .8s ease!important}
+  .kids img.on{transform:none;opacity:1;transition:opacity .8s ease!important}
 }
