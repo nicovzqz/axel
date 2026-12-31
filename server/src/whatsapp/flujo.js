@@ -63,15 +63,16 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
 
   /* ---------- Precios y promos (mismas reglas que assets/app.js) ---------- */
   const hoyAR = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Argentina/Buenos_Aires'}).format(ahora());
-  const activePromo = g => (PROMOS[g] && hoyAR() <= PROMOS[g].vence ? PROMOS[g] : null);
+  const activePromo = g => (PROMOS[g] && (!PROMOS[g].vence || hoyAR() <= PROMOS[g].vence) ? PROMOS[g] : null);
   const pesos = n => '$' + Math.round(n).toLocaleString('es-AR');
   const fecha = iso => iso.split('-').reverse().slice(0, 2).join('/');
   function precios(lista, g) {
     const d = activePromo(g) || SIN_PROMO;
+    const tresPagos = datos.tresPagosVigente(hoyAR()) ? d.tresPagos : 0;
     return {
       lista,
       efectivo: Math.round(lista * (100 - d.efectivo) / 100),
-      tresPagos: Math.round(lista * (100 - d.tresPagos) / 100),
+      tresPagos: Math.round(lista * (100 - tresPagos) / 100),
       seisPagos: Math.round(lista * (100 - SEIS_PAGOS.descuento) / 100)
     };
   }
@@ -281,7 +282,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     resumen(e) {
       const ctx = e.ctx;
       const t = totales(ctx.cart);
-      const vence = ctx.cart.map(it => activePromo(PRODUCTS[it.id].promo)).filter(Boolean).map(p => p.vence).sort();
+      const vence = ctx.cart.map(it => activePromo(PRODUCTS[it.id].promo)).map(p => p && p.vence).filter(Boolean).sort();
       if (!ctx.contado) { e.intentos.push(ahora().getTime()); ctx.contado = true; }
       registrar(lead(e, 'presupuesto', datosPresupuesto(ctx)));
       const items = ctx.cart.map(it => {
@@ -293,7 +294,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
           `🧾 *TU PRESUPUESTO*\n🏫 ${SCHOOLS[ctx.sel.colegio]}${ctx.sel.nivel ? '\n🎒 ' + ctx.sel.nivel : ''}`,
           items.join('\n\n'),
           `${RAYA}\n💵 *EFECTIVO O TRANSFERENCIA*\n*${pesos(t.efectivo)}*${t.lista > t.efectivo ? `\n🎉 Ahorrás ${pesos(t.lista - t.efectivo)}` : ''}`,
-          `💳 *TARJETA*\n3 pagos de ${pesos(t.tresPagos / 3)} (total ${pesos(t.tresPagos)})\n6 pagos de ${pesos(t.seisPagos / 6)} (total ${pesos(t.seisPagos)})`,
+          `💳 *TARJETA*\n3 pagos de ${pesos(t.tresPagos / 3)} (total ${pesos(t.tresPagos)})\n6 pagos de ${pesos(t.seisPagos / 6)} (total ${pesos(t.seisPagos)})\n🗓️ ${datos.notaTresPagos(hoyAR())}`,
           (vence.length ? `⏳ Promoción válida hasta el ${fecha(vence[0])}.\n` : '') + '📦 Te confirmamos si hay stock al reservar.'
         ].join('\n\n')),
         botones('¿Cómo seguimos?', '👇 *Tocá un botón*', [{id: 'r:reservar', titulo: '📦 Reservar'}, OTRA, {id: 'r:cambiar', titulo: '✏️ Cambiar algo'}])
@@ -320,8 +321,10 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     colegios: () => [botones('Nuestros colegios', `🏫 Hacemos los uniformes de:\n\n${COLEGIOS.map(([id]) => '▫️ ' + SCHOOLS[id]).join('\n')}`, [{id: 'm:presupuesto', titulo: '💲 Ver precios'}, PERSONA, MENU])],
     promos() {
       const live = PROMO_ORDER.filter(activePromo).map(g => PROMOS[g]);
+      const tres = datos.tresPagosVigente(hoyAR());
       const cuerpo = live.length
-        ? live.map(p => `🎉 *${p.nombre}*\n💵 *${p.efectivo}% menos* en efectivo o transferencia${p.tresPagos ? `\n💳 ${p.tresPagos}% menos en 3 pagos` : ''}\n⏳ Hasta el ${fecha(p.vence)}`).join('\n\n')
+        ? live.map(p => `🎉 *${p.nombre}*\n💵 *${p.efectivo}% menos* en efectivo o transferencia${tres ? `\n💳 *${p.tresPagos}% menos* en 3 pagos` : ''}\n💳 *${SEIS_PAGOS.descuento}% menos* en 6 pagos${p.vence ? `\n⏳ Hasta el ${fecha(p.vence)}` : ''}`).join('\n\n') +
+          `\n\n✅ Efectivo, transferencia y 6 pagos: todos los días.\n🗓️ ${datos.notaTresPagos(hoyAR())}`
         : `💵 *${SIN_PROMO.efectivo}% menos* pagando en efectivo o por transferencia.`;
       return [botones('Promociones', `${cuerpo}\n\n📣 Más novedades en nuestro Instagram: instagram.com/uniformescolegialesm`, [{id: 'm:presupuesto', titulo: '💲 Ver precios'}, PERSONA, MENU])];
     },

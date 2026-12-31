@@ -615,7 +615,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1355,7 +1355,7 @@ window.LISTA = {
    "tipo": "Reglamentaria",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1591,7 +1591,7 @@ window.LISTA = {
    "tipo": "Antitranspirante",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1706,7 +1706,7 @@ window.LISTA = {
    "tipo": "Remera o musculosa",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1758,7 +1758,7 @@ window.LISTA = {
    "tipo": "Gimnasia",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1876,7 +1876,7 @@ window.LISTA = {
    "tipo": "Básquet",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1916,7 +1916,7 @@ window.LISTA = {
    "tipo": "Mujer",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -1952,7 +1952,7 @@ window.LISTA = {
    "tipo": "Standard",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "cjh"
    ],
@@ -2469,7 +2469,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -2715,7 +2715,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -2870,7 +2870,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -3184,7 +3184,7 @@ window.LISTA = {
    "tipo": "Gris sarga de inta",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "C",
+   "promo": "A",
    "colegios": [
     "ib"
    ],
@@ -3749,7 +3749,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -3988,7 +3988,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -4111,7 +4111,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -4357,7 +4357,7 @@ window.LISTA = {
    "tipo": "Manga larga",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -4458,7 +4458,7 @@ window.LISTA = {
    "tipo": "Negro de hombre",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -4512,7 +4512,7 @@ window.LISTA = {
    "tipo": "Negro de mujer",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -4566,7 +4566,7 @@ window.LISTA = {
    "tipo": "Rústico",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ib"
    ],
@@ -5073,7 +5073,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "sj"
    ],
@@ -5196,7 +5196,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "sj"
    ],
@@ -5856,7 +5856,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "sj"
    ],
@@ -5991,7 +5991,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "sj"
    ],
@@ -6101,7 +6101,7 @@ window.LISTA = {
    "tipo": "Piqué doble",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "sj"
    ],
@@ -6161,7 +6161,7 @@ window.LISTA = {
    "tipo": "Rústico",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "sj"
    ],
@@ -6665,7 +6665,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "lm"
    ],
@@ -6788,7 +6788,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "lm"
    ],
@@ -7470,7 +7470,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "lm"
    ],
@@ -7822,7 +7822,7 @@ window.LISTA = {
    "tipo": "Jersey bordada",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "lm"
    ],
@@ -7938,7 +7938,7 @@ window.LISTA = {
    "tipo": "Piqué estampada",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "lm"
    ],
@@ -8045,7 +8045,7 @@ window.LISTA = {
    "tipo": "Rústico",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "lm"
    ],
@@ -8752,7 +8752,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "isa"
    ],
@@ -9032,7 +9032,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "isa"
    ],
@@ -9725,7 +9725,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "isa"
    ],
@@ -9953,7 +9953,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "isa"
    ],
@@ -10068,7 +10068,7 @@ window.LISTA = {
    "tipo": "Gimnasia",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "isa"
    ],
@@ -10406,7 +10406,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "rd"
    ],
@@ -10923,7 +10923,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "rd"
    ],
@@ -10993,7 +10993,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "rd"
    ],
@@ -11103,7 +11103,7 @@ window.LISTA = {
    "tipo": "Rústico",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "rd"
    ],
@@ -11462,7 +11462,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "jn"
    ],
@@ -11504,7 +11504,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "jn"
    ],
@@ -11542,7 +11542,7 @@ window.LISTA = {
    "tipo": "Rústico",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "jn"
    ],
@@ -11796,7 +11796,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -11941,7 +11941,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12531,7 +12531,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12582,7 +12582,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12637,7 +12637,7 @@ window.LISTA = {
    "tipo": "Antitranspirante",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12692,7 +12692,7 @@ window.LISTA = {
    "tipo": "Básquet",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12762,7 +12762,7 @@ window.LISTA = {
    "tipo": "Microfibra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12801,7 +12801,7 @@ window.LISTA = {
    "tipo": "Gimnasia",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -12852,7 +12852,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "ijh"
    ],
@@ -13257,7 +13257,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -13466,7 +13466,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -14255,7 +14255,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -14360,7 +14360,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -14465,7 +14465,7 @@ window.LISTA = {
    "tipo": "Antitranspirante",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -14570,7 +14570,7 @@ window.LISTA = {
    "tipo": "Microfibra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -14650,7 +14650,7 @@ window.LISTA = {
    "tipo": "Gimnasia",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -14761,7 +14761,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "aguer"
    ],
@@ -15000,7 +15000,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15108,7 +15108,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15458,7 +15458,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15508,7 +15508,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15562,7 +15562,7 @@ window.LISTA = {
    "tipo": "Antitranspirante",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15616,7 +15616,7 @@ window.LISTA = {
    "tipo": "Básquet",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15650,7 +15650,7 @@ window.LISTA = {
    "tipo": "Gimnasia",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "prof"
    ],
@@ -15956,7 +15956,7 @@ window.LISTA = {
    "tipo": "Algodón y lycra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "jb"
    ],
@@ -15994,7 +15994,7 @@ window.LISTA = {
    "tipo": "Antitranspirante",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "jb"
    ],
@@ -16036,7 +16036,7 @@ window.LISTA = {
    "tipo": "Rústico",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "jb"
    ],
@@ -16540,7 +16540,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "el"
    ],
@@ -16699,7 +16699,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "el"
    ],
@@ -17554,7 +17554,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "el"
    ],
@@ -17669,7 +17669,7 @@ window.LISTA = {
    "tipo": "Microfibra",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "el"
    ],
@@ -18461,7 +18461,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "as"
    ],
@@ -18578,7 +18578,7 @@ window.LISTA = {
    "tipo": "",
    "linea": "Premium",
    "categoria": "Pantalones y equipos",
-   "promo": "A",
+   "promo": "C",
    "colegios": [
     "as"
    ],
@@ -19141,7 +19141,7 @@ window.LISTA = {
    "tipo": "Gabardina",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "as"
    ],
@@ -19227,7 +19227,7 @@ window.LISTA = {
    "tipo": "Doble piqué",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "as"
    ],
@@ -19350,7 +19350,7 @@ window.LISTA = {
    "tipo": "Jersey",
    "linea": "Premium",
    "categoria": "Remeras y chombas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "as"
    ],
@@ -19596,7 +19596,7 @@ window.LISTA = {
    "tipo": "Gabardina",
    "linea": "Premium",
    "categoria": "Polleras, shorts y bermudas",
-   "promo": "B",
+   "promo": "C",
    "colegios": [
     "as"
    ],

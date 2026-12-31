@@ -104,8 +104,9 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
 - Línea: la calidad. Premium, Clásica o vacío. Columnas de talle = precio de lista (vacío = no viene en ese talle).
 - Después: `python scripts/lista_web.py lista_web.csv`, subir los cambios y Render se actualiza solo.
 
-**Promociones** — `PROMOS` en `assets/comercial.js` (porcentajes y fecha de vencimiento).
-Al vencer, cada promo deja de mostrarse y se aplica el 20% habitual en efectivo.
+**Promociones** — `assets/comercial.js` (sitio, PDF y los dos bots). `PROMOS`: A = pantalón, buzo y campera Premium;
+C = todo lo demás. Sin `vence`, valen siempre. `TRES_PAGOS`: el descuento en 3 pagos vale solo ciertos días y hasta una
+fecha; si no queda ningún día, 3 pagos va a precio de lista.
 
 **Publicar** — `git push` a `main`: Render vuelve a desplegar el sitio y la API.
 Cambiar el número `?v=…` de `index.html` cuando cambian los archivos de `assets/`.
@@ -129,13 +130,15 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 - [x] **31/12/2026:** página con las imágenes de Axel (carpeta `imagenes/`, no se sube): logo, portada con fotos,
       boceto → taller → prenda, líneas Premium y Clásica, local de ayer y de hoy. Versiones livianas en `assets/img/`.
 - [ ] Confirmar que hay permiso para publicar las fotos de los chicos y el pie de la foto antigua (Casa Macri).
-- [ ] Hoja13 dice efectivo 30% off, 3 pagos 10% off y 6 pagos a precio de lista: confirmar con Axel si
-      es la nueva condición (hoy el sitio aplica 20% en efectivo).
+- [x] **31/12/2026:** promociones de `Promociones_Uniformes_M_final2026.xlsx` cargadas (45/35% efectivo y transferencia,
+      25/20% en 3 pagos, 5% en 6 pagos).
+- [ ] **Días con descuento en 3 pagos de 2027:** cuando Axel los confirme, completar `TRES_PAGOS` en `assets/comercial.js`.
+- [ ] Confirmar con Axel si el Equipo de gimnasia Premium lleva 45% (el Excel no lo nombra: hoy 35%).
 - [ ] **Evitar que Supabase pause la base** (pasa tras 7 días sin uso y deja la API caída, como entre el 21/11 y
       el 15/12/2026): crear un monitor de UptimeRobot a `https://uniformes-m-api.onrender.com/api/salud`.
       El workflow `.github/workflows/mantener-activo.yml` ya está, pero GitHub no lo corre por un problema de
       facturación de la cuenta.
-- [ ] Confirmar condición de **6 pagos** y el link del **canal** (hoy apunta a Instagram).
+- [ ] Confirmar el link del **canal** (hoy apunta a Instagram).
 - [x] **Bot de WhatsApp funcionando** (20/11/2026) con el número de prueba de Meta (+1 555-155-5704) y el celular
       de Nico como destinatario. App de Meta "Uniformes M Bot" (publicada), portfolio "Uniformes M" (sin verificar),
       usuario del sistema "Uniformes M Bot" con token sin vencimiento. Paso a paso en DESPLIEGUE.md, sección 5.

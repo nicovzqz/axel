@@ -19,8 +19,8 @@ Formato (una fila por prenda y por colegio):
 - Una columna por talle con el PRECIO DE LISTA. Vacío = no viene en ese talle.
   Accesorios con un solo precio: columna "Único".
 
-La promoción de cada prenda se deduce sola: Premium de pantalón, buzo, campera o equipo → grupo A;
-Premium de remera, chomba, short o pollera pantalón → grupo B; el resto → grupo C (ver PROMOS en app.js).
+La promoción de cada prenda se deduce sola: Premium de pantalón, buzo o campera → grupo A;
+el resto → grupo C (ver PROMOS en assets/comercial.js).
 
 Uso:
     python scripts/lista_web.py lista_web.xlsx        (o lista_web.csv)
@@ -118,15 +118,8 @@ def grupo(prenda, modelo):
     return prenda
 
 
-def promo(prenda, modelo, linea):
-    if linea != 'Premium':
-        return 'C'
-    n, m = norm(prenda), norm(modelo)
-    if n.startswith(('remera', 'chomba', 'short')) or (n.startswith('pollera') and m.startswith('pantalon')):
-        return 'B'
-    if grupo(prenda, modelo) != 'Pantalón de vestir' and n.startswith(('pantalon', 'buzo', 'campera', 'equipo')):
-        return 'A'
-    return 'C'
+def promo(prenda, linea):
+    return 'A' if linea == 'Premium' and norm(prenda).startswith(('pantalon', 'buzo', 'campera')) else 'C'
 
 
 def precio(v):
@@ -228,7 +221,7 @@ def build(path):
                 # "Campera de abrigo" y "Equipo de gimnasia" ya lo dicen todo.
                 'tipo': '' if grupo(prenda, modelo) in ('Campera de abrigo', 'Equipo de gimnasia')
                 else str(r.get('Tipo') or '').strip() or tipo_de(prenda, modelo),
-                'linea': linea, 'categoria': categoria(prenda), 'promo': promo(prenda, modelo, linea),
+                'linea': linea, 'categoria': categoria(prenda), 'promo': promo(prenda, linea),
                 'colegios': [col], 'talles': {},
             }
         elif not g['detalle']:

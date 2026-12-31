@@ -3,7 +3,8 @@
 
 /* Promociones, formas de pago y WhatsApp del local: se editan en assets/comercial.js
    (los usa también el bot de WhatsApp). */
-const {PROMOS, PROMO_ORDER, SIN_PROMO, SEIS_PAGOS, WHATSAPP} = window.COMERCIAL;
+const COMERCIAL = window.COMERCIAL;
+const {PROMOS, PROMO_ORDER, SIN_PROMO, SEIS_PAGOS, WHATSAPP} = COMERCIAL;
 
 /* Armador de presupuesto en la página: oculto por ahora (pedido de Axel), el presupuesto
    se pide por el asistente, que termina en WhatsApp. Poné true para volver a mostrarlo. */
@@ -26,17 +27,18 @@ function today() {
   const d = new Date();
   return new Date(d.getFullYear(), d.getMonth(), d.getDate());
 }
+const isoDay = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 function parseDay(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   return new Date(y, m - 1, d);
 }
 function activePromo(group, on = today()) {
   const p = PROMOS[group];
-  return p && on <= parseDay(p.vence) ? p : null;
+  return p && (!p.vence || on <= parseDay(p.vence)) ? p : null;
 }
-function discounts(group, on) {
+function discounts(group, on = today()) {
   const p = activePromo(group, on);
-  return p ? {efectivo: p.efectivo, tresPagos: p.tresPagos, promo: p} : {...SIN_PROMO, promo: null};
+  return p ? {efectivo: p.efectivo, tresPagos: COMERCIAL.tresPagosVigente(isoDay(on)) ? p.tresPagos : 0, promo: p} : {...SIN_PROMO, promo: null};
 }
 /* Precio unitario redondeado para cada forma de pago. */
 function prices(lista, group, on) {
@@ -53,17 +55,18 @@ const shortDate = iso => { const [, m, d] = iso.split('-'); return `${d}/${m}`; 
 /* Tabla de promos en el orden de PROMO_ORDER. Las vencidas no se muestran. */
 function renderPromoBar() {
   const live = PROMO_ORDER.filter(g => activePromo(g)).map(g => PROMOS[g]);
+  const tres = COMERCIAL.tresPagosVigente(isoDay(today()));
   $('promo-bar').hidden = !live.length;
   $('promo-bar').innerHTML = `<table>
     <caption>Promociones vigentes</caption>
-    <thead><tr><th scope="col">Productos</th><th scope="col">Efectivo / transf.</th><th scope="col">3 pagos</th><th scope="col">Vence</th></tr></thead>
+    <thead><tr><th scope="col">Productos</th><th scope="col">Efectivo / transf.</th><th scope="col">3 pagos</th><th scope="col">6 pagos</th></tr></thead>
     <tbody>${live.map(p => `<tr>
       <th scope="row">${p.nombre}</th>
       <td data-label="Efectivo / transf."><b>${p.efectivo}% OFF</b></td>
-      <td data-label="3 pagos">${p.tresPagos ? `<b>${p.tresPagos}% OFF</b>` : '<span aria-label="Sin descuento">—</span>'}</td>
-      <td data-label="Vence">${shortDate(p.vence)}</td>
+      <td data-label="3 pagos">${tres && p.tresPagos ? `<b>${p.tresPagos}% OFF</b>` : '<span aria-label="Sin descuento">—</span>'}</td>
+      <td data-label="6 pagos"><b>${SEIS_PAGOS.descuento}% OFF</b></td>
     </tr>`).join('')}</tbody>
-  </table>`;
+  </table><p class="fine">Efectivo, transferencia y 6 pagos: todos los días. ${COMERCIAL.notaTresPagos(isoDay(today()))}</p>`;
 }
 
 /* ---------- Colegios (lista del diseño) ---------- */
@@ -101,7 +104,7 @@ const state = {school: '', items: [], nombre: ''};
 
 function lineaTag(p) {
   if (p.linea === 'Clásica') return '<span class="tag clasica">Clásica</span>';
-  if (p.linea === 'Premium' && p.promo !== 'C') return '<span class="tag premium">Premium</span>';
+  if (p.linea === 'Premium') return '<span class="tag premium">Premium</span>';
   return '';
 }
 function esc(s) {
@@ -214,7 +217,7 @@ function renderCart() {
   $('t-ef-save').textContent = t.lista > t.efectivo ? `Ahorrás ${pesos(t.lista - t.efectivo)}` : '';
   $('t-3p-save').textContent = t.lista > t.tresPagos ? `Ahorrás ${pesos(t.lista - t.tresPagos)} · 3 pagos de ${pesos(t.tresPagos / 3)}` : `3 pagos de ${pesos(t.tresPagos / 3)}`;
 
-  const groups = [...new Set(items.map(it => PRODUCTS[it.id].promo))].map(g => activePromo(g)).filter(Boolean);
+  const groups = [...new Set(items.map(it => PRODUCTS[it.id].promo))].map(g => activePromo(g)).filter(g => g && g.vence);
   const vence = groups.length ? 'Promociones válidas hasta el ' + [...new Set(groups.map(g => shortDate(g.vence)))].join(' y el ') + '. ' : '';
   const f = LISTA.fuente.fecha ? LISTA.fuente.fecha.split('-').reverse().join('/') : '';
   $('fine').textContent = `${vence}Precios de la lista actualizada al ${f}. Presupuesto orientativo: confirmamos precios y stock en el local.`;
