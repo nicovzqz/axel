@@ -72,7 +72,7 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
 | `assets/app.js` | Lógica de la página y `MOSTRAR_ARMADOR`. |
 | `assets/comercial.js` | **Promociones**, formas de pago, WhatsApp y datos del local (web y bot de WhatsApp). |
 | `server/src/whatsapp/` | Bot de WhatsApp: `flujo.js` (conversación), `meta.js` (API de Meta), `datos.js`. |
-| `assets/bot.js` | Chat: menú, flujo de presupuesto, preguntas por colegio, límite de intentos, envío a la API. |
+| `assets/bot.js` | Chat: menú, flujo de presupuesto, preguntas en el orden de la lista, límite de intentos, envío a la API. |
 | `privacidad.html` | Política de privacidad (la exige Meta para publicar la app). |
 | `assets/pdf.js` | PDF del presupuesto (jsPDF desde cdnjs). |
 | `assets/config.js` | Dirección de la API para el sitio publicado. |
@@ -89,7 +89,7 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
 
 **Precios y niveles** — `lista_web.csv`, una fila por prenda y por colegio:
 
-`Colegio | Nivel | Prenda | Modelo | Línea | Detalle | 1 | 2 | … | 50 | S | M | L | XL | XXL | XXXL | XXXXL | Único`
+`Colegio | Nivel | Prenda | Modelo | Tipo | Línea | Detalle | 1 | 2 | … | 50 | S | M | L | XL | XXL | XXXL | XXXXL | Único`
 
 - Nivel: Jardín, Primaria, Secundaria o Profesorado (varios con coma). Vacío = todos los niveles.
   Si los talles cambian según el nivel, una fila por nivel con sus talles (mismo Colegio, Prenda, Modelo
@@ -98,7 +98,9 @@ Clientes: Supabase → proyecto `uniformes-m` → **Table Editor → `leads`** (
   pasa los niveles por talle a `lista_web.csv` (solo donde los precios coinciden; avisa lo que saltea).
 - Lista final de Axel (`listapreciosfinaldiciembre31122026.xlsx`, no se sube): `python scripts/importar_final.py EXCEL --forzar`
   carga precios, talles y niveles de los 13 colegios. Sin `--forzar` muestra los cambios y avisa lo que saltea.
-- Línea: Premium, Clásica o vacío. Columnas de talle = precio de lista (vacío = no viene en ese talle).
+- Tipo: lo que los chats preguntan después de la prenda ("Fino", "Doble piqué"); vacío = el Modelo. Dos prendas del
+  mismo colegio no pueden repetir prenda + tipo + línea (`lista_web.py` avisa).
+- Línea: la calidad. Premium, Clásica o vacío. Columnas de talle = precio de lista (vacío = no viene en ese talle).
 - Después: `python scripts/lista_web.py lista_web.csv`, subir los cambios y Render se actualiza solo.
 
 **Promociones** — `PROMOS` en `assets/comercial.js` (porcentajes y fecha de vencimiento).
@@ -135,8 +137,11 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 - [x] **15/12/2026:** talles por nivel desde la tabla automatizada de Axel (CJH e IJH), base de Supabase
       restaurada tras pausarse por inactividad, un segundo celular autorizado para probar el bot (quedan 3 de 5)
       y nuevo estilo con emojis en el bot de WhatsApp y en el chat del sitio.
-- [ ] En el chat del sitio, escribir "no sé" en la pregunta del talle deriva a atención personalizada
-      (en WhatsApp funciona); habría que aceptarlo como el botón "No sé el talle".
+- [x] **31/12/2026:** los dos chats preguntan en el orden del Excel (colegio, nivel, prenda, tipo, calidad, talle,
+      cantidad, total); ya no se pregunta el año. WhatsApp se rehízo para personas mayores: una pregunta por
+      mensaje, "Paso N de 6", opciones numeradas que se contestan con botón, número o palabra. No pide el nombre
+      (usa el del perfil). El sitio pide nombre y teléfono recién antes del total. Si cambia la forma del estado
+      guardado en `flujo.js`, subir `VERSION`: las conversaciones viejas empiezan de cero.
 - [ ] **Cambiar el token de WhatsApp y el App Secret** (se compartieron en el chat): revocar/generar token en
       Usuarios del sistema y restablecer la clave en Configuración → Básica; actualizar Render.
 - [ ] Pasar el bot a los números reales del local: agregar el número en WhatsApp Manager, verificar la empresa,

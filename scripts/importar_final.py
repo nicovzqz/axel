@@ -5,7 +5,8 @@ tipo, calidad, talle (letra, T normalizado, T original) y precio de lista. Este 
 
 1. Junta las filas seguidas de la misma prenda en un bloque y lo reparte entre los colegios marcados.
 2. Reconoce a qué prenda de lista_web.csv corresponde cada bloque (mismo tipo y más precios iguales;
-   NOMBRES resuelve las prendas nuevas o ambiguas). El nombre, la línea y el detalle quedan como en la web.
+   NOMBRES resuelve las prendas nuevas o ambiguas). El nombre y el detalle quedan como en la web;
+   el tipo y la calidad (Línea) salen del Excel.
 3. Reemplaza talles, precios y niveles por los del Excel, una fila por nivel.
 
 Una prenda de la web que no está en el Excel queda igual, salvo las de QUITAR. Todo se informa.
@@ -55,6 +56,36 @@ NOMBRES['ib', 'short', ''] = ('Short', 'hombre negro secundaria', 'Premium', '')
 RENOMBRAR = {('lm', 'pollera', 'primaria'): 'escocesa', ('el', 'short', 'primaria'): 'microfibra', ('aguer', 'short', 'primaria'): 'microfibra'}
 # El Excel marca estas prendas para los colegios con los que comparte lista, pero no para este.
 QUITAR = {('jn', 'chomba', ''), ('jn', 'chomba', 'algodon poliester'), ('prof', 'pollera', 'escocesa')}
+
+CALIDAD = {'premium': 'Premium', 'clasico': 'Clásica', 'clasica': 'Clásica', 'calsica': 'Clásica'}
+# Tipo del Excel, escrito para que lo lea el cliente.
+TIPO = {
+    'fino/grueso': 'Fino / grueso', 'super fino': 'Súper fino', 'termico/frisado': 'Térmico frisado',
+    'doble pique': 'Doble piqué', 'pique': 'Piqué', 'pirque': 'Piqué', 'basquet': 'Básquet', 'rustico': 'Rústico',
+    'algodon/lycra': 'Algodón y lycra', 'nueva': 'Algodón y lycra', 'nuevo': 'Gimnasia', 'doblre frisa capucha': 'Doble frisa con capucha',
+    'polar antipilig': 'Polar', 'polar antipiling': 'Polar', 'jersey/bordada': 'Jersey bordada', 'pirque/estampada': 'Piqué estampada',
+    'sarga inta': 'Gris sarga', 'vestir/gris': 'Gris de vestir', 'tablas/kilt': 'Kilt con tablas', 'cuadritos': 'A cuadritos',
+}
+# Donde el Excel repite el tipo o lo deja vacío: (colegio o '', prenda, modelo de la web) -> tipo.
+TIPO_WEB = {
+    ('', 'campera', 'de gimnasia (deportivo)'): 'Frisada deportiva',
+    ('', 'campera', 'de gimnasia (wewenil con microfibra y lycra)'): 'Frisada wewenil',
+    ('', 'campera', 'abrigo'): 'De abrigo',
+    ('', 'pantalon', 'grueso achupinado'): 'Grueso',
+    ('', 'pantalon', 'gris sarga de inta'): 'Gris sarga de inta',
+    ('', 'remera', 'manga larga'): 'Manga larga',
+    ('', 'short', 'hombre negro secundaria'): 'Negro de hombre',
+    ('', 'short', 'mujer negro secundaria'): 'Negro de mujer',
+    ('', 'short', 'rustico'): 'Rústico',
+    ('isa', 'short', ''): 'Gimnasia',
+}
+
+
+def tipo_cliente(c, prenda, modelo, tipo):
+    k = (norm(prenda), norm(modelo))
+    t = TIPO_WEB.get((c, *k)) or TIPO_WEB.get(('', *k)) or TIPO.get(tipo, tipo)
+    return t[:1].upper() + t[1:]
+
 
 # Bloques que no se cargan (por su primera fila) y por qué.
 SALTEAR = {
@@ -160,7 +191,7 @@ def main():
             donde = f'{c} fila {fs[0]["r"]} {prenda} {tipo} {cal}'
             if (c, prenda, tipo) in NOMBRES:
                 p, m, li, det = NOMBRES[c, prenda, tipo]
-                k = (c, norm(p), norm(m), li)
+                k = next((x for x in web if x[:3] == (c, norm(p), norm(m))), (c, norm(p), norm(m), li))
                 if k not in web:
                     web[k] = {'f': {'Colegio': COLEGIOS[c], 'Prenda': p, 'Modelo': m, 'Línea': li, 'Detalle': det}, 'filas': [], 'p': {}}
                     orden.append(k)
@@ -180,6 +211,11 @@ def main():
                     continue
                 k = cands[0][4]
             tt = nuevo.setdefault(k, {'donde': donde, 't': OrderedDict()})['t']
+            w = web[k]['f']
+            w['Tipo'] = tipo_cliente(c, w['Prenda'], w['Modelo'], tipo)
+            if cal in CALIDAD and w['Línea'] != CALIDAD[cal]:
+                avisos.append(f'{donde}: calidad {w["Línea"] or "vacía"} -> {CALIDAD[cal]}')
+                w['Línea'] = CALIDAD[cal]
             for f in fs:
                 p = round(f['p']) if f['p'] else web[k]['p'].get(f['t'])
                 if not f['p']:

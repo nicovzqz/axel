@@ -277,11 +277,6 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
 .bot-table.ticket tfoot tr.total th,.bot-table.ticket tfoot tr.total td{border-top:2px solid var(--navy)}
 .bot-table.ticket tfoot tr.total td{font:normal 22px Georgia;color:var(--red)}
 .bot-msg.wide{max-width:100%;align-self:stretch}
-.bot-table.por-linea td{font-size:13px;padding-left:8px}
-.bot-table.por-linea thead th{padding-left:8px}
-.bot-promos{list-style:none;margin:6px 0 4px;padding:0;display:grid;gap:8px;font-size:13px;line-height:1.45}
-.bot-promos small{color:var(--muted)}
-.bot-promos b{font-weight:700}
 .bot-table.promo td{font:normal 18px Georgia;color:var(--red)}
 .bot-table.promo tbody th{font-weight:600;font-size:13px}
 
@@ -297,14 +292,6 @@ dialog button.close{float:right;background:none;border:none;font-size:24px}
 .bot-chips.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:6px;max-height:172px;overflow-y:auto}
 .bot-chips.grid button{padding:9px 4px;text-align:center}
 /* Oferta de prendas: el llamado a armar el presupuesto tiene que destacarse. */
-.bot-msg .bot-cta{margin:14px -15px -12px;padding:16px 15px 16px;background:var(--navy);color:#fff;display:grid;gap:4px;position:relative}
-.bot-msg .bot-cta.small{margin:-12px -15px}
-.bot-cta span{font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700;color:#f3a79f}
-.bot-cta strong{font:normal 23px/1.15 Georgia}
-.bot-cta.small strong{font-size:19px}
-.bot-cta small{font-size:13.5px;color:#d5dde6;line-height:1.45;padding-right:28px}
-.bot-cta::after{content:'↓';position:absolute;right:16px;bottom:13px;font-size:20px;color:#f3a79f;animation:nudge 1.4s ease-in-out infinite}
-@keyframes nudge{50%{transform:translateY(4px)}}
 .bot-chips.offer{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;max-height:min(240px,34vh);overflow-y:auto;padding-top:6px}
 .bot-chips.offer button{padding:13px 8px;font-size:15px;font-weight:700;border:2px solid var(--navy);text-align:center;animation:rise .35s cubic-bezier(.2,.7,.2,1) both}
 .bot-chips.offer button:nth-child(n+4){animation-delay:.05s}

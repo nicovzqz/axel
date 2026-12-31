@@ -42,14 +42,25 @@ function extraerMensajes(body) {
 function aFormatoMeta(para, msg) {
   const base = {messaging_product: 'whatsapp', recipient_type: 'individual', to: para};
   if (msg.tipo === 'texto') return {...base, type: 'text', text: {body: msg.texto.slice(0, 4096), preview_url: true}};
+  const marco = {
+    header: msg.encabezado ? {type: 'text', text: msg.encabezado.slice(0, 60)} : undefined,
+    body: {text: msg.texto.slice(0, 1024)},
+    footer: msg.pie ? {text: msg.pie.slice(0, 60)} : undefined
+  };
   if (msg.tipo === 'botones') {
     return {...base, type: 'interactive', interactive: {
-      type: 'button', body: {text: msg.texto.slice(0, 1024)}, footer: msg.pie ? {text: msg.pie.slice(0, 60)} : undefined,
+      type: 'button', ...marco,
       action: {buttons: msg.botones.map(b => ({type: 'reply', reply: {id: b.id, title: b.titulo.slice(0, 20)}}))}
     }};
   }
+  if (msg.tipo === 'enlace') {
+    return {...base, type: 'interactive', interactive: {
+      type: 'cta_url', ...marco,
+      action: {name: 'cta_url', parameters: {display_text: msg.boton.slice(0, 20), url: msg.url}}
+    }};
+  }
   return {...base, type: 'interactive', interactive: {
-    type: 'list', body: {text: msg.texto.slice(0, 1024)}, footer: msg.pie ? {text: msg.pie.slice(0, 60)} : undefined,
+    type: 'list', ...marco,
     action: {button: (msg.boton || 'Ver opciones').slice(0, 20), sections: [{title: 'Opciones', rows: msg.filas.map(f => ({
       id: f.id, title: f.titulo.slice(0, 24), ...(f.descripcion ? {description: f.descripcion.slice(0, 72)} : {})
     }))}]}
@@ -90,6 +101,11 @@ async function enviar(para, mensajes) {
         if (r.ok) { formatoQueAnda.set(para, otro); break; }
         if (!r.texto.includes('131030')) break;
       }
+    }
+    /* Si Meta no acepta el botón con link, va el mismo mensaje con el link escrito. */
+    if (!r.ok && msg.tipo === 'enlace') {
+      console.error(`WhatsApp no aceptó el botón con link (${r.status}):`, r.texto.slice(0, 300));
+      r = await postear(aFormatoMeta(formatoQueAnda.get(para) || para, {tipo: 'texto', texto: `*${msg.encabezado}*\n\n${msg.texto.replace('Tocá el botón de abajo', 'Tocá el link de abajo')}\n\n👉 ${msg.url}`}));
     }
     if (!r.ok) {
       console.error(`WhatsApp no aceptó el mensaje (${r.status}):`, r.texto.slice(0, 500));

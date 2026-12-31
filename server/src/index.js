@@ -225,12 +225,9 @@ app.post('/api/whatsapp/webhook', (req, res) => {
 });
 
 async function atender(m) {
-  if (m.entrada.tipo === 'otro') {
-    return meta.enviar(m.de, [{tipo: 'texto', texto: 'Por ahora solo puedo leer mensajes de texto. Escribí *menú* para ver las opciones.'}]);
-  }
   // El estado de cada conversación se guarda en la base: sobrevive a que Render duerma la API.
   const {rows} = await pool.query('SELECT estado FROM wa_conversaciones WHERE telefono = $1', [m.de]);
-  const {estado, mensajes} = flujo.procesar(rows[0] && rows[0].estado, m.entrada, {telefono: m.de});
+  const {estado, mensajes} = flujo.procesar(rows[0] && rows[0].estado, m.entrada, {telefono: m.de, nombre: m.perfil});
   await pool.query(`INSERT INTO wa_conversaciones (telefono, estado) VALUES ($1, $2)
     ON CONFLICT (telefono) DO UPDATE SET estado = EXCLUDED.estado, actualizado = now()`, [m.de, JSON.stringify(estado)]);
   await meta.enviar(m.de, mensajes);

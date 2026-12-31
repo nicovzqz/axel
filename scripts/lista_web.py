@@ -2,7 +2,7 @@
 
 Formato (una fila por prenda y por colegio):
 
-    Colegio | Nivel | Prenda | Modelo | Línea | Detalle | 1 | 2 | 3 | ... | XXXXL | Único
+    Colegio | Nivel | Prenda | Modelo | Tipo | Línea | Detalle | 1 | 2 | 3 | ... | XXXXL | Único
 
 - Colegio: nombre exacto de la lista COLEGIOS (una sola por fila).
 - Nivel: Jardín, Primaria, Secundaria o Profesorado. Varios, separados por coma.
@@ -13,7 +13,8 @@ Formato (una fila por prenda y por colegio):
 - Prenda: Pantalón, Buzo, Campera, Remera, Chomba, Pollera, Short, Bermuda, Calza, Equipo,
   Pullover, Chaleco, Delantal, Medias, Mochila, Morral...
 - Modelo: lo que distingue esta prenda de otras del mismo tipo ("fino achupinado").
-- Línea: Premium, Clásica o vacío (prendas sin línea, como el pantalón gris).
+- Tipo: lo que se pregunta en los chats después de la prenda ("Fino", "Doble piqué"). Vacío = el Modelo.
+- Línea: la calidad. Premium, Clásica o vacío (prendas sin línea, como el pantalón gris).
 - Detalle: tela o descripción breve (opcional).
 - Una columna por talle con el PRECIO DE LISTA. Vacío = no viene en ese talle.
   Accesorios con un solo precio: columna "Único".
@@ -51,7 +52,7 @@ COLEGIOS = {
 }
 TALLES = ['1', '2', '3', '4', '5', '6', '7', '8', '10', '12', '14', '16', '18', '20', '22', '24', '26', '28', '30',
           '36', '38', '40', '42', '44', '46', '48', '50', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL', 'XXXXL', 'Único']
-COLUMNAS = ['Colegio', 'Nivel', 'Prenda', 'Modelo', 'Línea', 'Detalle'] + TALLES
+COLUMNAS = ['Colegio', 'Nivel', 'Prenda', 'Modelo', 'Tipo', 'Línea', 'Detalle'] + TALLES
 NIVELES = {'jardin': 'Jardín', 'primaria': 'Primaria', 'secundaria': 'Secundaria', 'profesorado': 'Profesorado'}
 LINEAS = {'premium': 'Premium', 'clasica': 'Clásica'}
 
@@ -90,13 +91,40 @@ def categoria(prenda):
     return 'Pantalones y equipos'
 
 
+def tipo_de(prenda, modelo):
+    """Sin columna Tipo: el modelo, o el nombre completo en los accesorios."""
+    if norm(prenda) == 'numero':
+        return 'Vinilo ' + modelo.split(',')[-1].strip()
+    if 'tela anterior' in norm(modelo):
+        return 'Tela anterior'
+    completo = categoria(prenda) == 'Accesorios' or norm(modelo).startswith('o ')
+    t = f'{prenda} {modelo}'.strip() if completo else re.sub(r'^\((.*)\)$', r'\1', modelo)
+    return t[:1].upper() + t[1:]
+
+
+def grupo(prenda, modelo):
+    """Prenda que se elige en los chats: separa las que el Excel de Axel lista como prendas distintas."""
+    p, m = norm(prenda), norm(modelo)
+    if categoria(prenda) == 'Accesorios':
+        return 'Accesorios'
+    if p == 'pollera' and m.startswith('pantalon'):
+        return 'Pollera pantalón'
+    if p == 'campera' and m == 'abrigo':
+        return 'Campera de abrigo'
+    if p == 'equipo':
+        return 'Equipo de gimnasia'
+    if p == 'pantalon' and m.startswith(('gris ', 'de dama')):
+        return 'Pantalón de vestir'
+    return prenda
+
+
 def promo(prenda, modelo, linea):
     if linea != 'Premium':
         return 'C'
     n, m = norm(prenda), norm(modelo)
     if n.startswith(('remera', 'chomba', 'short')) or (n.startswith('pollera') and m.startswith('pantalon')):
         return 'B'
-    if n.startswith(('pantalon', 'buzo', 'campera', 'equipo')):
+    if grupo(prenda, modelo) != 'Pantalón de vestir' and n.startswith(('pantalon', 'buzo', 'campera', 'equipo')):
         return 'A'
     return 'C'
 
@@ -196,6 +224,10 @@ def build(path):
             g = grupos[clave] = {
                 'id': 'w' + hashlib.sha1('|'.join(clave).encode()).hexdigest()[:8],
                 'nombre': nombre[:1].upper() + nombre[1:], 'detalle': str(r.get('Detalle', '')).strip(),
+                'grupo': grupo(prenda, modelo),
+                # "Campera de abrigo" y "Equipo de gimnasia" ya lo dicen todo.
+                'tipo': '' if grupo(prenda, modelo) in ('Campera de abrigo', 'Equipo de gimnasia')
+                else str(r.get('Tipo') or '').strip() or tipo_de(prenda, modelo),
                 'linea': linea, 'categoria': categoria(prenda), 'promo': promo(prenda, modelo, linea),
                 'colegios': [col], 'talles': {},
             }
@@ -229,6 +261,13 @@ def build(path):
         else:
             niveles = []
         productos.append({**g, 'niveles': niveles, 'talles': talles})
+    # En los chats, colegio + prenda + tipo + calidad tiene que llevar a una sola prenda.
+    vistos = {}
+    for p in productos:
+        k = (p['colegios'][0], p['grupo'], p['tipo'], p['linea'])
+        if k in vistos:
+            avisos.append(f'{k}: "{p["nombre"]}" y "{vistos[k]}" no se distinguen; cambiar el Tipo de una')
+        vistos[k] = p['nombre']
     return productos, avisos
 
 
