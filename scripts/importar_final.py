@@ -69,19 +69,19 @@ def num(v):
 
 
 def talle(prenda, c):
-    """Talle como lo muestra la web, a partir del T normalizado (K) y el original (L)."""
+    """Talle como lo muestra la web: el número, o la letra del Excel (J) en los talles 1 a 4 de adulto."""
     k, orig = num(c.get(10)) or num(c.get(9)), num(c.get(11))
     if k <= 14:
         return str(k)
     if prenda == 'pantalon':
-        return {16: '44', 18: 'XL', 20: 'XXL', 22: 'XXXL', 24: 'XXXXL'}[k]
+        return '44' if k == 16 else str(c[9]).strip().upper()
     if orig >= 36:
         return str(orig)
     if prenda == 'pollera':
         return str(k + 20)
     if prenda in ('short', 'pullover', 'pollera pantalon'):
         return str(k)
-    return {1: 'XL', 2: 'XXL', 3: 'XXXL', 4: 'XXXXL'}[orig]
+    return str(c[9]).strip().upper()
 
 
 def bloques(path):

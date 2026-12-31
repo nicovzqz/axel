@@ -115,14 +115,13 @@ motor PostgreSQL, servidor `db`; claves en `.env`, que no se sube).
 - [ ] **Cambiar la contraseña de la base de Supabase** (se compartió en el chat) y actualizar
       `DATABASE_URL` en Render → `uniformes-m-api` → Environment.
 - [x] **31/12/2026:** lista final de Axel cargada para los 13 colegios (precios, talles y niveles).
-- [ ] Preguntarle a Axel por la lista final:
-      - Letras de los talles: el Excel dice talle 1 = M (buzos y camperas) o L (pantalones); la web muestra XL.
+- Letras de talle, como en el Excel (decidido el 31/12/2026): en buzos, camperas y chalecos 1 = M, 2 = L, 3 = XL,
+  4 = XXL; en pantalones y equipos 44 = M, 1 = L, 2 = XL, 3 = XXL, 4 = XXXL. El 44 se muestra como número y los
+  chats lo ofrecen a quien pide M. `niveles_automatizada.py` usa las letras viejas: no volver a correrlo.
+- Precios corridos de los buzos de La Merced y Storni, campera T2 de CJH y pullovers: quedan como en el Excel (decidido).
+- [ ] Falta la respuesta sobre la lista final:
       - Buzo secundaria del Ballester: precios corridos y falta el del T20 (quedó lo que había en la web).
       - Pollera pantalón algodón/lycra de Aguer e IJH: faltan los precios de los talles 44, 46 y 48.
-      - Buzo de La Merced y de Alfonsina Storni: ahora arrancan en T4 con los mismos precios corridos un talle.
-      - CJH campera menos densa T2: $85.000 y el T4 $56.939. Pullover IJH, Aguer y La Merced: el 18 sale más que el 20.
-      - Prendas de la web que no están en el Excel (equipos, calzas, delantales, pantalones de vestir, etc.): siguen iguales.
-      - Chombas de Nenelandya y pollera escocesa del Profesorado: se quitaron, el Excel no las marca.
 - [ ] Hoja13 dice efectivo 30% off, 3 pagos 10% off y 6 pagos a precio de lista: confirmar con Axel si
       es la nueva condición (hoy el sitio aplica 20% en efectivo).
 - [ ] **Evitar que Supabase pause la base** (pasa tras 7 días sin uso y deja la API caída, como entre el 21/11 y

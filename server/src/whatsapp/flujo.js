@@ -64,6 +64,8 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
     const [num, letras] = String(label).toUpperCase().split('/').map(s => s.trim());
     return letras && /^\d$/.test(num) ? letras : num;
   }
+  /* En pantalones y equipos (talles 44, L, XL...) el M es el 44. */
+  const talle44 = (ts, talle) => (talle === 'M' && ts.some(t => t.t === 'L') ? ts.find(t => t.t === '44') : undefined);
 
   /* ---------- Mensajes ---------- */
   const texto = t => ({tipo: 'texto', texto: t});
@@ -94,7 +96,7 @@ function crearFlujo(datos, {registrar = () => {}, ahora = () => new Date()} = {}
   function talleIndex(p, ctx) {
     const ts = tallesDe(p, ctx);
     if (ts.length === 1) return ts[0].ti;
-    const t = ctx.talle ? ts.find(t => tallekey(t.t) === ctx.talle) : null;
+    const t = ctx.talle ? (ts.find(t => tallekey(t.t) === ctx.talle) || talle44(ts, ctx.talle)) : null;
     return t ? t.ti : -1;
   }
   function precioEnTalle(p, ctx) {

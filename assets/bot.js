@@ -315,11 +315,13 @@
   }
 
   /* ---------- Datos ---------- */
-  /* Talles: "12/XS" se muestra como 12; "1/XL", "2/XXL"... por la letra (talles de adulto). */
+  /* Talles: "12/XS" se muestra como 12; "1/M", "2/L"... por la letra (talles de adulto). */
   function tallekey(label) {
     const [num, letras] = label.toUpperCase().split('/').map(s => s.trim());
     return letras && /^\d$/.test(num) ? letras : num;
   }
+  /* En pantalones y equipos (talles 44, L, XL...) el M es el 44. */
+  const talle44 = (ts, talle) => (talle === 'M' && ts.some(t => t.t === 'L') ? ts.find(t => t.t === '44') : undefined);
   /* Prendas del colegio y nivel elegidos (sin nivel elegido todavía: todas las del colegio). */
   function productosDelColegio() {
     return LISTA.productos.filter(p => p.colegios.includes(ctx.colegio) &&
@@ -337,7 +339,7 @@
   function talleIndex(p, talle = ctx.talle) {
     const ts = tallesDe(p);
     if (ts.length === 1) return ts[0].ti;
-    const t = talle ? ts.find(t => tallekey(t.t) === talle) : null;
+    const t = talle ? (ts.find(t => tallekey(t.t) === talle) || talle44(ts, talle)) : null;
     return t ? t.ti : -1;
   }
   function precioEnTalle(p) {

@@ -89,7 +89,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 95833,
      "n": [
       "Primaria",
@@ -97,7 +97,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 100813,
      "n": [
       "Primaria",
@@ -105,7 +105,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 105792,
      "n": [
       "Primaria",
@@ -222,6 +222,22 @@ window.LISTA = {
      ]
     },
     {
+     "t": "M",
+     "p": 75000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
+     "t": "L",
+     "p": 75000,
+     "n": [
+      "Primaria",
+      "Secundaria"
+     ]
+    },
+    {
      "t": "XL",
      "p": 75000,
      "n": [
@@ -231,22 +247,6 @@ window.LISTA = {
     },
     {
      "t": "XXL",
-     "p": 75000,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
-    },
-    {
-     "t": "XXXL",
-     "p": 75000,
-     "n": [
-      "Primaria",
-      "Secundaria"
-     ]
-    },
-    {
-     "t": "XXXXL",
      "p": 75000,
      "n": [
       "Primaria",
@@ -329,7 +329,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 105854,
      "n": [
       "Primaria",
@@ -337,7 +337,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 110906,
      "n": [
       "Primaria",
@@ -345,7 +345,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 115957,
      "n": [
       "Primaria",
@@ -353,7 +353,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 118062,
      "n": [
       "Primaria",
@@ -436,7 +436,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 67161,
      "n": [
       "Primaria",
@@ -444,7 +444,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 69205,
      "n": [
       "Primaria",
@@ -452,7 +452,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 71250,
      "n": [
       "Primaria",
@@ -460,7 +460,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 73124,
      "n": [
       "Primaria",
@@ -900,7 +900,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 74930,
      "n": [
       "Primaria",
@@ -908,7 +908,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 78222,
      "n": [
       "Primaria",
@@ -916,14 +916,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 80280,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 82337,
      "n": [
       "Secundaria"
@@ -1012,7 +1012,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 78222,
      "n": [
       "Primaria",
@@ -1020,7 +1020,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 79868,
      "n": [
       "Primaria",
@@ -1028,14 +1028,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 81926,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 87275,
      "n": [
       "Secundaria"
@@ -1124,7 +1124,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 36912,
      "n": [
       "Primaria",
@@ -1132,7 +1132,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 37446,
      "n": [
       "Primaria",
@@ -1140,7 +1140,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 38113,
      "n": [
       "Primaria",
@@ -1148,7 +1148,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 39849,
      "n": [
       "Secundaria"
@@ -1237,7 +1237,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 56351,
      "n": [
       "Primaria",
@@ -1245,7 +1245,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 58882,
      "n": [
       "Primaria",
@@ -1253,14 +1253,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 60051,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 61497,
      "n": [
       "Secundaria"
@@ -2004,19 +2004,19 @@ window.LISTA = {
      "p": 88871
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 93780
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 98688
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 103597
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 106460
     }
    ],
@@ -2127,7 +2127,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 139215,
      "n": [
       "Primaria",
@@ -2135,7 +2135,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 142489,
      "n": [
       "Primaria",
@@ -2143,7 +2143,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 145585,
      "n": [
       "Primaria",
@@ -2181,15 +2181,15 @@ window.LISTA = {
      "p": 100027
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104527
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 108944
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 113280
     }
    ],
@@ -2263,28 +2263,28 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 95033,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 99492,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 102837,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 102837,
      "n": [
       "Primaria"
@@ -2365,7 +2365,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 79294,
      "n": [
       "Primaria",
@@ -2373,7 +2373,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 82526,
      "n": [
       "Primaria",
@@ -2381,7 +2381,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 85759,
      "n": [
       "Primaria",
@@ -2832,11 +2832,11 @@ window.LISTA = {
      "p": 155952
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 163387
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 167745
     }
    ],
@@ -3004,19 +3004,19 @@ window.LISTA = {
      "p": 92661
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 97943
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 100240
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 103111
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 110576
     }
    ],
@@ -3222,21 +3222,21 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 83793,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 85475,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 87577,
      "n": [
       "Primaria"
@@ -3319,28 +3319,28 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 47768,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 48459,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 49323,
      "n": [
       "Primaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 51570,
      "n": [
       "Primaria"
@@ -3428,7 +3428,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 77354,
      "n": [
       "Primaria",
@@ -3436,7 +3436,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 80307,
      "n": [
       "Primaria",
@@ -3444,14 +3444,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 82153,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 83998,
      "n": [
       "Secundaria"
@@ -3508,19 +3508,19 @@ window.LISTA = {
      "p": 73958
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 77354
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 80307
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 82153
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 83998
     }
    ],
@@ -4679,7 +4679,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 94478,
      "n": [
       "Primaria",
@@ -4687,7 +4687,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 99387,
      "n": [
       "Primaria",
@@ -4695,7 +4695,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 104295,
      "n": [
       "Primaria",
@@ -4812,7 +4812,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104527,
      "n": [
       "Primaria",
@@ -4820,7 +4820,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 108944,
      "n": [
       "Primaria",
@@ -4828,7 +4828,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 113280,
      "n": [
       "Primaria",
@@ -4906,7 +4906,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104527,
      "n": [
       "Primaria",
@@ -4914,7 +4914,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 108944,
      "n": [
       "Primaria",
@@ -4922,7 +4922,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 113280,
      "n": [
       "Primaria",
@@ -5096,11 +5096,11 @@ window.LISTA = {
      "p": 168467
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 175978
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 181661
     }
    ],
@@ -5317,7 +5317,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 80471,
      "n": [
       "Primaria",
@@ -5325,7 +5325,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 83916,
      "n": [
       "Primaria",
@@ -5333,14 +5333,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 86070,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 88223,
      "n": [
       "Secundaria"
@@ -5554,7 +5554,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 83793,
      "n": [
       "Primaria",
@@ -5562,7 +5562,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 85476,
      "n": [
       "Primaria",
@@ -5570,7 +5570,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 87577,
      "n": [
       "Secundaria"
@@ -6223,7 +6223,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 89570,
      "n": [
       "Primaria",
@@ -6231,7 +6231,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 94478,
      "n": [
       "Primaria",
@@ -6239,7 +6239,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 99387,
      "n": [
       "Primaria",
@@ -6247,7 +6247,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 104295,
      "n": [
       "Primaria",
@@ -6364,7 +6364,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104527,
      "n": [
       "Primaria",
@@ -6372,7 +6372,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 108944,
      "n": [
       "Primaria",
@@ -6380,7 +6380,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 113280,
      "n": [
       "Primaria",
@@ -6455,7 +6455,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 68249,
      "n": [
       "Primaria",
@@ -6463,7 +6463,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 71450,
      "n": [
       "Primaria",
@@ -6471,7 +6471,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 74651,
      "n": [
       "Primaria",
@@ -6646,11 +6646,11 @@ window.LISTA = {
      "p": 168467
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 175978
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 181661
     }
    ],
@@ -6885,7 +6885,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 80471,
      "n": [
       "Primaria",
@@ -6893,7 +6893,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 83916,
      "n": [
       "Primaria",
@@ -6901,14 +6901,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 86070,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 88223,
      "n": [
       "Secundaria"
@@ -7122,7 +7122,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 83793,
      "n": [
       "Primaria",
@@ -7130,7 +7130,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 85476,
      "n": [
       "Primaria",
@@ -7138,7 +7138,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 87577,
      "n": [
       "Secundaria"
@@ -7228,7 +7228,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 47768,
      "n": [
       "Primaria",
@@ -7236,7 +7236,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 48459,
      "n": [
       "Primaria",
@@ -7244,14 +7244,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 49323,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 51570,
      "n": [
       "Secundaria"
@@ -8068,7 +8068,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 86625,
      "n": [
       "Primaria",
@@ -8076,7 +8076,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 91704,
      "n": [
       "Primaria",
@@ -8084,7 +8084,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 96782,
      "n": [
       "Primaria",
@@ -8193,7 +8193,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 52601,
      "n": [
       "Primaria",
@@ -8201,7 +8201,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 53460,
      "n": [
       "Primaria",
@@ -8209,7 +8209,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 55179,
      "n": [
       "Primaria",
@@ -8217,7 +8217,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 56898,
      "n": [
       "Primaria",
@@ -8292,7 +8292,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 95330,
      "n": [
       "Primaria",
@@ -8300,7 +8300,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 97894,
      "n": [
       "Primaria",
@@ -8308,7 +8308,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 103023,
      "n": [
       "Primaria",
@@ -8316,7 +8316,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 108152,
      "n": [
       "Primaria",
@@ -8391,7 +8391,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 85520,
      "n": [
       "Primaria",
@@ -8399,7 +8399,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 89476,
      "n": [
       "Primaria",
@@ -8407,7 +8407,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 93433,
      "n": [
       "Primaria",
@@ -8415,7 +8415,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 97060,
      "n": [
       "Primaria",
@@ -8490,7 +8490,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 68249,
      "n": [
       "Primaria",
@@ -8498,7 +8498,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 71450,
      "n": [
       "Primaria",
@@ -8506,7 +8506,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 74651,
      "n": [
       "Primaria",
@@ -8834,15 +8834,15 @@ window.LISTA = {
      "p": 157473
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 163448
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 169257
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 175492
     }
    ],
@@ -9077,7 +9077,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 81721,
      "n": [
       "Primaria",
@@ -9085,7 +9085,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 85132,
      "n": [
       "Primaria",
@@ -9093,14 +9093,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 87265,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 89397,
      "n": [
       "Secundaria"
@@ -9314,7 +9314,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 85132,
      "n": [
       "Primaria",
@@ -9322,7 +9322,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 86838,
      "n": [
       "Primaria",
@@ -9330,14 +9330,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 88971,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 94515,
      "n": [
       "Secundaria"
@@ -9427,7 +9427,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 43520,
      "n": [
       "Primaria",
@@ -9435,7 +9435,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 44125,
      "n": [
       "Primaria",
@@ -9443,14 +9443,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 44881,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 46847,
      "n": [
       "Secundaria"
@@ -9980,7 +9980,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 94944,
      "n": [
       "Primaria",
@@ -9988,7 +9988,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 97498,
      "n": [
       "Primaria",
@@ -9996,7 +9996,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 102606,
      "n": [
       "Primaria",
@@ -10004,7 +10004,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 107714,
      "n": [
       "Primaria",
@@ -10391,7 +10391,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 80145,
      "n": [
       "Primaria",
@@ -10399,7 +10399,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 83576,
      "n": [
       "Primaria",
@@ -10407,14 +10407,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 85721,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 87866,
      "n": [
       "Secundaria"
@@ -10498,7 +10498,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 83453,
      "n": [
       "Primaria",
@@ -10506,7 +10506,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 85130,
      "n": [
       "Primaria",
@@ -10514,7 +10514,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 87223,
      "n": [
       "Secundaria"
@@ -10598,7 +10598,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 47768,
      "n": [
       "Primaria",
@@ -10606,7 +10606,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 48459,
      "n": [
       "Primaria",
@@ -10614,14 +10614,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 49323,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 51570,
      "n": [
       "Secundaria"
@@ -11286,15 +11286,15 @@ window.LISTA = {
      "p": 86455
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 90854
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 95833
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 100813
     }
    ],
@@ -11361,15 +11361,15 @@ window.LISTA = {
      "p": 132811
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 135607
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 138892
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 142126
     }
    ],
@@ -11402,19 +11402,19 @@ window.LISTA = {
      "p": 47491
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 48716
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 49571
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 51281
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 52991
     }
    ],
@@ -11447,19 +11447,19 @@ window.LISTA = {
      "p": 101660
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104199
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 109278
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 114357
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 116474
     }
    ],
@@ -11649,15 +11649,15 @@ window.LISTA = {
      "p": 168809
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 177089
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 183560
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 187416
     }
    ],
@@ -11779,7 +11779,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 81284,
      "n": [
       "Primaria",
@@ -11787,7 +11787,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 84764,
      "n": [
       "Primaria",
@@ -11795,7 +11795,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 86939,
      "n": [
       "Primaria",
@@ -11803,7 +11803,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 89114,
      "n": [
       "Secundaria"
@@ -11859,7 +11859,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 84764,
      "n": [
       "Primaria",
@@ -11867,7 +11867,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 86504,
      "n": [
       "Primaria",
@@ -11875,7 +11875,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 88679,
      "n": [
       "Primaria",
@@ -11883,7 +11883,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 94334,
      "n": [
       "Secundaria"
@@ -11939,7 +11939,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 39078,
      "n": [
       "Primaria",
@@ -11947,7 +11947,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 39641,
      "n": [
       "Primaria",
@@ -11955,7 +11955,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 40346,
      "n": [
       "Primaria",
@@ -11963,7 +11963,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 42178,
      "n": [
       "Secundaria"
@@ -12561,15 +12561,15 @@ window.LISTA = {
      "p": 86455
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 90854
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 95833
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 100813
     }
    ],
@@ -12662,7 +12662,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 135607,
      "n": [
       "Primaria",
@@ -12670,7 +12670,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 138892,
      "n": [
       "Primaria",
@@ -12678,7 +12678,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 142126,
      "n": [
       "Primaria",
@@ -12741,7 +12741,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 48716,
      "n": [
       "Primaria",
@@ -12749,7 +12749,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 49571,
      "n": [
       "Primaria",
@@ -12757,7 +12757,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 51281,
      "n": [
       "Primaria",
@@ -12765,7 +12765,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 52991,
      "n": [
       "Primaria",
@@ -12828,7 +12828,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104199,
      "n": [
       "Primaria",
@@ -12836,7 +12836,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 109278,
      "n": [
       "Primaria",
@@ -12844,7 +12844,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 114357,
      "n": [
       "Primaria",
@@ -12852,7 +12852,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 116474,
      "n": [
       "Primaria",
@@ -13110,15 +13110,15 @@ window.LISTA = {
      "p": 168809
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 177089
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 183560
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 187416
     }
    ],
@@ -13261,7 +13261,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 81284,
      "n": [
       "Primaria",
@@ -13269,7 +13269,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 84764,
      "n": [
       "Primaria",
@@ -13277,7 +13277,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 86939,
      "n": [
       "Primaria",
@@ -13355,7 +13355,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 84764,
      "n": [
       "Primaria",
@@ -13363,7 +13363,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 86504,
      "n": [
       "Primaria",
@@ -13371,7 +13371,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 88679,
      "n": [
       "Primaria",
@@ -13449,7 +13449,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 39078,
      "n": [
       "Primaria",
@@ -13457,7 +13457,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 39641,
      "n": [
       "Primaria",
@@ -13465,7 +13465,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 40346,
      "n": [
       "Primaria",
@@ -14442,15 +14442,15 @@ window.LISTA = {
      "p": 132811
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 135607
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 138892
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 142126
     }
    ],
@@ -14482,19 +14482,19 @@ window.LISTA = {
      "p": 47491
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 48716
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 49571
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 51281
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 52991
     }
    ],
@@ -14526,19 +14526,19 @@ window.LISTA = {
      "p": 101660
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 104199
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 109278
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 114357
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 116474
     }
    ],
@@ -14690,15 +14690,15 @@ window.LISTA = {
      "p": 168809
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 177089
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 183560
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 187416
     }
    ],
@@ -14814,19 +14814,19 @@ window.LISTA = {
      "p": 77282
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 81284
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 84764
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 86939
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 89114
     }
    ],
@@ -14862,19 +14862,19 @@ window.LISTA = {
      "p": 80762
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 84764
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 86504
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 88679
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 94334
     }
    ],
@@ -14910,19 +14910,19 @@ window.LISTA = {
      "p": 37781
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 39078
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 39641
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 40346
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 42178
     }
    ],
@@ -15639,7 +15639,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 89256,
      "n": [
       "Primaria",
@@ -15647,7 +15647,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 93894,
      "n": [
       "Primaria",
@@ -15655,7 +15655,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 98532,
      "n": [
       "Primaria",
@@ -15772,7 +15772,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 95275,
      "n": [
       "Primaria",
@@ -15780,7 +15780,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 97839,
      "n": [
       "Primaria",
@@ -15788,7 +15788,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 102965,
      "n": [
       "Primaria",
@@ -15863,7 +15863,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 102156,
      "n": [
       "Primaria",
@@ -15871,7 +15871,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 107136,
      "n": [
       "Primaria",
@@ -15879,7 +15879,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 112115,
      "n": [
       "Primaria",
@@ -15887,7 +15887,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 114190,
      "n": [
       "Primaria",
@@ -16217,11 +16217,11 @@ window.LISTA = {
      "p": 155519
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 160091
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 166373
     }
    ],
@@ -16401,15 +16401,15 @@ window.LISTA = {
      "p": 75305
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 77814
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 79260
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 84571
     }
    ],
@@ -16493,7 +16493,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 73461,
      "n": [
       "Primaria",
@@ -16501,7 +16501,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 76689,
      "n": [
       "Primaria",
@@ -16509,14 +16509,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 78706,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 80723,
      "n": [
       "Secundaria"
@@ -16731,7 +16731,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 76689,
      "n": [
       "Primaria",
@@ -16739,7 +16739,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 78302,
      "n": [
       "Primaria",
@@ -16747,14 +16747,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 80319,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 85564,
      "n": [
       "Secundaria"
@@ -16844,7 +16844,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 39078,
      "n": [
       "Primaria",
@@ -16852,7 +16852,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 39641,
      "n": [
       "Primaria",
@@ -16860,14 +16860,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 40346,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 42178,
      "n": [
       "Secundaria"
@@ -17302,7 +17302,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 91565,
      "n": [
       "Primaria",
@@ -17310,7 +17310,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 96473,
      "n": [
       "Primaria",
@@ -17318,7 +17318,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 101382,
      "n": [
       "Primaria",
@@ -17326,7 +17326,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 106290,
      "n": [
       "Primaria",
@@ -17409,7 +17409,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 51734,
      "n": [
       "Primaria",
@@ -17417,7 +17417,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 53629,
      "n": [
       "Primaria",
@@ -17425,7 +17425,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 55525,
      "n": [
       "Primaria",
@@ -17542,7 +17542,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 102027,
      "n": [
       "Primaria",
@@ -17550,7 +17550,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 106682,
      "n": [
       "Primaria",
@@ -17558,7 +17558,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 111253,
      "n": [
       "Primaria",
@@ -17566,7 +17566,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 115740,
      "n": [
       "Primaria",
@@ -17649,7 +17649,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 53169,
      "n": [
       "Primaria",
@@ -17657,7 +17657,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 54787,
      "n": [
       "Primaria",
@@ -17665,7 +17665,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 56376,
      "n": [
       "Primaria",
@@ -17673,7 +17673,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXL",
      "p": 57936,
      "n": [
       "Primaria",
@@ -17748,7 +17748,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "M",
      "p": 65048,
      "n": [
       "Primaria",
@@ -17756,7 +17756,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "L",
      "p": 68249,
      "n": [
       "Primaria",
@@ -17764,7 +17764,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XL",
      "p": 71450,
      "n": [
       "Primaria",
@@ -18048,11 +18048,11 @@ window.LISTA = {
      "p": 161576
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 169260
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 175148
     }
    ],
@@ -18225,7 +18225,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 74930,
      "n": [
       "Primaria",
@@ -18233,7 +18233,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 78222,
      "n": [
       "Primaria",
@@ -18241,14 +18241,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 80280,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 82337,
      "n": [
       "Secundaria"
@@ -18338,7 +18338,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 78222,
      "n": [
       "Primaria",
@@ -18346,7 +18346,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 79868,
      "n": [
       "Primaria",
@@ -18354,14 +18354,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 81926,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 87275,
      "n": [
       "Secundaria"
@@ -18451,7 +18451,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XL",
+     "t": "L",
      "p": 38534,
      "n": [
       "Primaria",
@@ -18459,7 +18459,7 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXL",
+     "t": "XL",
      "p": 39092,
      "n": [
       "Primaria",
@@ -18467,14 +18467,14 @@ window.LISTA = {
      ]
     },
     {
-     "t": "XXXL",
+     "t": "XXL",
      "p": 39789,
      "n": [
       "Secundaria"
      ]
     },
     {
-     "t": "XXXXL",
+     "t": "XXXL",
      "p": 41601,
      "n": [
       "Secundaria"
